@@ -2,7 +2,7 @@
 
 # Sitemap
 
-Index of all 249 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
+Index of all 250 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
 
 | Category | Sub-category | Skills | Plugin |
 |----------|--------------|--------|--------|
@@ -10,6 +10,7 @@ Index of all 249 skills. Browse them at [agenticskills.vector-ai-lab.com](https:
 | [Programming](skills/programming/README.md) | [Python](skills/programming/python/README.md) | 13 | `python-skills` |
 | [Programming](skills/programming/README.md) | [Rust](skills/programming/rust/README.md) | 7 | `rust-skills` |
 | [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 47 | `backend-apis-skills` |
+| [Programming](skills/programming/README.md) | [Software Architecture & Design](skills/programming/software-architecture/README.md) | 1 | `software-architecture-skills` |
 | [Productivity](skills/productivity/README.md) | [Excel](skills/productivity/excel/README.md) | 3 | `excel-skills` |
 | [AI & Machine Learning](skills/ai-ml/README.md) | [Classical Machine Learning](skills/ai-ml/classical-ml/README.md) | 45 | `classical-ml-skills` |
 | [Manufacturing & Industrial Operations](skills/manufacturing/README.md) | [Quality Management & ISO 9001](skills/manufacturing/quality-management/README.md) | 42 | `quality-management-skills` |
@@ -121,6 +122,14 @@ Design and build backends that hold up at very high scale: REST endpoints and Op
 | **azure-functions-trigger-writer** | Write Azure Functions with the right triggers and bindings and correct failure semantics: HTTP, Timer, Queue Storage, Service Bus (sessions, dead-lettering, max delivery count), Event Hubs (checkpointing, partitions, batch processing), Event Grid, Blob (Event Grid-based), Cosmos DB change feed and Durable Functions orchestrations; the isolated worker model for .NET and the v4 programming model for Node.js and Python; host.json concurrency and retry settings; idempotency under at-least-once delivery; managed identity connections instead of connection strings; hosting plans (Flex Consumption, Premium, Dedicated, Container Apps) and scale limits; Application Insights logging. Reviews functions for in-process .NET on a retired model, connection strings with keys, non-idempotent queue handlers, Event Hubs batches that fail as a whole, timer triggers running on every instance and long work in HTTP triggers. | [SKILL.md](skills/programming/backend-apis/azure-functions-trigger-writer/SKILL.md), [hosting-and-host-json.md](skills/programming/backend-apis/azure-functions-trigger-writer/references/hosting-and-host-json.md), [trigger-code.md](skills/programming/backend-apis/azure-functions-trigger-writer/references/trigger-code.md) |
 | **serverless-framework-config-writer** | Write production serverless infrastructure configuration with the Serverless Framework (serverless.yml v4), AWS SAM, SST or AWS CDK: per-stage parameters, per-function least-privilege IAM, event sources with correct failure settings (SQS batch failures, DLQs, stream bisect, API Gateway throttling), arm64 and memory/timeout defaults, bundling with esbuild, environment variables vs SSM/Secrets Manager, VPC configuration, provisioned concurrency on aliases, log retention, alarms, tags, gradual deployments with CodeDeploy canaries and rollback alarms, monorepo layouts and CI/CD with OIDC. Reviews configs for wildcard IAM, shared roles across functions, secrets in plain text, missing DLQs, SQS visibility shorter than function timeouts, unlimited log retention, no alarms and all-at-once production deploys. | [SKILL.md](skills/programming/backend-apis/serverless-framework-config-writer/SKILL.md), [config-templates.md](skills/programming/backend-apis/serverless-framework-config-writer/references/config-templates.md), [deploy-and-ci.md](skills/programming/backend-apis/serverless-framework-config-writer/references/deploy-and-ci.md) |
 | **step-functions-workflow-designer** | Design AWS Step Functions workflows that survive failures and scale: Standard vs Express workflows by duration, volume and exactly-once needs, direct service integrations instead of glue Lambdas, Retry with backoff and jitter and Catch with compensation (sagas), callbacks with task tokens and heartbeats, Map and Distributed Map for large fan-out with concurrency limits and failure tolerance, Parallel branches, JSONata and variables for data flow, payload limits and S3 offloading, idempotent executions by name, versions and aliases for safe deploys, cost math per state transition, and observability. Ships asl_lint.py, which checks state machine definitions (including nested branches and Map processors) for broken transitions, unreachable states, missing Next/End, misplaced States.ALL, Tasks without Retry or Catch, callbacks without timeouts, unbounded Map concurrency and Choices without Default. | [SKILL.md](skills/programming/backend-apis/step-functions-workflow-designer/SKILL.md), [operations-and-cost.md](skills/programming/backend-apis/step-functions-workflow-designer/references/operations-and-cost.md), [workflow-patterns.md](skills/programming/backend-apis/step-functions-workflow-designer/references/workflow-patterns.md), [asl_lint.py](skills/programming/backend-apis/step-functions-workflow-designer/scripts/asl_lint.py) |
+
+## Programming / Software Architecture & Design
+
+Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.
+
+| Skill | Description | Files |
+|-------|-------------|-------|
+| **microservices-boundary-designer** | Draw microservice boundaries that let teams ship independently instead of creating a distributed monolith: boundaries from business capabilities and bounded contexts rather than entities or layers, data ownership (one writer per data set), coupling analysis (change coupling from git history, call graphs, shared tables), cohesion and team alignment with Conway's law and Team Topologies, granularity forces (disintegrators vs integrators from Ford and Richards), synchronous vs asynchronous contracts between services, handling cross-boundary queries and transactions, and a scorecard for candidate services. Reviews designs for entity services (OrderService, CustomerService calling each other on every request), shared databases, chatty call chains, services that always deploy together, nano-services and boundaries that cut across a team. | [SKILL.md](skills/programming/software-architecture/microservices-boundary-designer/SKILL.md), [boundary-heuristics.md](skills/programming/software-architecture/microservices-boundary-designer/references/boundary-heuristics.md), [boundary-scorecard.md](skills/programming/software-architecture/microservices-boundary-designer/references/boundary-scorecard.md) |
 
 ## Productivity / Excel
 
@@ -367,54 +376,56 @@ skills/
 │   │   ├── rust-tokio-async-service-builder/  SKILL.md + references/ + scripts/
 │   │   ├── rust-trait-design-reviewer/  SKILL.md + references/ + scripts/
 │   │   └── rust-unsafe-block-auditor/  SKILL.md + references/ + scripts/
-│   └── backend-apis/
-│       ├── rest-api-endpoint-designer/  SKILL.md + references/ + scripts/
-│       ├── openapi-spec-writer/  SKILL.md + references/ + scripts/
-│       ├── rest-api-versioning-strategist/  SKILL.md + references/ + scripts/
-│       ├── api-pagination-designer/  SKILL.md + references/
-│       ├── http-status-code-advisor/  SKILL.md + references/
-│       ├── api-error-response-designer/  SKILL.md + references/
-│       ├── rest-api-naming-reviewer/  SKILL.md + references/ + scripts/
-│       ├── graphql-schema-designer/  SKILL.md + references/ + scripts/
-│       ├── graphql-resolver-writer/  SKILL.md + references/
-│       ├── graphql-dataloader-n-plus-one-fixer/  SKILL.md + references/
-│       ├── grpc-protobuf-definition-writer/  SKILL.md + references/ + scripts/
-│       ├── grpc-service-scaffolder/  SKILL.md + references/
-│       ├── protobuf-schema-evolution-checker/  SKILL.md + references/ + scripts/
-│       ├── jwt-auth-flow-implementer/  SKILL.md + references/ + scripts/
-│       ├── oauth2-oidc-integration-guide/  SKILL.md + references/
-│       ├── session-cookie-security-configurator/  SKILL.md + references/ + scripts/
-│       ├── rbac-permission-model-designer/  SKILL.md + references/
-│       ├── api-key-management-designer/  SKILL.md + references/
-│       ├── passkey-webauthn-implementer/  SKILL.md + references/
-│       ├── kafka-producer-consumer-writer/  SKILL.md + references/ + scripts/
-│       ├── rabbitmq-queue-topology-designer/  SKILL.md + references/
-│       ├── background-job-queue-designer/  SKILL.md + references/
-│       ├── celery-task-writer/  SKILL.md + references/ + scripts/
-│       ├── outbox-pattern-implementer/  SKILL.md + references/
-│       ├── idempotency-key-designer/  SKILL.md + references/
-│       ├── webhook-receiver-builder/  SKILL.md + references/
-│       ├── redis-cache-strategy-designer/  SKILL.md + references/ + scripts/
-│       ├── cache-aside-pattern-implementer/  SKILL.md + references/
-│       ├── orm-repository-layer-writer/  SKILL.md + references/
-│       ├── database-connection-pool-tuner/  SKILL.md + references/ + scripts/
-│       ├── read-replica-routing-designer/  SKILL.md + references/
-│       ├── third-party-api-client-generator/  SKILL.md + references/
-│       ├── api-rate-limit-handler-writer/  SKILL.md + references/
-│       ├── retry-backoff-policy-designer/  SKILL.md + references/ + scripts/
-│       ├── stripe-payment-integration-guide/  SKILL.md + references/
-│       ├── webhook-signature-verifier-writer/  SKILL.md + references/ + scripts/
-│       ├── sdk-from-openapi-generator/  SKILL.md + references/
-│       ├── websocket-server-builder/  SKILL.md + references/ + scripts/
-│       ├── server-sent-events-implementer/  SKILL.md + references/
-│       ├── socketio-chat-backend-builder/  SKILL.md + references/
-│       ├── realtime-presence-system-designer/  SKILL.md + references/
-│       ├── long-polling-to-websocket-migrator/  SKILL.md + references/
-│       ├── aws-lambda-function-writer/  SKILL.md + references/
-│       ├── serverless-cold-start-optimizer/  SKILL.md + references/
-│       ├── azure-functions-trigger-writer/  SKILL.md + references/
-│       ├── serverless-framework-config-writer/  SKILL.md + references/
-│       └── step-functions-workflow-designer/  SKILL.md + references/ + scripts/
+│   ├── backend-apis/
+│   │   ├── rest-api-endpoint-designer/  SKILL.md + references/ + scripts/
+│   │   ├── openapi-spec-writer/  SKILL.md + references/ + scripts/
+│   │   ├── rest-api-versioning-strategist/  SKILL.md + references/ + scripts/
+│   │   ├── api-pagination-designer/  SKILL.md + references/
+│   │   ├── http-status-code-advisor/  SKILL.md + references/
+│   │   ├── api-error-response-designer/  SKILL.md + references/
+│   │   ├── rest-api-naming-reviewer/  SKILL.md + references/ + scripts/
+│   │   ├── graphql-schema-designer/  SKILL.md + references/ + scripts/
+│   │   ├── graphql-resolver-writer/  SKILL.md + references/
+│   │   ├── graphql-dataloader-n-plus-one-fixer/  SKILL.md + references/
+│   │   ├── grpc-protobuf-definition-writer/  SKILL.md + references/ + scripts/
+│   │   ├── grpc-service-scaffolder/  SKILL.md + references/
+│   │   ├── protobuf-schema-evolution-checker/  SKILL.md + references/ + scripts/
+│   │   ├── jwt-auth-flow-implementer/  SKILL.md + references/ + scripts/
+│   │   ├── oauth2-oidc-integration-guide/  SKILL.md + references/
+│   │   ├── session-cookie-security-configurator/  SKILL.md + references/ + scripts/
+│   │   ├── rbac-permission-model-designer/  SKILL.md + references/
+│   │   ├── api-key-management-designer/  SKILL.md + references/
+│   │   ├── passkey-webauthn-implementer/  SKILL.md + references/
+│   │   ├── kafka-producer-consumer-writer/  SKILL.md + references/ + scripts/
+│   │   ├── rabbitmq-queue-topology-designer/  SKILL.md + references/
+│   │   ├── background-job-queue-designer/  SKILL.md + references/
+│   │   ├── celery-task-writer/  SKILL.md + references/ + scripts/
+│   │   ├── outbox-pattern-implementer/  SKILL.md + references/
+│   │   ├── idempotency-key-designer/  SKILL.md + references/
+│   │   ├── webhook-receiver-builder/  SKILL.md + references/
+│   │   ├── redis-cache-strategy-designer/  SKILL.md + references/ + scripts/
+│   │   ├── cache-aside-pattern-implementer/  SKILL.md + references/
+│   │   ├── orm-repository-layer-writer/  SKILL.md + references/
+│   │   ├── database-connection-pool-tuner/  SKILL.md + references/ + scripts/
+│   │   ├── read-replica-routing-designer/  SKILL.md + references/
+│   │   ├── third-party-api-client-generator/  SKILL.md + references/
+│   │   ├── api-rate-limit-handler-writer/  SKILL.md + references/
+│   │   ├── retry-backoff-policy-designer/  SKILL.md + references/ + scripts/
+│   │   ├── stripe-payment-integration-guide/  SKILL.md + references/
+│   │   ├── webhook-signature-verifier-writer/  SKILL.md + references/ + scripts/
+│   │   ├── sdk-from-openapi-generator/  SKILL.md + references/
+│   │   ├── websocket-server-builder/  SKILL.md + references/ + scripts/
+│   │   ├── server-sent-events-implementer/  SKILL.md + references/
+│   │   ├── socketio-chat-backend-builder/  SKILL.md + references/
+│   │   ├── realtime-presence-system-designer/  SKILL.md + references/
+│   │   ├── long-polling-to-websocket-migrator/  SKILL.md + references/
+│   │   ├── aws-lambda-function-writer/  SKILL.md + references/
+│   │   ├── serverless-cold-start-optimizer/  SKILL.md + references/
+│   │   ├── azure-functions-trigger-writer/  SKILL.md + references/
+│   │   ├── serverless-framework-config-writer/  SKILL.md + references/
+│   │   └── step-functions-workflow-designer/  SKILL.md + references/ + scripts/
+│   └── software-architecture/
+│       └── microservices-boundary-designer/  SKILL.md + references/
 ├── productivity/
 │   └── excel/
 │       ├── excel-advanced-formulas/  SKILL.md + references/ + scripts/

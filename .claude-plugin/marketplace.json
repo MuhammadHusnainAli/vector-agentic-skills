@@ -123,6 +123,16 @@
       ]
     },
     {
+      "name": "software-architecture-skills",
+      "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
+      "category": "programming",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/programming/software-architecture/microservices-boundary-designer"
+      ]
+    },
+    {
       "name": "excel-skills",
       "description": "Write error-free Excel formulas, use modern LAMBDA and dynamic-array functions, and organise, format and inspect workbooks.",
       "category": "productivity",

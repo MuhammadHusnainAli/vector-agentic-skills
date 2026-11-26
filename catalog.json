@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 249,
+  "skill_count": 250,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 78,
+      "skill_count": 79,
       "subcategories": [
         {
           "name": "sql",
@@ -209,6 +209,24 @@
                 "azure-functions-trigger-writer",
                 "serverless-framework-config-writer",
                 "step-functions-workflow-designer"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "software-architecture",
+          "title": "Software Architecture & Design",
+          "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
+          "plugin": "software-architecture-skills",
+          "skill_count": 1,
+          "skills": [
+            "microservices-boundary-designer"
+          ],
+          "groups": [
+            {
+              "title": "Architecture styles",
+              "skills": [
+                "microservices-boundary-designer"
               ]
             }
           ]
@@ -7710,6 +7728,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/rust-unsafe-block-auditor.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/rust/rust-unsafe-block-auditor",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rust-unsafe-block-auditor"
+    },
+    {
+      "name": "microservices-boundary-designer",
+      "title": "Microservices Boundary Designer",
+      "description": "Draw microservice boundaries that let teams ship independently instead of creating a distributed monolith: boundaries from business capabilities and bounded contexts rather than entities or layers, data ownership (one writer per data set), coupling analysis (change coupling from git history, call graphs, shared tables), cohesion and team alignment with Conway's law and Team Topologies, granularity forces (disintegrators vs integrators from Ford and Richards), synchronous vs asynchronous contracts between services, handling cross-boundary queries and transactions, and a scorecard for candidate services. Reviews designs for entity services (OrderService, CustomerService calling each other on every request), shared databases, chatty call chains, services that always deploy together, nano-services and boundaries that cut across a team. Use when splitting a system into services, reviewing proposed boundaries or fixing services that can't deploy independently.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/microservices-boundary-designer",
+      "files": [
+        "SKILL.md",
+        "references/boundary-heuristics.md",
+        "references/boundary-scorecard.md"
+      ],
+      "references": [
+        "references/boundary-heuristics.md",
+        "references/boundary-scorecard.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/microservices-boundary-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/microservices-boundary-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/microservices-boundary-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/microservices-boundary-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill microservices-boundary-designer"
     },
     {
       "name": "sql-analytics",
