@@ -157,7 +157,8 @@
         "./skills/programming/software-architecture/url-shortener-system-designer",
         "./skills/programming/software-architecture/architecture-decision-record-writer",
         "./skills/programming/software-architecture/c4-model-diagram-generator",
-        "./skills/programming/software-architecture/arc42-architecture-doc-writer"
+        "./skills/programming/software-architecture/arc42-architecture-doc-writer",
+        "./skills/programming/software-architecture/sequence-diagram-generator"
       ]
     },
     {
