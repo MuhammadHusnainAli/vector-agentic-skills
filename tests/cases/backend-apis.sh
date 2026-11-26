@@ -130,3 +130,13 @@ t 'pool_size: database parallelism' 1 'PS002 [warn] 240 busy connections fleet-w
 t 'pool_size: undersized pool waits' 1 'PS005 [warn] pool 3: 70% of requests wait for a connection (mean 7.0 ms)' "$PZ" --rps 500 --instances 10 --query-ms 5 --pool 3
 t 'pool_size: small healthy service' 0 'Pool per instance              3 (smallest with wait probability <= 5%)' "$PZ" --rps 100 --instances 4 --query-ms 2 --queries-per-request 2
 t 'pool_size: bad instances exits 2' 2 'error:' "$PZ" --rps 100 --instances 4 --max-instances 2 --query-ms 2
+
+# ---- API integration
+RS2="$BE/retry-backoff-policy-designer/scripts/retry_sim.py"
+t 'retry_sim: full jitter within deadline' 0 'Time to give up                    p50 4,347 ms, p99 4,620 ms' "$RS2" --strategy full --base-ms 100 --cap-ms 5000 --attempts 4 --deadline-ms 10000
+t 'retry_sim: layer amplification' 1 'RB001 [warn] 45.0x requests reach the bottom layer' "$RS2" --strategy exponential --attempts 5 --layers 3,3 --failure-rate 1 --deadline-ms 3000
+t 'retry_sim: deadline overrun' 1 'RB002 [warn] p99 time to exhaust retries 6,500 ms exceeds the 3,000 ms deadline' "$RS2" --strategy exponential --attempts 5 --layers 3,3 --deadline-ms 3000
+t 'retry_sim: no jitter' 1 "RB003 [warn] 'exponential' has no jitter" "$RS2" --strategy exponential --attempts 3
+t 'retry_sim: retry budget caps load' 0 'With retry budget                  at most 1.33x across 3 layer(s)' "$RS2" --strategy full --attempts 3 --layers 3,3 --budget 0.1
+t 'retry_sim: partial failure rate' 0 'Requests per call during failures  1.11 at this layer' "$RS2" --strategy full --attempts 3 --failure-rate 0.1
+t 'retry_sim: bad layers exits 2' 2 '--layers must be comma-separated integers' "$RS2" --layers a

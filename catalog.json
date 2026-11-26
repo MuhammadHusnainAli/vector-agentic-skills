@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 235,
+  "skill_count": 236,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 64,
+      "skill_count": 65,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 33,
+          "skill_count": 34,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -107,7 +107,8 @@
             "database-connection-pool-tuner",
             "read-replica-routing-designer",
             "third-party-api-client-generator",
-            "api-rate-limit-handler-writer"
+            "api-rate-limit-handler-writer",
+            "retry-backoff-policy-designer"
           ],
           "groups": [
             {
@@ -170,7 +171,8 @@
               "title": "API integration",
               "skills": [
                 "third-party-api-client-generator",
-                "api-rate-limit-handler-writer"
+                "api-rate-limit-handler-writer",
+                "retry-backoff-policy-designer"
               ]
             }
           ]
@@ -6441,6 +6443,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/rest-api-versioning-strategist.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/rest-api-versioning-strategist",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rest-api-versioning-strategist"
+    },
+    {
+      "name": "retry-backoff-policy-designer",
+      "title": "Retry & Backoff Policy Designer",
+      "description": "Design retry policies that recover from transient failures without causing retry storms: what is safe to retry (idempotency, status codes, error types), exponential backoff with full, equal or decorrelated jitter, caps, attempt limits within the caller's deadline, Retry-After, retry budgets and token buckets, retrying at one layer only, hedged requests, circuit breakers, and configuration in common libraries (tenacity, Polly, Resilience4j, gRPC service config, AWS SDK, cockatiel, go retry packages). Ships retry_sim.py, which prints delay schedules per strategy, p50/p99 time until giving up, the requests sent per call during failures and the multiplication across stacked layers, with warnings for amplification, deadline overruns, missing jitter, too many attempts without a budget and uncapped backoff. Use when adding retries to clients, services, jobs or SDKs, or after an outage made worse by retries.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/retry-backoff-policy-designer",
+      "files": [
+        "SKILL.md",
+        "references/library-configs.md",
+        "references/retry-rules.md",
+        "scripts/retry_sim.py"
+      ],
+      "references": [
+        "references/library-configs.md",
+        "references/retry-rules.md"
+      ],
+      "scripts": [
+        "scripts/retry_sim.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/retry-backoff-policy-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/retry-backoff-policy-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/retry-backoff-policy-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/retry-backoff-policy-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill retry-backoff-policy-designer"
     },
     {
       "name": "session-cookie-security-configurator",
