@@ -116,7 +116,8 @@
         "./skills/programming/backend-apis/realtime-presence-system-designer",
         "./skills/programming/backend-apis/long-polling-to-websocket-migrator",
         "./skills/programming/backend-apis/aws-lambda-function-writer",
-        "./skills/programming/backend-apis/serverless-cold-start-optimizer"
+        "./skills/programming/backend-apis/serverless-cold-start-optimizer",
+        "./skills/programming/backend-apis/azure-functions-trigger-writer"
       ]
     },
     {

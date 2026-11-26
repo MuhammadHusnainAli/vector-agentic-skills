@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 246,
+  "skill_count": 247,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 75,
+      "skill_count": 76,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 44,
+          "skill_count": 45,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -118,7 +118,8 @@
             "realtime-presence-system-designer",
             "long-polling-to-websocket-migrator",
             "aws-lambda-function-writer",
-            "serverless-cold-start-optimizer"
+            "serverless-cold-start-optimizer",
+            "azure-functions-trigger-writer"
           ],
           "groups": [
             {
@@ -202,7 +203,8 @@
               "title": "Serverless backends",
               "skills": [
                 "aws-lambda-function-writer",
-                "serverless-cold-start-optimizer"
+                "serverless-cold-start-optimizer",
+                "azure-functions-trigger-writer"
               ]
             }
           ]
@@ -5829,6 +5831,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/aws-lambda-function-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/aws-lambda-function-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill aws-lambda-function-writer"
+    },
+    {
+      "name": "azure-functions-trigger-writer",
+      "title": "Azure Functions Trigger Writer",
+      "description": "Write Azure Functions with the right triggers and bindings and correct failure semantics: HTTP, Timer, Queue Storage, Service Bus (sessions, dead-lettering, max delivery count), Event Hubs (checkpointing, partitions, batch processing), Event Grid, Blob (Event Grid-based), Cosmos DB change feed and Durable Functions orchestrations; the isolated worker model for .NET and the v4 programming model for Node.js and Python; host.json concurrency and retry settings; idempotency under at-least-once delivery; managed identity connections instead of connection strings; hosting plans (Flex Consumption, Premium, Dedicated, Container Apps) and scale limits; Application Insights logging. Reviews functions for in-process .NET on a retired model, connection strings with keys, non-idempotent queue handlers, Event Hubs batches that fail as a whole, timer triggers running on every instance and long work in HTTP triggers. Use when writing or reviewing Azure Functions.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/azure-functions-trigger-writer",
+      "files": [
+        "SKILL.md",
+        "references/hosting-and-host-json.md",
+        "references/trigger-code.md"
+      ],
+      "references": [
+        "references/hosting-and-host-json.md",
+        "references/trigger-code.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-functions-trigger-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/azure-functions-trigger-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-functions-trigger-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/azure-functions-trigger-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-functions-trigger-writer"
     },
     {
       "name": "background-job-queue-designer",
