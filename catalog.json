@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 290,
+  "skill_count": 291,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 119,
+      "skill_count": 120,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 41,
+          "skill_count": 42,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -260,7 +260,8 @@
             "build-vs-buy-evaluator",
             "architecture-fitness-function-writer",
             "api-gateway-pattern-designer",
-            "backend-for-frontend-designer"
+            "backend-for-frontend-designer",
+            "service-mesh-adoption-evaluator"
           ],
           "groups": [
             {
@@ -336,7 +337,8 @@
               "title": "API and integration architecture",
               "skills": [
                 "api-gateway-pattern-designer",
-                "backend-for-frontend-designer"
+                "backend-for-frontend-designer",
+                "service-mesh-adoption-evaluator"
               ]
             }
           ]
@@ -8705,6 +8707,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/serverless-architecture-evaluator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/serverless-architecture-evaluator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill serverless-architecture-evaluator"
+    },
+    {
+      "name": "service-mesh-adoption-evaluator",
+      "title": "Service Mesh Adoption Evaluator",
+      "description": "Decide whether a service mesh is worth it and, if so, which one and how to adopt it without an outage: the problems a mesh solves (mTLS and workload identity, traffic management for canaries and retries, uniform telemetry, authorisation policies, multi-cluster connectivity) versus alternatives (libraries, gateway, cloud-native networking, eBPF CNIs like Cilium), cost in latency, resources and operational complexity, data plane models (sidecar, ambient/ztunnel, sidecarless eBPF), product comparison (Istio, Linkerd, Cilium Service Mesh, Consul, cloud-managed meshes), readiness checks, phased adoption (observe-only, permissive mTLS, strict mTLS, policies, traffic shifting), upgrade strategy and failure modes. Includes a decision scorecard and rollout plan. Reviews proposals for tiny-scale meshes, double retries, strict mTLS on day one and unowned control planes. Use when evaluating or rolling out a service mesh.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/service-mesh-adoption-evaluator",
+      "files": [
+        "SKILL.md",
+        "references/adoption-playbook.md",
+        "references/mesh-evaluation.md"
+      ],
+      "references": [
+        "references/adoption-playbook.md",
+        "references/mesh-evaluation.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/service-mesh-adoption-evaluator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/service-mesh-adoption-evaluator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/service-mesh-adoption-evaluator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/service-mesh-adoption-evaluator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill service-mesh-adoption-evaluator"
     },
     {
       "name": "strategy-pattern-refactorer",

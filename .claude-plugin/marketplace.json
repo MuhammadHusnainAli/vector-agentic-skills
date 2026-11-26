@@ -169,7 +169,8 @@
         "./skills/programming/software-architecture/build-vs-buy-evaluator",
         "./skills/programming/software-architecture/architecture-fitness-function-writer",
         "./skills/programming/software-architecture/api-gateway-pattern-designer",
-        "./skills/programming/software-architecture/backend-for-frontend-designer"
+        "./skills/programming/software-architecture/backend-for-frontend-designer",
+        "./skills/programming/software-architecture/service-mesh-adoption-evaluator"
       ]
     },
     {
