@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 252,
+  "skill_count": 253,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 81,
+      "skill_count": 82,
       "subcategories": [
         {
           "name": "sql",
@@ -218,11 +218,12 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 3,
+          "skill_count": 4,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
-            "modular-monolith-designer"
+            "modular-monolith-designer",
+            "event-driven-architecture-designer"
           ],
           "groups": [
             {
@@ -230,7 +231,8 @@
               "skills": [
                 "microservices-boundary-designer",
                 "monolith-to-microservices-planner",
-                "modular-monolith-designer"
+                "modular-monolith-designer",
+                "event-driven-architecture-designer"
               ]
             }
           ]
@@ -7732,6 +7734,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/rust-unsafe-block-auditor.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/rust/rust-unsafe-block-auditor",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rust-unsafe-block-auditor"
+    },
+    {
+      "name": "event-driven-architecture-designer",
+      "title": "Event-Driven Architecture Designer",
+      "description": "Design event-driven architectures that stay understandable and correct: choosing event notification, event-carried state transfer, event sourcing or CQRS for each flow, choreography vs orchestration, event design (domain vs integration events, naming, schema, versioning, envelope with IDs and causation), broker topology (Kafka, RabbitMQ, SNS/SQS, EventBridge, Pub/Sub, NATS), delivery guarantees and idempotent consumers, ordering and partition keys, the outbox for reliable publishing, eventual consistency in the UX, dead letters and replay, schema registries and contract tests, observability across async flows, and when request/response is simply better. Reviews designs for events used as remote commands, fat events leaking internal models, dual writes without an outbox, no idempotency, ordering assumptions without partition keys, untraceable choreography chains and missing DLQ ownership. Use when designing or reviewing an event-driven system or adding events between services.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/event-driven-architecture-designer",
+      "files": [
+        "SKILL.md",
+        "references/event-design.md",
+        "references/reliability-and-operations.md"
+      ],
+      "references": [
+        "references/event-design.md",
+        "references/reliability-and-operations.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/event-driven-architecture-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/event-driven-architecture-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/event-driven-architecture-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/event-driven-architecture-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill event-driven-architecture-designer"
     },
     {
       "name": "microservices-boundary-designer",
