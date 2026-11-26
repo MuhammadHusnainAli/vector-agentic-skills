@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 285,
+  "skill_count": 286,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 114,
+      "skill_count": 115,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 36,
+          "skill_count": 37,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -255,7 +255,8 @@
             "rfc-proposal-writer",
             "non-functional-requirements-definer",
             "architecture-tradeoff-analyzer",
-            "cap-theorem-tradeoff-explainer"
+            "cap-theorem-tradeoff-explainer",
+            "technology-stack-selector"
           ],
           "groups": [
             {
@@ -321,7 +322,8 @@
               "skills": [
                 "non-functional-requirements-definer",
                 "architecture-tradeoff-analyzer",
-                "cap-theorem-tradeoff-explainer"
+                "cap-theorem-tradeoff-explainer",
+                "technology-stack-selector"
               ]
             }
           ]
@@ -8663,6 +8665,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/technical-design-doc-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/technical-design-doc-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill technical-design-doc-writer"
+    },
+    {
+      "name": "technology-stack-selector",
+      "title": "Technology Stack Selector",
+      "description": "Select languages, frameworks, databases, messaging, infrastructure and SaaS for a product or team with a defensible process instead of hype: deriving criteria from requirements, team skills and hiring market, constraints and existing estate, the 'boring technology' budget (innovation tokens), maturity and community health signals, total cost and licensing (including source-available licence changes), operability and security posture, lock-in and exit cost, time-boxed spikes for the uncertain criteria, and adoption via a technology radar. Includes stack templates for common product types (B2B SaaS, consumer mobile backend, data-heavy platform, regulated fintech), a due-diligence checklist for open source and vendors, and a decision record format. Reviews selections for résumé-driven choices, too many new technologies at once, ignoring the team's skills, licences not checked, no exit plan and stacks that differ per team without reason. Use when choosing a technology stack or evaluating a specific technology.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/technology-stack-selector",
+      "files": [
+        "SKILL.md",
+        "references/due-diligence.md",
+        "references/selection-process.md"
+      ],
+      "references": [
+        "references/due-diligence.md",
+        "references/selection-process.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/technology-stack-selector/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/technology-stack-selector/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/technology-stack-selector.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/technology-stack-selector",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill technology-stack-selector"
     },
     {
       "name": "ubiquitous-language-glossary-builder",
