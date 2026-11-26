@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 280,
+  "skill_count": 281,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 109,
+      "skill_count": 110,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 31,
+          "skill_count": 32,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -250,7 +250,8 @@
             "c4-model-diagram-generator",
             "arc42-architecture-doc-writer",
             "sequence-diagram-generator",
-            "mermaid-diagram-writer"
+            "mermaid-diagram-writer",
+            "technical-design-doc-writer"
           ],
           "groups": [
             {
@@ -306,7 +307,8 @@
                 "c4-model-diagram-generator",
                 "arc42-architecture-doc-writer",
                 "sequence-diagram-generator",
-                "mermaid-diagram-writer"
+                "mermaid-diagram-writer",
+                "technical-design-doc-writer"
               ]
             }
           ]
@@ -8522,6 +8524,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/system-design-interview-coach.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/system-design-interview-coach",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill system-design-interview-coach"
+    },
+    {
+      "name": "technical-design-doc-writer",
+      "title": "Technical Design Doc Writer",
+      "description": "Write technical design documents that get to a sound decision quickly and remain useful after launch: when a design doc is worth writing, structure (context, goals and non-goals, requirements with numbers, proposed design, alternatives considered, cross-cutting concerns such as security, privacy, reliability, observability, cost and migration, rollout and rollback, risks and open questions, milestones), writing the proposed design at the right depth with diagrams, API and data sketches, capacity estimates, failure modes, and a testing strategy, plus running the review: reviewers by concern, async comments, decision meeting, sign-off and keeping the doc current. Includes a template, section prompts, a reviewer checklist and examples of strong vs weak sections. Reviews docs for missing non-goals, no alternatives, unquantified requirements, hand-waved failure handling, no rollout plan and solution-first writing. Use when writing or reviewing a design doc for a feature, service or system change.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/technical-design-doc-writer",
+      "files": [
+        "SKILL.md",
+        "references/design-doc-template.md",
+        "references/review-process.md"
+      ],
+      "references": [
+        "references/design-doc-template.md",
+        "references/review-process.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/technical-design-doc-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/technical-design-doc-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/technical-design-doc-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/technical-design-doc-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill technical-design-doc-writer"
     },
     {
       "name": "ubiquitous-language-glossary-builder",

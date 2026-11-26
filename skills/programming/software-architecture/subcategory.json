@@ -8,6 +8,6 @@
     {"title": "Design patterns", "skills": ["design-pattern-selector", "gof-pattern-implementer", "strategy-pattern-refactorer", "observer-pattern-implementer", "dependency-injection-refactorer", "anti-pattern-detector"]},
     {"title": "Domain-driven design", "skills": ["ddd-bounded-context-mapper", "ddd-aggregate-designer", "event-storming-facilitator", "ubiquitous-language-glossary-builder", "cqrs-event-sourcing-designer", "domain-event-catalog-writer"]},
     {"title": "System design", "skills": ["system-design-interview-coach", "scalability-bottleneck-analyzer", "capacity-estimation-calculator", "distributed-consensus-pattern-explainer", "saga-pattern-designer", "rate-limiter-system-designer", "url-shortener-system-designer"]},
-    {"title": "Architecture documentation", "skills": ["architecture-decision-record-writer", "c4-model-diagram-generator", "arc42-architecture-doc-writer", "sequence-diagram-generator", "mermaid-diagram-writer"]}
+    {"title": "Architecture documentation", "skills": ["architecture-decision-record-writer", "c4-model-diagram-generator", "arc42-architecture-doc-writer", "sequence-diagram-generator", "mermaid-diagram-writer", "technical-design-doc-writer"]}
   ]
 }

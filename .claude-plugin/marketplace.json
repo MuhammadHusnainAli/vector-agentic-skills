@@ -159,7 +159,8 @@
         "./skills/programming/software-architecture/c4-model-diagram-generator",
         "./skills/programming/software-architecture/arc42-architecture-doc-writer",
         "./skills/programming/software-architecture/sequence-diagram-generator",
-        "./skills/programming/software-architecture/mermaid-diagram-writer"
+        "./skills/programming/software-architecture/mermaid-diagram-writer",
+        "./skills/programming/software-architecture/technical-design-doc-writer"
       ]
     },
     {
