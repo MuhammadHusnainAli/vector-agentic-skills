@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 265,
+  "skill_count": 266,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 94,
+      "skill_count": 95,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 16,
+          "skill_count": 17,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -235,7 +235,8 @@
             "anti-pattern-detector",
             "ddd-bounded-context-mapper",
             "ddd-aggregate-designer",
-            "event-storming-facilitator"
+            "event-storming-facilitator",
+            "ubiquitous-language-glossary-builder"
           ],
           "groups": [
             {
@@ -266,7 +267,8 @@
               "skills": [
                 "ddd-bounded-context-mapper",
                 "ddd-aggregate-designer",
-                "event-storming-facilitator"
+                "event-storming-facilitator",
+                "ubiquitous-language-glossary-builder"
               ]
             }
           ]
@@ -8158,6 +8160,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/strategy-pattern-refactorer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/strategy-pattern-refactorer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill strategy-pattern-refactorer"
+    },
+    {
+      "name": "ubiquitous-language-glossary-builder",
+      "title": "Ubiquitous Language Glossary Builder",
+      "description": "Build and maintain a ubiquitous language glossary per bounded context so business people, documentation and code use the same words with the same meaning: harvesting terms from interviews, EventStorming boards, support tickets and existing code, writing precise definitions with examples, counter-examples, rules, synonyms to avoid and lifecycle states, recording the same word meaning different things in different contexts, resolving conflicts with domain experts, linking terms to code identifiers, events and APIs, keeping the glossary in the repository next to the code, and checking code and docs for drift (banned synonyms, technical jargon in domain code). Includes a glossary template, entry examples and a term-conflict workflow. Reviews models for one global glossary across contexts, vague definitions, synonyms used interchangeably, code names that differ from business names and glossaries nobody updates. Use when establishing or cleaning up domain terminology.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/ubiquitous-language-glossary-builder",
+      "files": [
+        "SKILL.md",
+        "references/glossary-process.md",
+        "references/keeping-it-alive.md"
+      ],
+      "references": [
+        "references/glossary-process.md",
+        "references/keeping-it-alive.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/ubiquitous-language-glossary-builder/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/ubiquitous-language-glossary-builder/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/ubiquitous-language-glossary-builder.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/ubiquitous-language-glossary-builder",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill ubiquitous-language-glossary-builder"
     },
     {
       "name": "sql-analytics",
