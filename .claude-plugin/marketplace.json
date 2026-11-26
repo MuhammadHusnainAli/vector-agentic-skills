@@ -155,7 +155,8 @@
         "./skills/programming/software-architecture/saga-pattern-designer",
         "./skills/programming/software-architecture/rate-limiter-system-designer",
         "./skills/programming/software-architecture/url-shortener-system-designer",
-        "./skills/programming/software-architecture/architecture-decision-record-writer"
+        "./skills/programming/software-architecture/architecture-decision-record-writer",
+        "./skills/programming/software-architecture/c4-model-diagram-generator"
       ]
     },
     {

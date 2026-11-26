@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 276,
+  "skill_count": 277,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 105,
+      "skill_count": 106,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 27,
+          "skill_count": 28,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -246,7 +246,8 @@
             "saga-pattern-designer",
             "rate-limiter-system-designer",
             "url-shortener-system-designer",
-            "architecture-decision-record-writer"
+            "architecture-decision-record-writer",
+            "c4-model-diagram-generator"
           ],
           "groups": [
             {
@@ -298,7 +299,8 @@
             {
               "title": "Architecture documentation",
               "skills": [
-                "architecture-decision-record-writer"
+                "architecture-decision-record-writer",
+                "c4-model-diagram-generator"
               ]
             }
           ]
@@ -7851,6 +7853,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/architecture-decision-record-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/architecture-decision-record-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill architecture-decision-record-writer"
+    },
+    {
+      "name": "c4-model-diagram-generator",
+      "title": "C4 Model Diagram Generator",
+      "description": "Create C4 model architecture diagrams (System Context, Container, Component, and supporting Dynamic and Deployment views) that communicate clearly to the intended audience, as diagrams-as-code in Structurizr DSL, PlantUML C4, Mermaid C4 or D2: choosing which levels a system needs, abstractions done right (a container is a deployable or data store, not a Docker container), notation rules (every element has a type, technology and responsibility; every arrow has a label and direction; a key/legend; titles), modelling vs diagramming with a single model and many views, keeping diagrams in the repository and in sync, and review against the C4 checklist. Reviews diagrams for mixed abstraction levels, unlabelled arrows, missing technology, ambiguous boxes, missing legends, Component diagrams for everything and diagrams that drift from code. Use when documenting a system's architecture visually.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/c4-model-diagram-generator",
+      "files": [
+        "SKILL.md",
+        "references/c4-notation-and-dsl.md",
+        "references/diagram-examples.md"
+      ],
+      "references": [
+        "references/c4-notation-and-dsl.md",
+        "references/diagram-examples.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/c4-model-diagram-generator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/c4-model-diagram-generator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/c4-model-diagram-generator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/c4-model-diagram-generator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill c4-model-diagram-generator"
     },
     {
       "name": "capacity-estimation-calculator",
