@@ -113,7 +113,8 @@
         "./skills/programming/backend-apis/websocket-server-builder",
         "./skills/programming/backend-apis/server-sent-events-implementer",
         "./skills/programming/backend-apis/socketio-chat-backend-builder",
-        "./skills/programming/backend-apis/realtime-presence-system-designer"
+        "./skills/programming/backend-apis/realtime-presence-system-designer",
+        "./skills/programming/backend-apis/long-polling-to-websocket-migrator"
       ]
     },
     {

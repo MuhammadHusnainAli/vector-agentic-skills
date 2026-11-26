@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 243,
+  "skill_count": 244,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 72,
+      "skill_count": 73,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 41,
+          "skill_count": 42,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -115,7 +115,8 @@
             "websocket-server-builder",
             "server-sent-events-implementer",
             "socketio-chat-backend-builder",
-            "realtime-presence-system-designer"
+            "realtime-presence-system-designer",
+            "long-polling-to-websocket-migrator"
           ],
           "groups": [
             {
@@ -191,7 +192,8 @@
                 "websocket-server-builder",
                 "server-sent-events-implementer",
                 "socketio-chat-backend-builder",
-                "realtime-presence-system-designer"
+                "realtime-presence-system-designer",
+                "long-polling-to-websocket-migrator"
               ]
             }
           ]
@@ -6126,6 +6128,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/kafka-producer-consumer-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/kafka-producer-consumer-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill kafka-producer-consumer-writer"
+    },
+    {
+      "name": "long-polling-to-websocket-migrator",
+      "title": "Long-Polling to WebSocket Migrator",
+      "description": "Migrate real-time features from polling or long-polling to WebSockets or Server-Sent Events without losing messages or users: measuring the current cost (requests, database reads, latency, bandwidth), choosing WebSockets vs SSE vs keeping polling, decoupling the event source (outbox/pub-sub instead of database polling), a transport-agnostic event contract with IDs and resume, running both transports side by side with a shared backend, client feature flags and gradual rollout, fallback for networks and proxies that block WebSockets, connection and capacity planning, load testing, cutover metrics and decommissioning. Reviews migration plans for big-bang switches, no fallback, duplicated business logic per transport, lost events during reconnects and missing capacity tests. Use when replacing polling or long-polling with push-based real-time delivery.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/long-polling-to-websocket-migrator",
+      "files": [
+        "SKILL.md",
+        "references/migration-plan.md",
+        "references/rollout-and-verification.md"
+      ],
+      "references": [
+        "references/migration-plan.md",
+        "references/rollout-and-verification.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/long-polling-to-websocket-migrator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/long-polling-to-websocket-migrator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/long-polling-to-websocket-migrator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/long-polling-to-websocket-migrator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill long-polling-to-websocket-migrator"
     },
     {
       "name": "oauth2-oidc-integration-guide",
