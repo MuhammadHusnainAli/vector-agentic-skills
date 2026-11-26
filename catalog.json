@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 241,
+  "skill_count": 242,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 70,
+      "skill_count": 71,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 39,
+          "skill_count": 40,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -113,7 +113,8 @@
             "webhook-signature-verifier-writer",
             "sdk-from-openapi-generator",
             "websocket-server-builder",
-            "server-sent-events-implementer"
+            "server-sent-events-implementer",
+            "socketio-chat-backend-builder"
           ],
           "groups": [
             {
@@ -187,7 +188,8 @@
               "title": "Realtime and streaming",
               "skills": [
                 "websocket-server-builder",
-                "server-sent-events-implementer"
+                "server-sent-events-implementer",
+                "socketio-chat-backend-builder"
               ]
             }
           ]
@@ -6560,6 +6562,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/session-cookie-security-configurator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/session-cookie-security-configurator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill session-cookie-security-configurator"
+    },
+    {
+      "name": "socketio-chat-backend-builder",
+      "title": "Socket.IO Chat Backend Builder",
+      "description": "Build chat backends on Socket.IO that are reliable and scale horizontally: data model for conversations, members, messages and read receipts, persisting messages before broadcasting, client-generated message IDs for idempotent sends and acks, ordering with per-conversation sequence numbers, rooms per conversation and per user, authentication middleware, authorization on join and send, typing indicators and presence with throttling, unread counts, delivery and read receipts, history pagination, message edits and deletes, attachments via signed uploads, moderation and rate limits, scaling with the Redis or sharded Redis adapter and sticky sessions, connection state recovery, and push notifications for offline users. Reviews chat backends for broadcasting before persisting, trusting client user IDs, joining rooms without authorization, no idempotency on resend, unbounded history loads and missing sticky sessions with polling. Use when building or reviewing a chat or messaging backend with Socket.IO.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/socketio-chat-backend-builder",
+      "files": [
+        "SKILL.md",
+        "references/chat-design.md",
+        "references/socketio-scaling.md"
+      ],
+      "references": [
+        "references/chat-design.md",
+        "references/socketio-scaling.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/socketio-chat-backend-builder/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/socketio-chat-backend-builder/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/socketio-chat-backend-builder.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/socketio-chat-backend-builder",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill socketio-chat-backend-builder"
     },
     {
       "name": "stripe-payment-integration-guide",
