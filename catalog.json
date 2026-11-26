@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 292,
+  "skill_count": 293,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 121,
+      "skill_count": 122,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 43,
+          "skill_count": 44,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -262,7 +262,8 @@
             "api-gateway-pattern-designer",
             "backend-for-frontend-designer",
             "service-mesh-adoption-evaluator",
-            "strangler-fig-migration-planner"
+            "strangler-fig-migration-planner",
+            "integration-pattern-selector"
           ],
           "groups": [
             {
@@ -340,7 +341,8 @@
                 "api-gateway-pattern-designer",
                 "backend-for-frontend-designer",
                 "service-mesh-adoption-evaluator",
-                "strangler-fig-migration-planner"
+                "strangler-fig-migration-planner",
+                "integration-pattern-selector"
               ]
             }
           ]
@@ -8409,6 +8411,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/hexagonal-architecture-refactorer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/hexagonal-architecture-refactorer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill hexagonal-architecture-refactorer"
+    },
+    {
+      "name": "integration-pattern-selector",
+      "title": "Integration Pattern Selector",
+      "description": "Choose how two or more systems should integrate, and design the integration so it survives failures and change: integration styles (file transfer, shared database, remote procedure invocation, messaging) and their modern forms (REST, gRPC, GraphQL, webhooks, events and streams, CDC, batch ETL/ELT, iPaaS), synchronous vs asynchronous by latency, coupling and availability needs, Enterprise Integration Patterns (message channel, router, translator, splitter, aggregator, content enricher, claim check, idempotent receiver, dead letter channel, process manager), data formats and contracts, error handling and replay, SaaS and partner integrations, and integration platforms. Includes a decision table and integration spec template. Reviews integrations for shared databases, needless sync chains, missing idempotency and point-to-point sprawl. Use when connecting systems, services, SaaS tools or partners.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/integration-pattern-selector",
+      "files": [
+        "SKILL.md",
+        "references/eip-patterns.md",
+        "references/integration-spec.md"
+      ],
+      "references": [
+        "references/eip-patterns.md",
+        "references/integration-spec.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/integration-pattern-selector/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/integration-pattern-selector/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/integration-pattern-selector.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/integration-pattern-selector",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill integration-pattern-selector"
     },
     {
       "name": "mermaid-diagram-writer",
