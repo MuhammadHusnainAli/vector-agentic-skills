@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 272,
+  "skill_count": 273,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 101,
+      "skill_count": 102,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 23,
+          "skill_count": 24,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -242,7 +242,8 @@
             "system-design-interview-coach",
             "scalability-bottleneck-analyzer",
             "capacity-estimation-calculator",
-            "distributed-consensus-pattern-explainer"
+            "distributed-consensus-pattern-explainer",
+            "saga-pattern-designer"
           ],
           "groups": [
             {
@@ -285,7 +286,8 @@
                 "system-design-interview-coach",
                 "scalability-bottleneck-analyzer",
                 "capacity-estimation-calculator",
-                "distributed-consensus-pattern-explainer"
+                "distributed-consensus-pattern-explainer",
+                "saga-pattern-designer"
               ]
             }
           ]
@@ -8228,6 +8230,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/observer-pattern-implementer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/observer-pattern-implementer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill observer-pattern-implementer"
+    },
+    {
+      "name": "saga-pattern-designer",
+      "title": "Saga Pattern Designer",
+      "description": "Design sagas that keep data consistent across services without distributed transactions: deciding that a saga is needed (vs merging boundaries), orchestration vs choreography, step design with compensating transactions, pivot and retriable steps, semantic locks and other countermeasures for the missing isolation (lost updates, dirty reads, fuzzy reads), timeouts and deadlines, idempotent steps and compensations, persisting saga state, failure scenarios and recovery, observability per saga instance, and implementations with Temporal, AWS Step Functions, Camunda/Zeebe, MassTransit, Axon or a hand-rolled state machine with the outbox. Includes a saga design table template and failure matrix. Reviews designs for compensations that can fail silently, non-idempotent steps, missing timeouts, pivot steps placed early, intermediate states visible to users without semantic locks and choreography chains nobody can trace. Use when designing multi-service business transactions.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/saga-pattern-designer",
+      "files": [
+        "SKILL.md",
+        "references/saga-design.md",
+        "references/saga-implementations.md"
+      ],
+      "references": [
+        "references/saga-design.md",
+        "references/saga-implementations.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/saga-pattern-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/saga-pattern-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/saga-pattern-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/saga-pattern-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill saga-pattern-designer"
     },
     {
       "name": "scalability-bottleneck-analyzer",
