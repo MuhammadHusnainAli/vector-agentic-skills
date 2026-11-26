@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 233,
+  "skill_count": 234,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 62,
+      "skill_count": 63,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 31,
+          "skill_count": 32,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -105,7 +105,8 @@
             "cache-aside-pattern-implementer",
             "orm-repository-layer-writer",
             "database-connection-pool-tuner",
-            "read-replica-routing-designer"
+            "read-replica-routing-designer",
+            "third-party-api-client-generator"
           ],
           "groups": [
             {
@@ -162,6 +163,12 @@
                 "orm-repository-layer-writer",
                 "database-connection-pool-tuner",
                 "read-replica-routing-designer"
+              ]
+            },
+            {
+              "title": "API integration",
+              "skills": [
+                "third-party-api-client-generator"
               ]
             }
           ]
@@ -6435,6 +6442,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/session-cookie-security-configurator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/session-cookie-security-configurator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill session-cookie-security-configurator"
+    },
+    {
+      "name": "third-party-api-client-generator",
+      "title": "Third-Party API Client Generator",
+      "description": "Build production-grade clients for third-party APIs (payments, CRMs, shipping, messaging, LLM providers, internal partner APIs): a typed wrapper behind a domain interface, configuration per environment, authentication with token caching and refresh, connection pooling and keep-alive, separate connect/read/total timeouts, retries only for safe cases with backoff and jitter, honouring 429 and Retry-After, client-side rate limiting and concurrency caps, circuit breakers and fallbacks, pagination helpers, error mapping to domain errors, idempotency keys for writes, request IDs, logging with secret and PII redaction, metrics per endpoint, API version pinning, sandbox use, and tests with recorded fixtures, fakes and contract checks. Generates from an OpenAPI spec when the vendor provides one. Reviews clients for missing timeouts, unsafe retries, ignored rate limits, leaked vendor types and logged secrets. Use when integrating with any external HTTP API.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/third-party-api-client-generator",
+      "files": [
+        "SKILL.md",
+        "references/client-architecture.md",
+        "references/resilience-and-testing.md"
+      ],
+      "references": [
+        "references/client-architecture.md",
+        "references/resilience-and-testing.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/third-party-api-client-generator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/third-party-api-client-generator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/third-party-api-client-generator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/third-party-api-client-generator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill third-party-api-client-generator"
     },
     {
       "name": "webhook-receiver-builder",

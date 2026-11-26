@@ -103,7 +103,8 @@
         "./skills/programming/backend-apis/cache-aside-pattern-implementer",
         "./skills/programming/backend-apis/orm-repository-layer-writer",
         "./skills/programming/backend-apis/database-connection-pool-tuner",
-        "./skills/programming/backend-apis/read-replica-routing-designer"
+        "./skills/programming/backend-apis/read-replica-routing-designer",
+        "./skills/programming/backend-apis/third-party-api-client-generator"
       ]
     },
     {
