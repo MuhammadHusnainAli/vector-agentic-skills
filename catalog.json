@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 257,
+  "skill_count": 258,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 86,
+      "skill_count": 87,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 8,
+          "skill_count": 9,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -227,7 +227,8 @@
             "hexagonal-architecture-refactorer",
             "clean-architecture-layer-reviewer",
             "serverless-architecture-evaluator",
-            "design-pattern-selector"
+            "design-pattern-selector",
+            "gof-pattern-implementer"
           ],
           "groups": [
             {
@@ -245,7 +246,8 @@
             {
               "title": "Design patterns",
               "skills": [
-                "design-pattern-selector"
+                "design-pattern-selector",
+                "gof-pattern-implementer"
               ]
             }
           ]
@@ -7822,6 +7824,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/event-driven-architecture-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/event-driven-architecture-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill event-driven-architecture-designer"
+    },
+    {
+      "name": "gof-pattern-implementer",
+      "title": "GoF Pattern Implementer",
+      "description": "Implement Gang of Four design patterns correctly and idiomatically in Python, TypeScript, Java, C#, Go, Kotlin and Rust: Factory Method, Abstract Factory, Builder, Prototype, Singleton (via DI scope), Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy, Chain of Responsibility, Command, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method and Visitor. Each comes with participants, a minimal idiomatic implementation, tests that pin its behaviour, thread-safety and memory notes, and the traps that break it (decorator order, observer leaks, mutable prototypes, state explosion). Reviews implementations for wrong participants, leaking abstractions, broken equality in flyweights, non-thread-safe singletons and visitors that must change with every new type. Use when implementing a specific design pattern or checking an implementation.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/gof-pattern-implementer",
+      "files": [
+        "SKILL.md",
+        "references/behavioural.md",
+        "references/creational-structural.md"
+      ],
+      "references": [
+        "references/behavioural.md",
+        "references/creational-structural.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/gof-pattern-implementer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/gof-pattern-implementer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/gof-pattern-implementer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/gof-pattern-implementer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill gof-pattern-implementer"
     },
     {
       "name": "hexagonal-architecture-refactorer",

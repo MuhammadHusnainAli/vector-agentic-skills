@@ -5,6 +5,6 @@
   "scripts_optional": true,
   "groups": [
     {"title": "Architecture styles", "skills": ["microservices-boundary-designer", "monolith-to-microservices-planner", "modular-monolith-designer", "event-driven-architecture-designer", "hexagonal-architecture-refactorer", "clean-architecture-layer-reviewer", "serverless-architecture-evaluator"]},
-    {"title": "Design patterns", "skills": ["design-pattern-selector"]}
+    {"title": "Design patterns", "skills": ["design-pattern-selector", "gof-pattern-implementer"]}
   ]
 }

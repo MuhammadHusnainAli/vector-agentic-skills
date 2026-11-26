@@ -21,12 +21,13 @@ Make and document architecture decisions that hold up: microservice boundaries, 
 | Skill | What it does | Scripts |
 |-------|--------------|---------|
 | [design-pattern-selector](design-pattern-selector/SKILL.md) | Pick the right design pattern for a concrete problem, or none, by starting from the force that hurts (variation in behaviour, object creation, incompatible interfaces, cross-cutting concerns, state-dependent behaviour, notification, complex construction) instead of from a pattern catalogue. Covers the GoF creational, structural and behavioural patterns, enterprise patterns (repository, unit of work, specification, service layer), resilience and concurrency patterns, and their modern idioms (functions instead of strategies, closures instead of commands, language features like sealed types, pattern matching, decorators and generics), with a problem-to-pattern decision table, cost of each pattern, and the simplest alternative to try first. Reviews code for pattern-itis, singletons as global state and duplicated conditionals that need a pattern. | - |
+| [gof-pattern-implementer](gof-pattern-implementer/SKILL.md) | Implement Gang of Four design patterns correctly and idiomatically in Python, TypeScript, Java, C#, Go, Kotlin and Rust: Factory Method, Abstract Factory, Builder, Prototype, Singleton (via DI scope), Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy, Chain of Responsibility, Command, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method and Visitor. Each comes with participants, a minimal idiomatic implementation, tests that pin its behaviour, thread-safety and memory notes, and the traps that break it (decorator order, observer leaks, mutable prototypes, state explosion). Reviews implementations for wrong participants, leaking abstractions, broken equality in flyweights, non-thread-safe singletons and visitors that must change with every new type. | - |
 
 ## Install
 
 ```bash
 # Any agent (Claude Code, Codex, Cursor, ...)
-npx skills add https://agenticskills.vector-ai-lab.com --skill microservices-boundary-designer --skill monolith-to-microservices-planner --skill modular-monolith-designer --skill event-driven-architecture-designer --skill hexagonal-architecture-refactorer --skill clean-architecture-layer-reviewer --skill serverless-architecture-evaluator --skill design-pattern-selector
+npx skills add https://agenticskills.vector-ai-lab.com --skill microservices-boundary-designer --skill monolith-to-microservices-planner --skill modular-monolith-designer --skill event-driven-architecture-designer --skill hexagonal-architecture-refactorer --skill clean-architecture-layer-reviewer --skill serverless-architecture-evaluator --skill design-pattern-selector --skill gof-pattern-implementer
 
 # Claude Code plugin with every Software Architecture & Design skill
 /plugin marketplace add MuhammadHusnainAli/vector-agentic-skills
