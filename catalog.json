@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 267,
+  "skill_count": 268,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 96,
+      "skill_count": 97,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 18,
+          "skill_count": 19,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -237,7 +237,8 @@
             "ddd-aggregate-designer",
             "event-storming-facilitator",
             "ubiquitous-language-glossary-builder",
-            "cqrs-event-sourcing-designer"
+            "cqrs-event-sourcing-designer",
+            "domain-event-catalog-writer"
           ],
           "groups": [
             {
@@ -270,7 +271,8 @@
                 "ddd-aggregate-designer",
                 "event-storming-facilitator",
                 "ubiquitous-language-glossary-builder",
-                "cqrs-event-sourcing-designer"
+                "cqrs-event-sourcing-designer",
+                "domain-event-catalog-writer"
               ]
             }
           ]
@@ -7943,6 +7945,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/design-pattern-selector.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/design-pattern-selector",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill design-pattern-selector"
+    },
+    {
+      "name": "domain-event-catalog-writer",
+      "title": "Domain Event Catalogue Writer",
+      "description": "Write and maintain a catalogue of domain and integration events that teams can discover, trust and evolve: per-event documentation (meaning, trigger, producer, consumers, payload schema, examples, ordering key, delivery guarantees, versioning and deprecation), naming conventions, ownership, AsyncAPI specifications for channels and messages, CloudEvents envelopes, schema registry links, generated catalogue sites (EventCatalog, Backstage, AsyncAPI Studio), consumer registration, change management with compatibility checks in CI, and documenting flows across events. Includes an event entry template, AsyncAPI example and governance checklist. Reviews catalogues for events without owners, undocumented consumers, schema in prose only, breaking changes without new versions, CRUD-shaped event names and stale documentation. Use when documenting events, setting up an event catalogue or governing event changes.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/domain-event-catalog-writer",
+      "files": [
+        "SKILL.md",
+        "references/asyncapi-and-governance.md",
+        "references/catalogue-structure.md"
+      ],
+      "references": [
+        "references/asyncapi-and-governance.md",
+        "references/catalogue-structure.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/domain-event-catalog-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/domain-event-catalog-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/domain-event-catalog-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/domain-event-catalog-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill domain-event-catalog-writer"
     },
     {
       "name": "event-driven-architecture-designer",
