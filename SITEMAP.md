@@ -2,7 +2,7 @@
 
 # Sitemap
 
-Index of all 264 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
+Index of all 265 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
 
 | Category | Sub-category | Skills | Plugin |
 |----------|--------------|--------|--------|
@@ -10,7 +10,7 @@ Index of all 264 skills. Browse them at [agenticskills.vector-ai-lab.com](https:
 | [Programming](skills/programming/README.md) | [Python](skills/programming/python/README.md) | 13 | `python-skills` |
 | [Programming](skills/programming/README.md) | [Rust](skills/programming/rust/README.md) | 7 | `rust-skills` |
 | [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 47 | `backend-apis-skills` |
-| [Programming](skills/programming/README.md) | [Software Architecture & Design](skills/programming/software-architecture/README.md) | 15 | `software-architecture-skills` |
+| [Programming](skills/programming/README.md) | [Software Architecture & Design](skills/programming/software-architecture/README.md) | 16 | `software-architecture-skills` |
 | [Productivity](skills/productivity/README.md) | [Excel](skills/productivity/excel/README.md) | 3 | `excel-skills` |
 | [AI & Machine Learning](skills/ai-ml/README.md) | [Classical Machine Learning](skills/ai-ml/classical-ml/README.md) | 45 | `classical-ml-skills` |
 | [Manufacturing & Industrial Operations](skills/manufacturing/README.md) | [Quality Management & ISO 9001](skills/manufacturing/quality-management/README.md) | 42 | `quality-management-skills` |
@@ -144,6 +144,7 @@ Make and document architecture decisions that hold up: microservice boundaries, 
 | **anti-pattern-detector** | Find and prioritise design and architecture anti-patterns in a codebase, with evidence and a fix for each: code-level (god class, feature envy, shotgun surgery, primitive obsession, long parameter lists, anaemic domain model, boolean flags, temporal coupling), design-level (singleton abuse, service locator, inheritance for reuse, leaky abstractions, golden hammer) and architecture-level (big ball of mud, distributed monolith, shared database, chatty services, cyclic dependencies, god service, lava flow, vendor lock-in by accident). | [SKILL.md](skills/programming/software-architecture/anti-pattern-detector/SKILL.md), [anti-pattern-catalogue.md](skills/programming/software-architecture/anti-pattern-detector/references/anti-pattern-catalogue.md), [detection-signals.md](skills/programming/software-architecture/anti-pattern-detector/references/detection-signals.md) |
 | **ddd-bounded-context-mapper** | Identify bounded contexts and draw the context map that shows how they relate, using strategic domain-driven design: subdomain classification (core, supporting, generic) to decide where to invest, finding context boundaries from language shifts, business capabilities and team ownership, the context map relationship patterns (partnership, shared kernel, customer-supplier, conformist, anticorruption layer, open host service, published language, separate ways, big ball of mud), upstream/downstream power dynamics, translation at boundaries, mapping contexts to teams, modules and services, and the Bounded Context Canvas. Produces a context map diagram (Mermaid or Context Mapper DSL) and canvases. Reviews models for one giant model shared by everyone, contexts split by technical layers, shared kernels that grow without governance, missing anticorruption layers around legacy and core subdomains outsourced to generic tools. | [SKILL.md](skills/programming/software-architecture/ddd-bounded-context-mapper/SKILL.md), [context-discovery.md](skills/programming/software-architecture/ddd-bounded-context-mapper/references/context-discovery.md), [context-map-notation.md](skills/programming/software-architecture/ddd-bounded-context-mapper/references/context-map-notation.md) |
 | **ddd-aggregate-designer** | Design DDD aggregates that protect business invariants and stay small enough to perform under concurrency: finding true invariants (rules that must hold at every commit), Vernon's rules (protect invariants inside boundaries, design small aggregates, reference other aggregates by ID, update other aggregates with eventual consistency), entities vs value objects, aggregate roots as the only entry point, optimistic concurrency with versions, domain events from aggregates, repositories per aggregate, sizing against contention and load, and the Aggregate Design Canvas. Includes code in Java, C#, TypeScript and Python. Reviews models for large aggregates that lock everything, object graphs loaded through references, invariants enforced in services, multiple aggregates modified in one transaction, public setters and missing version checks. | [SKILL.md](skills/programming/software-architecture/ddd-aggregate-designer/SKILL.md), [aggregate-code.md](skills/programming/software-architecture/ddd-aggregate-designer/references/aggregate-code.md), [aggregate-design.md](skills/programming/software-architecture/ddd-aggregate-designer/references/aggregate-design.md) |
+| **event-storming-facilitator** | Plan and facilitate EventStorming workshops (Big Picture, Process Level and Design Level) in person or remote, and turn the results into architecture decisions: inviting the right mix of domain experts and engineers, room or Miro/Mural board setup, the colour grammar (domain events, commands, actors, policies, read models, external systems, aggregates, hotspots), chaotic exploration, enforcing the timeline, pivotal events and swimlanes, walking the narrative forwards and backwards, capturing hotspots and opportunities, Process Level modelling of policies and read models, Design Level aggregates, and outputs for bounded contexts, event catalogues and backlogs. Includes agendas, facilitator scripts, prompts for stuck moments, remote templates and a digitising checklist. Reviews sessions for missing domain experts, jumping to solutions, CRUD events, unresolved hotspots and outputs that never reach the backlog. | [SKILL.md](skills/programming/software-architecture/event-storming-facilitator/SKILL.md), [from-board-to-architecture.md](skills/programming/software-architecture/event-storming-facilitator/references/from-board-to-architecture.md), [workshop-playbook.md](skills/programming/software-architecture/event-storming-facilitator/references/workshop-playbook.md) |
 
 ## Productivity / Excel
 
@@ -453,7 +454,8 @@ skills/
 │       ├── dependency-injection-refactorer/  SKILL.md + references/
 │       ├── anti-pattern-detector/  SKILL.md + references/
 │       ├── ddd-bounded-context-mapper/  SKILL.md + references/
-│       └── ddd-aggregate-designer/  SKILL.md + references/
+│       ├── ddd-aggregate-designer/  SKILL.md + references/
+│       └── event-storming-facilitator/  SKILL.md + references/
 ├── productivity/
 │   └── excel/
 │       ├── excel-advanced-formulas/  SKILL.md + references/ + scripts/

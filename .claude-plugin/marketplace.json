@@ -143,7 +143,8 @@
         "./skills/programming/software-architecture/dependency-injection-refactorer",
         "./skills/programming/software-architecture/anti-pattern-detector",
         "./skills/programming/software-architecture/ddd-bounded-context-mapper",
-        "./skills/programming/software-architecture/ddd-aggregate-designer"
+        "./skills/programming/software-architecture/ddd-aggregate-designer",
+        "./skills/programming/software-architecture/event-storming-facilitator"
       ]
     },
     {

@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 264,
+  "skill_count": 265,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 93,
+      "skill_count": 94,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 15,
+          "skill_count": 16,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -234,7 +234,8 @@
             "dependency-injection-refactorer",
             "anti-pattern-detector",
             "ddd-bounded-context-mapper",
-            "ddd-aggregate-designer"
+            "ddd-aggregate-designer",
+            "event-storming-facilitator"
           ],
           "groups": [
             {
@@ -264,7 +265,8 @@
               "title": "Domain-driven design",
               "skills": [
                 "ddd-bounded-context-mapper",
-                "ddd-aggregate-designer"
+                "ddd-aggregate-designer",
+                "event-storming-facilitator"
               ]
             }
           ]
@@ -7937,6 +7939,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/event-driven-architecture-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/event-driven-architecture-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill event-driven-architecture-designer"
+    },
+    {
+      "name": "event-storming-facilitator",
+      "title": "EventStorming Facilitator",
+      "description": "Plan and facilitate EventStorming workshops (Big Picture, Process Level and Design Level) in person or remote, and turn the results into architecture decisions: inviting the right mix of domain experts and engineers, room or Miro/Mural board setup, the colour grammar (domain events, commands, actors, policies, read models, external systems, aggregates, hotspots), chaotic exploration, enforcing the timeline, pivotal events and swimlanes, walking the narrative forwards and backwards, capturing hotspots and opportunities, Process Level modelling of policies and read models, Design Level aggregates, and outputs for bounded contexts, event catalogues and backlogs. Includes agendas, facilitator scripts, prompts for stuck moments, remote templates and a digitising checklist. Reviews sessions for missing domain experts, jumping to solutions, CRUD events, unresolved hotspots and outputs that never reach the backlog. Use when preparing, running or following up an EventStorming session.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/event-storming-facilitator",
+      "files": [
+        "SKILL.md",
+        "references/from-board-to-architecture.md",
+        "references/workshop-playbook.md"
+      ],
+      "references": [
+        "references/from-board-to-architecture.md",
+        "references/workshop-playbook.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/event-storming-facilitator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/event-storming-facilitator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/event-storming-facilitator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/event-storming-facilitator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill event-storming-facilitator"
     },
     {
       "name": "gof-pattern-implementer",
