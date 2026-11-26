@@ -64,3 +64,14 @@ t 'adr_index: broken link' 1 'AD003 [error] 0001-use-kafka.md: broken link to be
 t 'adr_index: stale proposal' 1 'AD008 [info] 0004-adopt-kubernetes.md: proposed 271 days ago' "$AI" "$FX/ar/adr_bad" --today 2026-11-27
 t 'adr_index: stale index' 1 'AD009 [error]' "$AI" "$FX/ar/adr_bad" --check "$FX/ar/adr_bad/README.md" --today 2026-11-27
 t 'adr_index: not a folder exits 2' 2 'is not a directory' "$AI" "$FX/ar/nope"
+
+# ---- Quality attributes and trade-offs
+SBU="$AR/non-functional-requirements-definer/scripts/slo_budget.py"
+t 'slo_budget: downtime for 99.95' 0 'Downtime allowed   21.6 min per period, 43.2 s/day, 5.0 min/week, 4.38 h/year' "$SBU" --slo 99.95
+t 'slo_budget: burn-rate page threshold' 0 'page   burn >=  14.4 (error rate >= 0.720%)' "$SBU" --slo 99.95
+t 'slo_budget: request budget' 0 'Bad requests       120,000 of 120,000,000 per period' "$SBU" --slo 99.9 --period 28d --requests 120M
+t 'slo_budget: composite below SLO' 1 'SB001 [warning] dependencies allow at most 99.8401% < SLO 99.95%' "$SBU" --slo 99.95 --part lb=99.99 --part api=99.95x3 --part db=99.95 --part psp=99.9
+t 'slo_budget: budget exhausted' 1 'SB002 [warning] 130% of the error budget spent' "$SBU" --slo 99.9 --bad 52000 --total 40M --elapsed 12d
+t 'slo_budget: burn projection' 1 'SB003 [warning] burn rate 1.25: budget runs out in 12.00 d, before the period ends in 18.00 d' "$SBU" --slo 99.9 --bad 20000 --total 40M --elapsed 12d
+t 'slo_budget: four nines note' 0 'SB004 [info] 99.99% allows 4.3 min per 30 days' "$SBU" --slo 99.99
+t 'slo_budget: bad part exits 2' 2 'expected NAME=AVAILABILITY' "$SBU" --slo 99.9 --part api

@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 282,
+  "skill_count": 283,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 111,
+      "skill_count": 112,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 33,
+          "skill_count": 34,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -252,7 +252,8 @@
             "sequence-diagram-generator",
             "mermaid-diagram-writer",
             "technical-design-doc-writer",
-            "rfc-proposal-writer"
+            "rfc-proposal-writer",
+            "non-functional-requirements-definer"
           ],
           "groups": [
             {
@@ -311,6 +312,12 @@
                 "mermaid-diagram-writer",
                 "technical-design-doc-writer",
                 "rfc-proposal-writer"
+              ]
+            },
+            {
+              "title": "Quality attributes and trade-offs",
+              "skills": [
+                "non-functional-requirements-definer"
               ]
             }
           ]
@@ -8328,6 +8335,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/monolith-to-microservices-planner.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/monolith-to-microservices-planner",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill monolith-to-microservices-planner"
+    },
+    {
+      "name": "non-functional-requirements-definer",
+      "title": "Non-Functional Requirements Definer",
+      "description": "Define non-functional requirements (quality attributes) that are specific, measurable and testable instead of 'fast, secure and scalable': eliciting them with stakeholders, the ISO/IEC 25010 quality model as a checklist, quality attribute scenarios (source, stimulus, environment, artefact, response, measure), SLIs, SLOs and error budgets for availability and latency, performance, capacity, security, privacy, maintainability, operability and cost requirements, prioritising with utility trees, tracing NFRs to architecture decisions and fitness functions, and verifying them in tests and production. Ships slo_budget.py, which converts nines to downtime and error budgets, checks whether a chain of serial and redundant dependencies can meet the SLO, derives multiwindow burn-rate alert thresholds and tracks budget consumption. Reviews requirements for vague adjectives and SLOs above what dependencies allow. Use when writing or reviewing NFRs or SLOs.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/non-functional-requirements-definer",
+      "files": [
+        "SKILL.md",
+        "references/nfr-catalogue.md",
+        "references/slo-and-error-budgets.md",
+        "scripts/slo_budget.py"
+      ],
+      "references": [
+        "references/nfr-catalogue.md",
+        "references/slo-and-error-budgets.md"
+      ],
+      "scripts": [
+        "scripts/slo_budget.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/non-functional-requirements-definer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/non-functional-requirements-definer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/non-functional-requirements-definer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/non-functional-requirements-definer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill non-functional-requirements-definer"
     },
     {
       "name": "observer-pattern-implementer",
