@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 270,
+  "skill_count": 271,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 99,
+      "skill_count": 100,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 21,
+          "skill_count": 22,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -240,7 +240,8 @@
             "cqrs-event-sourcing-designer",
             "domain-event-catalog-writer",
             "system-design-interview-coach",
-            "scalability-bottleneck-analyzer"
+            "scalability-bottleneck-analyzer",
+            "capacity-estimation-calculator"
           ],
           "groups": [
             {
@@ -281,7 +282,8 @@
               "title": "System design",
               "skills": [
                 "system-design-interview-coach",
-                "scalability-bottleneck-analyzer"
+                "scalability-bottleneck-analyzer",
+                "capacity-estimation-calculator"
               ]
             }
           ]
@@ -7807,6 +7809,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/anti-pattern-detector.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/anti-pattern-detector",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill anti-pattern-detector"
+    },
+    {
+      "name": "capacity-estimation-calculator",
+      "title": "Capacity Estimation Calculator",
+      "description": "Produce back-of-envelope capacity estimates that are fast, explicit about assumptions and good enough to choose an architecture: requests per second from users and actions, peak factors, read/write ratios, storage growth with retention and replication, ingress and egress bandwidth, cache size from the 80/20 rule and measured hot sets, server and shard counts, plus sanity checks against known hardware and service limits. Ships estimate.py, which turns DAU or per-day totals, object and response sizes, retention, replication and peak factor into average and peak rates, storage per day/year/retained, bandwidth, cache memory and app servers with formulas shown, and flags thresholds that change the design (write-heavy primaries, multi-TB data, CDN-scale egress, TB-scale caches). Reviews estimates for missing peak factors, mixed decimal/binary units, ignored replication and indexes, and false precision. Use when sizing a new system, a design document or an interview answer.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/capacity-estimation-calculator",
+      "files": [
+        "SKILL.md",
+        "references/estimation-method.md",
+        "references/reference-numbers.md",
+        "scripts/estimate.py"
+      ],
+      "references": [
+        "references/estimation-method.md",
+        "references/reference-numbers.md"
+      ],
+      "scripts": [
+        "scripts/estimate.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/capacity-estimation-calculator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/capacity-estimation-calculator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/capacity-estimation-calculator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/capacity-estimation-calculator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill capacity-estimation-calculator"
     },
     {
       "name": "clean-architecture-layer-reviewer",

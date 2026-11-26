@@ -29,3 +29,11 @@ t 'queue_model: bottleneck and rate at target' 1 'QM004 [info] bottleneck db: ma
 t 'queue_model: healthy path' 0 'End to end at 500 req/s: mean 34.1 ms, p99 <= 53.5 ms' "$QM" --rate 500 --stage api:20:32 --stage db:4:8:3 --target-ms 100
 t 'queue_model: high utilisation warning' 1 'QM002 [warning] db at 90% utilisation' "$QM" --rate 600 --stage api:20:32 --stage db:4:8:3
 t 'queue_model: bad stage exits 2' 2 'expected NAME:SERVICE_MS:SERVERS' "$QM" --rate 10 --stage api:20
+ES="$AR/capacity-estimation-calculator/scripts/estimate.py"
+t 'estimate: rates from DAU' 0 'Reads        10,000,000,000/day = 115,741/s avg, 347,222/s peak  (write:read 1:50)' "$ES" --dau 100M --writes-per-user 2 --reads-per-user 100 --object-size 1KB --response-size 2KB
+t 'estimate: storage with replication' 0 'Retained     365.0 TB over 5 years; 1.1 PB with 3x replication' "$ES" --dau 100M --writes-per-user 2 --reads-per-user 100 --object-size 1KB --response-size 2KB
+t 'estimate: servers' 0 'App servers  102 = 354,167 peak req/s / (5,000 req/s x 0.7 utilisation)' "$ES" --dau 100M --writes-per-user 2 --reads-per-user 100 --object-size 1KB --response-size 2KB
+t 'estimate: write-heavy note' 0 'CE001 [info] peak writes 6,944/s' "$ES" --dau 100M --writes-per-user 2 --reads-per-user 100 --object-size 1KB --response-size 2KB
+t 'estimate: url shortener totals' 0 'Cache        33.0 GB = 0.2 x one day of reads (165.0 GB)' "$ES" --writes-per-day 3.3M --reads-per-day 330M --object-size 500B --retention-years 10
+t 'estimate: no traffic exits 2' 2 'no traffic' "$ES" --dau 1M
+t 'estimate: bad size exits 2' 2 'expected a size' "$ES" --dau 1M --reads-per-user 5 --object-size 2XB
