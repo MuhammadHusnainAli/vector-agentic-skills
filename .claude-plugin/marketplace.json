@@ -137,7 +137,8 @@
         "./skills/programming/software-architecture/clean-architecture-layer-reviewer",
         "./skills/programming/software-architecture/serverless-architecture-evaluator",
         "./skills/programming/software-architecture/design-pattern-selector",
-        "./skills/programming/software-architecture/gof-pattern-implementer"
+        "./skills/programming/software-architecture/gof-pattern-implementer",
+        "./skills/programming/software-architecture/strategy-pattern-refactorer"
       ]
     },
     {
