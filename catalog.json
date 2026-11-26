@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 234,
+  "skill_count": 235,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 63,
+      "skill_count": 64,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 32,
+          "skill_count": 33,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -106,7 +106,8 @@
             "orm-repository-layer-writer",
             "database-connection-pool-tuner",
             "read-replica-routing-designer",
-            "third-party-api-client-generator"
+            "third-party-api-client-generator",
+            "api-rate-limit-handler-writer"
           ],
           "groups": [
             {
@@ -168,7 +169,8 @@
             {
               "title": "API integration",
               "skills": [
-                "third-party-api-client-generator"
+                "third-party-api-client-generator",
+                "api-rate-limit-handler-writer"
               ]
             }
           ]
@@ -5747,6 +5749,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/api-pagination-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/api-pagination-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill api-pagination-designer"
+    },
+    {
+      "name": "api-rate-limit-handler-writer",
+      "title": "API Rate Limit Handler Writer",
+      "description": "Implement rate limiting on both sides of an API: enforcing limits on your own API (token bucket, GCRA, sliding window counter, concurrency limits, per key/user/IP/tenant/endpoint, cost-based limits) with correct 429 responses and RateLimit/Retry-After headers, distributed enforcement with Redis Lua scripts, and designs that hold at hundreds of thousands to a million requests per second (edge limits, local token buckets with periodic global sync, sharded counters, fail-open policies); and respecting limits when calling other APIs (client-side buckets matching published quotas, reading rate-limit headers, Retry-After backoff, adaptive concurrency, queueing bulk work, multi-instance coordination). Reviews implementations for fixed windows that allow double bursts, per-instance limits mistaken for global ones, missing headers, retry storms after 429s, Redis round trips per request at extreme scale and fail-closed outages. Use when adding rate limits, quotas or throttling, or integrating with rate-limited APIs.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/api-rate-limit-handler-writer",
+      "files": [
+        "SKILL.md",
+        "references/limiter-algorithms.md",
+        "references/limits-at-scale.md"
+      ],
+      "references": [
+        "references/limiter-algorithms.md",
+        "references/limits-at-scale.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/api-rate-limit-handler-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/api-rate-limit-handler-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/api-rate-limit-handler-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/api-rate-limit-handler-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill api-rate-limit-handler-writer"
     },
     {
       "name": "background-job-queue-designer",
