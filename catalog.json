@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 284,
+  "skill_count": 285,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 113,
+      "skill_count": 114,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 35,
+          "skill_count": 36,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -254,7 +254,8 @@
             "technical-design-doc-writer",
             "rfc-proposal-writer",
             "non-functional-requirements-definer",
-            "architecture-tradeoff-analyzer"
+            "architecture-tradeoff-analyzer",
+            "cap-theorem-tradeoff-explainer"
           ],
           "groups": [
             {
@@ -319,7 +320,8 @@
               "title": "Quality attributes and trade-offs",
               "skills": [
                 "non-functional-requirements-definer",
-                "architecture-tradeoff-analyzer"
+                "architecture-tradeoff-analyzer",
+                "cap-theorem-tradeoff-explainer"
               ]
             }
           ]
@@ -7947,6 +7949,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/c4-model-diagram-generator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/c4-model-diagram-generator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill c4-model-diagram-generator"
+    },
+    {
+      "name": "cap-theorem-tradeoff-explainer",
+      "title": "CAP Theorem Trade-off Explainer",
+      "description": "Explain CAP and PACELC accurately and turn them into concrete design decisions: what CAP actually states (linearizability vs availability during a network partition), common misreadings ('pick two', 'CA systems'), PACELC's latency vs consistency trade-off when there is no partition, the consistency spectrum (linearizable, sequential, causal, read-your-writes, monotonic, bounded staleness, eventual), how real databases position themselves and which knobs move them (Postgres/MySQL replication modes, Cassandra/Dynamo quorum levels, DynamoDB and Cosmos DB consistency options, MongoDB read/write concerns, Spanner, CockroachDB), per-operation choices within one system, and user-facing consequences of each choice. Includes partition walk-throughs and a decision guide by use case. Reviews designs for stale reads where linearizability is needed and multi-region writes without conflict resolution. Use when reasoning about consistency and availability in distributed data.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/cap-theorem-tradeoff-explainer",
+      "files": [
+        "SKILL.md",
+        "references/consistency-models.md",
+        "references/database-knobs.md"
+      ],
+      "references": [
+        "references/consistency-models.md",
+        "references/database-knobs.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/cap-theorem-tradeoff-explainer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/cap-theorem-tradeoff-explainer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/cap-theorem-tradeoff-explainer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/cap-theorem-tradeoff-explainer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill cap-theorem-tradeoff-explainer"
     },
     {
       "name": "capacity-estimation-calculator",
