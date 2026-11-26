@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 263,
+  "skill_count": 264,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 92,
+      "skill_count": 93,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 14,
+          "skill_count": 15,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -233,7 +233,8 @@
             "observer-pattern-implementer",
             "dependency-injection-refactorer",
             "anti-pattern-detector",
-            "ddd-bounded-context-mapper"
+            "ddd-bounded-context-mapper",
+            "ddd-aggregate-designer"
           ],
           "groups": [
             {
@@ -262,7 +263,8 @@
             {
               "title": "Domain-driven design",
               "skills": [
-                "ddd-bounded-context-mapper"
+                "ddd-bounded-context-mapper",
+                "ddd-aggregate-designer"
               ]
             }
           ]
@@ -7815,6 +7817,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/clean-architecture-layer-reviewer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/clean-architecture-layer-reviewer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill clean-architecture-layer-reviewer"
+    },
+    {
+      "name": "ddd-aggregate-designer",
+      "title": "DDD Aggregate Designer",
+      "description": "Design DDD aggregates that protect business invariants and stay small enough to perform under concurrency: finding true invariants (rules that must hold at every commit), Vernon's rules (protect invariants inside boundaries, design small aggregates, reference other aggregates by ID, update other aggregates with eventual consistency), entities vs value objects, aggregate roots as the only entry point, optimistic concurrency with versions, domain events from aggregates, repositories per aggregate, sizing against contention and load, and the Aggregate Design Canvas. Includes code in Java, C#, TypeScript and Python. Reviews models for large aggregates that lock everything, object graphs loaded through references, invariants enforced in services, multiple aggregates modified in one transaction, public setters and missing version checks. Use when modelling aggregates or fixing concurrency conflicts and bloated domain models.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/ddd-aggregate-designer",
+      "files": [
+        "SKILL.md",
+        "references/aggregate-code.md",
+        "references/aggregate-design.md"
+      ],
+      "references": [
+        "references/aggregate-code.md",
+        "references/aggregate-design.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/ddd-aggregate-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/ddd-aggregate-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/ddd-aggregate-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/ddd-aggregate-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill ddd-aggregate-designer"
     },
     {
       "name": "ddd-bounded-context-mapper",
