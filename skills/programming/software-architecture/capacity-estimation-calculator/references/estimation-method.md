@@ -30,8 +30,8 @@ storage 400 GB/day, 146 TB/year before replication.
 ## Worked example: photo sharing
 
 10M DAU, 0.2 uploads/user/day at 2 MB, 50 views/user/day at 200 KB (resized): ingress 4 TB/day (~46 MB/s), egress
-100 TB/day (~9.3 Gbit/s average, ~28 Gbit/s peak) -> CDN mandatory; storage 1.5 PB/year with replicas -> object storage
-with lifecycle tiers.
+100 TB/day (~9.3 Gbit/s average, ~28 Gbit/s peak) -> CDN mandatory; storage ~1.5 PB/year before replication (~4.4 PB
+with 3 copies) -> object storage with lifecycle tiers and erasure coding rather than full replicas.
 
 ## Sensitivity
 
