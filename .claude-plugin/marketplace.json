@@ -145,7 +145,8 @@
         "./skills/programming/software-architecture/ddd-bounded-context-mapper",
         "./skills/programming/software-architecture/ddd-aggregate-designer",
         "./skills/programming/software-architecture/event-storming-facilitator",
-        "./skills/programming/software-architecture/ubiquitous-language-glossary-builder"
+        "./skills/programming/software-architecture/ubiquitous-language-glossary-builder",
+        "./skills/programming/software-architecture/cqrs-event-sourcing-designer"
       ]
     },
     {

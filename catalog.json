@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 266,
+  "skill_count": 267,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 95,
+      "skill_count": 96,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 17,
+          "skill_count": 18,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -236,7 +236,8 @@
             "ddd-bounded-context-mapper",
             "ddd-aggregate-designer",
             "event-storming-facilitator",
-            "ubiquitous-language-glossary-builder"
+            "ubiquitous-language-glossary-builder",
+            "cqrs-event-sourcing-designer"
           ],
           "groups": [
             {
@@ -268,7 +269,8 @@
                 "ddd-bounded-context-mapper",
                 "ddd-aggregate-designer",
                 "event-storming-facilitator",
-                "ubiquitous-language-glossary-builder"
+                "ubiquitous-language-glossary-builder",
+                "cqrs-event-sourcing-designer"
               ]
             }
           ]
@@ -7821,6 +7823,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/clean-architecture-layer-reviewer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/clean-architecture-layer-reviewer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill clean-architecture-layer-reviewer"
+    },
+    {
+      "name": "cqrs-event-sourcing-designer",
+      "title": "CQRS and Event Sourcing Designer",
+      "description": "Decide whether CQRS and/or event sourcing fit, and design them so they stay operable for years: CQRS without event sourcing as the common case, event-sourced aggregates (decide/evolve functions, append with expected version), event store choice (EventStoreDB/Kurrent, Marten, Axon, DynamoDB or PostgreSQL tables), projections and read models with checkpoints, rebuilds and replays, snapshots, event schema evolution (upcasting, weak schema, versioned events, copy-and-transform), GDPR and crypto-shredding, eventual consistency in the UI, idempotent projections, testing with given-when-then, and operational concerns (projection lag, store growth). Reviews designs for event sourcing everywhere, CRUD events, events without versioning, read models queried for decisions, projections that can't be rebuilt, missing optimistic concurrency and personal data in immutable events. Use when designing CQRS, event sourcing or read models.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/cqrs-event-sourcing-designer",
+      "files": [
+        "SKILL.md",
+        "references/event-sourcing-design.md",
+        "references/projections-and-operations.md"
+      ],
+      "references": [
+        "references/event-sourcing-design.md",
+        "references/projections-and-operations.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/cqrs-event-sourcing-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/cqrs-event-sourcing-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/cqrs-event-sourcing-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/cqrs-event-sourcing-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill cqrs-event-sourcing-designer"
     },
     {
       "name": "ddd-aggregate-designer",
