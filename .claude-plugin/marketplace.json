@@ -107,7 +107,8 @@
         "./skills/programming/backend-apis/third-party-api-client-generator",
         "./skills/programming/backend-apis/api-rate-limit-handler-writer",
         "./skills/programming/backend-apis/retry-backoff-policy-designer",
-        "./skills/programming/backend-apis/stripe-payment-integration-guide"
+        "./skills/programming/backend-apis/stripe-payment-integration-guide",
+        "./skills/programming/backend-apis/webhook-signature-verifier-writer"
       ]
     },
     {
