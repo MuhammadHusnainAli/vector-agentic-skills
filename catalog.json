@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 231,
+  "skill_count": 232,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 60,
+      "skill_count": 61,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 29,
+          "skill_count": 30,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -103,7 +103,8 @@
             "webhook-receiver-builder",
             "redis-cache-strategy-designer",
             "cache-aside-pattern-implementer",
-            "orm-repository-layer-writer"
+            "orm-repository-layer-writer",
+            "database-connection-pool-tuner"
           ],
           "groups": [
             {
@@ -157,7 +158,8 @@
               "skills": [
                 "redis-cache-strategy-designer",
                 "cache-aside-pattern-implementer",
-                "orm-repository-layer-writer"
+                "orm-repository-layer-writer",
+                "database-connection-pool-tuner"
               ]
             }
           ]
@@ -5811,6 +5813,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/celery-task-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/celery-task-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill celery-task-writer"
+    },
+    {
+      "name": "database-connection-pool-tuner",
+      "title": "Database Connection Pool Tuner",
+      "description": "Size and tune database connection pools from first principles instead of guesswork: connection hold time, Little's law for busy connections, Erlang C for the chance and length of waits, per-instance pools vs fleet-wide totals at the autoscaling ceiling, database parallel capacity (cores x 2) versus max_connections, external poolers (PgBouncer transaction mode, RDS Proxy, ProxySQL, Odyssey) and their trade-offs (prepared statements, session state), pool settings (min/max, acquire timeout, idle and max lifetime, validation, leak detection) for HikariCP, SQLAlchemy, node-postgres/Prisma, Go database/sql, pgx and .NET, serverless connection storms, and monitoring pool wait time. Ships pool_size.py, which recommends the smallest pool that keeps waits rare and flags totals over the database limit, fleet-wide concurrency beyond database capacity, oversized pools and long-held connections. Use when tuning pools, fixing 'too many connections' or pool timeout errors, or planning database capacity for scaling out.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/database-connection-pool-tuner",
+      "files": [
+        "SKILL.md",
+        "references/driver-settings.md",
+        "references/pool-math-and-poolers.md",
+        "scripts/pool_size.py"
+      ],
+      "references": [
+        "references/driver-settings.md",
+        "references/pool-math-and-poolers.md"
+      ],
+      "scripts": [
+        "scripts/pool_size.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/database-connection-pool-tuner/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/database-connection-pool-tuner/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/database-connection-pool-tuner.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/database-connection-pool-tuner",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill database-connection-pool-tuner"
     },
     {
       "name": "graphql-dataloader-n-plus-one-fixer",

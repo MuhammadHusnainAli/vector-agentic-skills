@@ -120,3 +120,13 @@ t 'cache_sizing: stampede warning' 1 'RC002 [warn] 874 concurrent misses' "$CS" 
 t 'cache_sizing: capacity from memory' 1 'Cached items          1,579,779 (79.0% of items)' "$CS" --items 2000000 --cache-gb 4 --reads 50000 --zipf 0.9 --value-bytes 2000
 t 'cache_sizing: healthy small cache' 0 'Estimated hit rate    97.0%' "$CS" --items 2000000 --cache-gb 4 --reads 50000 --zipf 0.9 --value-bytes 2000 --stampede-limit 50
 t 'cache_sizing: missing size exits 2' 2 'one of the arguments --cache-items --cache-gb is required' "$CS" --items 10 --reads 10
+PZ="$BE/database-connection-pool-tuner/scripts/pool_size.py"
+t 'pool_size: recommended pool via Erlang C' 1 'Pool per instance              19 (smallest with wait probability <= 5%)' \
+  "$PZ" --rps 2000 --instances 20 --max-instances 40 --queries-per-request 3 --query-ms 2 --db-max-connections 500 --db-cores 32
+t 'pool_size: total over database limit' 1 'PS001 [warn] 760 connections at 40 instances exceed 480 allowed' \
+  "$PZ" --rps 2000 --instances 20 --max-instances 40 --queries-per-request 3 --query-ms 2 --db-max-connections 500 --db-cores 32
+t 'pool_size: database parallelism' 1 'PS002 [warn] 240 busy connections fleet-wide vs ~64' \
+  "$PZ" --rps 2000 --instances 20 --max-instances 40 --queries-per-request 3 --query-ms 2 --db-max-connections 500 --db-cores 32
+t 'pool_size: undersized pool waits' 1 'PS005 [warn] pool 3: 70% of requests wait for a connection (mean 7.0 ms)' "$PZ" --rps 500 --instances 10 --query-ms 5 --pool 3
+t 'pool_size: small healthy service' 0 'Pool per instance              3 (smallest with wait probability <= 5%)' "$PZ" --rps 100 --instances 4 --query-ms 2 --queries-per-request 2
+t 'pool_size: bad instances exits 2' 2 'error:' "$PZ" --rps 100 --instances 4 --max-instances 2 --query-ms 2
