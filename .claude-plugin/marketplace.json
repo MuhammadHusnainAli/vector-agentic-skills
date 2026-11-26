@@ -132,7 +132,8 @@
         "./skills/programming/software-architecture/microservices-boundary-designer",
         "./skills/programming/software-architecture/monolith-to-microservices-planner",
         "./skills/programming/software-architecture/modular-monolith-designer",
-        "./skills/programming/software-architecture/event-driven-architecture-designer"
+        "./skills/programming/software-architecture/event-driven-architecture-designer",
+        "./skills/programming/software-architecture/hexagonal-architecture-refactorer"
       ]
     },
     {
