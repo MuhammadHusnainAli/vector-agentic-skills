@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 275,
+  "skill_count": 276,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 104,
+      "skill_count": 105,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 26,
+          "skill_count": 27,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -245,7 +245,8 @@
             "distributed-consensus-pattern-explainer",
             "saga-pattern-designer",
             "rate-limiter-system-designer",
-            "url-shortener-system-designer"
+            "url-shortener-system-designer",
+            "architecture-decision-record-writer"
           ],
           "groups": [
             {
@@ -292,6 +293,12 @@
                 "saga-pattern-designer",
                 "rate-limiter-system-designer",
                 "url-shortener-system-designer"
+              ]
+            },
+            {
+              "title": "Architecture documentation",
+              "skills": [
+                "architecture-decision-record-writer"
               ]
             }
           ]
@@ -7817,6 +7824,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/anti-pattern-detector.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/anti-pattern-detector",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill anti-pattern-detector"
+    },
+    {
+      "name": "architecture-decision-record-writer",
+      "title": "Architecture Decision Record Writer",
+      "description": "Write architecture decision records that future engineers can trust, and keep the ADR log healthy: when a decision deserves an ADR, templates (Nygard, MADR 4, Y-statements, Tyree-Akerman for heavyweight decisions), writing the context with forces and constraints, options with honest pros and cons, the decision with its rationale, consequences including negative ones, status lifecycle (proposed, accepted, rejected, deprecated, superseded), superseding instead of editing, review and approval flow in pull requests, linking ADRs to code and diagrams, and tooling. Ships adr_index.py, which checks an ADR folder for duplicate or missing numbers, broken links, one-way or missing supersession links, missing Context/Decision/Consequences sections, non-standard statuses and stale proposals, and generates or verifies the index table in a README for CI. Reviews ADRs for missing alternatives and edited accepted records. Use when writing ADRs or setting up an ADR practice.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/architecture-decision-record-writer",
+      "files": [
+        "SKILL.md",
+        "references/adr-practice.md",
+        "references/adr-templates.md",
+        "scripts/adr_index.py"
+      ],
+      "references": [
+        "references/adr-practice.md",
+        "references/adr-templates.md"
+      ],
+      "scripts": [
+        "scripts/adr_index.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/architecture-decision-record-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/architecture-decision-record-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/architecture-decision-record-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/architecture-decision-record-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill architecture-decision-record-writer"
     },
     {
       "name": "capacity-estimation-calculator",

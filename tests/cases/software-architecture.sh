@@ -52,3 +52,15 @@ t 'id_space: guessable links' 1 'ID003 [warning] a random guess hits a live ID w
 t 'id_space: too short' 1 'ID001 [warning] length 5 holds' "$IDS" --ids 36.5B --length 5
 t 'id_space: hex counter length' 0 'counter / sequence (encode an integer)      5' "$IDS" --ids 1M --alphabet hex
 t 'id_space: bad alphabet exits 2' 2 'at least 2 distinct characters' "$IDS" --ids 1M --alphabet aa
+
+# ---- Architecture documentation
+AI="$AR/architecture-decision-record-writer/scripts/adr_index.py"
+t 'adr_index: good folder with up-to-date index' 0 '0 errors, 0 warnings' "$AI" "$FX/ar/adr_good" --check "$FX/ar/adr_good/README.md"
+t 'adr_index: index table' 0 '| 0002 | [Use Redis for sessions](0002-use-redis-for-sessions.md) | Superseded | 2026-02-03 |' "$AI" "$FX/ar/adr_good" --index
+t 'adr_index: duplicate numbers' 1 'AD001 [error] 0001: duplicate number: 0001-use-graphql.md, 0001-use-kafka.md' "$AI" "$FX/ar/adr_bad" --today 2026-11-27
+t 'adr_index: superseded without link' 1 'AD004 [error] 0001-use-kafka.md: superseded but no link' "$AI" "$FX/ar/adr_bad" --today 2026-11-27
+t 'adr_index: one-way supersession' 1 "AD005 [warning] 0005-replace-rest-with-grpc.md: superseded by 0006-keep-rest.md, but 0006-keep-rest.md doesn't say" "$AI" "$FX/ar/adr_bad" --today 2026-11-27
+t 'adr_index: broken link' 1 'AD003 [error] 0001-use-kafka.md: broken link to benchmarks/kafka.md' "$AI" "$FX/ar/adr_bad" --today 2026-11-27
+t 'adr_index: stale proposal' 1 'AD008 [info] 0004-adopt-kubernetes.md: proposed 271 days ago' "$AI" "$FX/ar/adr_bad" --today 2026-11-27
+t 'adr_index: stale index' 1 'AD009 [error]' "$AI" "$FX/ar/adr_bad" --check "$FX/ar/adr_bad/README.md" --today 2026-11-27
+t 'adr_index: not a folder exits 2' 2 'is not a directory' "$AI" "$FX/ar/nope"
