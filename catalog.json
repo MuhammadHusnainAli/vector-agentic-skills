@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 291,
+  "skill_count": 292,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 120,
+      "skill_count": 121,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 42,
+          "skill_count": 43,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -261,7 +261,8 @@
             "architecture-fitness-function-writer",
             "api-gateway-pattern-designer",
             "backend-for-frontend-designer",
-            "service-mesh-adoption-evaluator"
+            "service-mesh-adoption-evaluator",
+            "strangler-fig-migration-planner"
           ],
           "groups": [
             {
@@ -338,7 +339,8 @@
               "skills": [
                 "api-gateway-pattern-designer",
                 "backend-for-frontend-designer",
-                "service-mesh-adoption-evaluator"
+                "service-mesh-adoption-evaluator",
+                "strangler-fig-migration-planner"
               ]
             }
           ]
@@ -8731,6 +8733,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/service-mesh-adoption-evaluator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/service-mesh-adoption-evaluator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill service-mesh-adoption-evaluator"
+    },
+    {
+      "name": "strangler-fig-migration-planner",
+      "title": "Strangler Fig Migration Planner",
+      "description": "Plan a strangler fig migration that replaces a legacy system piece by piece while it keeps running: choosing the interception point (reverse proxy, API gateway, event interception, UI composition, database CDC), slicing by business capability, ordering slices by value and risk, routing rules and feature flags per slice, keeping data consistent between old and new (CDC, outbox, anti-corruption layer, reconciliation), parallel runs and dark launches to prove equivalence, rollback per slice, measuring progress (traffic share, retired legacy code), and finally decommissioning. Works for monolith to services, legacy platform to cloud, mainframe offloading and frontend rewrites. Includes a slice plan template, routing examples and a decommissioning checklist. Reviews plans for big-bang cut-overs disguised as phases, new code reading legacy tables directly, no rollback per slice, slices with no user-visible value, and legacy that never actually gets switched off. Use when replacing a legacy system incrementally.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/strangler-fig-migration-planner",
+      "files": [
+        "SKILL.md",
+        "references/data-and-cutover.md",
+        "references/migration-plan-template.md"
+      ],
+      "references": [
+        "references/data-and-cutover.md",
+        "references/migration-plan-template.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/strangler-fig-migration-planner/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/strangler-fig-migration-planner/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/strangler-fig-migration-planner.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/strangler-fig-migration-planner",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill strangler-fig-migration-planner"
     },
     {
       "name": "strategy-pattern-refactorer",
