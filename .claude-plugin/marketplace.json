@@ -112,7 +112,8 @@
         "./skills/programming/backend-apis/sdk-from-openapi-generator",
         "./skills/programming/backend-apis/websocket-server-builder",
         "./skills/programming/backend-apis/server-sent-events-implementer",
-        "./skills/programming/backend-apis/socketio-chat-backend-builder"
+        "./skills/programming/backend-apis/socketio-chat-backend-builder",
+        "./skills/programming/backend-apis/realtime-presence-system-designer"
       ]
     },
     {

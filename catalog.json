@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 242,
+  "skill_count": 243,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 71,
+      "skill_count": 72,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 40,
+          "skill_count": 41,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -114,7 +114,8 @@
             "sdk-from-openapi-generator",
             "websocket-server-builder",
             "server-sent-events-implementer",
-            "socketio-chat-backend-builder"
+            "socketio-chat-backend-builder",
+            "realtime-presence-system-designer"
           ],
           "groups": [
             {
@@ -189,7 +190,8 @@
               "skills": [
                 "websocket-server-builder",
                 "server-sent-events-implementer",
-                "socketio-chat-backend-builder"
+                "socketio-chat-backend-builder",
+                "realtime-presence-system-designer"
               ]
             }
           ]
@@ -6350,6 +6352,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/read-replica-routing-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/read-replica-routing-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill read-replica-routing-designer"
+    },
+    {
+      "name": "realtime-presence-system-designer",
+      "title": "Real-Time Presence System Designer",
+      "description": "Design presence systems (online/away/offline, 'who is viewing this document', active in channel, last seen) that stay accurate and cheap at millions of users: presence as leases with heartbeats and TTLs rather than connect/disconnect events, multiple devices and tabs per user, grace periods to avoid flapping, aggregation per user, per-room membership presence, storage in Redis (sorted sets with expiry scores, hashes, keyspace notifications) or CRDT-based distributed presence (Phoenix Presence), fan-out only to interested subscribers, coalescing and batching updates, large rooms with counts instead of lists, privacy controls (invisible mode, last-seen visibility), and capacity math for heartbeat writes and fan-out. Reviews designs for presence driven only by disconnect events, broadcasting every change to everyone, per-heartbeat fan-out, no multi-device handling and lists for huge rooms. Use when adding online status, typing or viewer indicators, or scaling an existing presence feature.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/realtime-presence-system-designer",
+      "files": [
+        "SKILL.md",
+        "references/presence-at-scale.md",
+        "references/presence-design.md"
+      ],
+      "references": [
+        "references/presence-at-scale.md",
+        "references/presence-design.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/realtime-presence-system-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/realtime-presence-system-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/realtime-presence-system-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/realtime-presence-system-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill realtime-presence-system-designer"
     },
     {
       "name": "redis-cache-strategy-designer",
