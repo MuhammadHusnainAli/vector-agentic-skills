@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 259,
+  "skill_count": 260,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 88,
+      "skill_count": 89,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 10,
+          "skill_count": 11,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -229,7 +229,8 @@
             "serverless-architecture-evaluator",
             "design-pattern-selector",
             "gof-pattern-implementer",
-            "strategy-pattern-refactorer"
+            "strategy-pattern-refactorer",
+            "observer-pattern-implementer"
           ],
           "groups": [
             {
@@ -249,7 +250,8 @@
               "skills": [
                 "design-pattern-selector",
                 "gof-pattern-implementer",
-                "strategy-pattern-refactorer"
+                "strategy-pattern-refactorer",
+                "observer-pattern-implementer"
               ]
             }
           ]
@@ -7949,6 +7951,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/monolith-to-microservices-planner.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/monolith-to-microservices-planner",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill monolith-to-microservices-planner"
+    },
+    {
+      "name": "observer-pattern-implementer",
+      "title": "Observer Pattern Implementer",
+      "description": "Implement the Observer pattern and its modern forms (event emitters, domain event dispatchers, reactive streams, signals) without the classic failures: memory leaks from forgotten subscriptions, one failing observer stopping the rest, re-entrant notifications, ordering assumptions, synchronous chains that hide control flow, and events published before the transaction commits. Covers push vs pull, typed events, subscription handles and disposal, error isolation, sync vs async dispatch, after-commit domain events, backpressure in reactive streams (RxJS, Reactor, Kotlin Flow), and testing observers. Examples in TypeScript, Python, Java, C# and Kotlin. Reviews implementations for missing unsubscribe, exceptions propagating to publishers, events fired inside transactions, observers mutating the subject during notification and untyped string event names. Use when implementing notifications, event emitters or domain events.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/observer-pattern-implementer",
+      "files": [
+        "SKILL.md",
+        "references/domain-events-and-testing.md",
+        "references/observer-implementations.md"
+      ],
+      "references": [
+        "references/domain-events-and-testing.md",
+        "references/observer-implementations.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/observer-pattern-implementer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/observer-pattern-implementer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/observer-pattern-implementer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/observer-pattern-implementer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill observer-pattern-implementer"
     },
     {
       "name": "serverless-architecture-evaluator",
