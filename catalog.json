@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 245,
+  "skill_count": 246,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 74,
+      "skill_count": 75,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 43,
+          "skill_count": 44,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -117,7 +117,8 @@
             "socketio-chat-backend-builder",
             "realtime-presence-system-designer",
             "long-polling-to-websocket-migrator",
-            "aws-lambda-function-writer"
+            "aws-lambda-function-writer",
+            "serverless-cold-start-optimizer"
           ],
           "groups": [
             {
@@ -200,7 +201,8 @@
             {
               "title": "Serverless backends",
               "skills": [
-                "aws-lambda-function-writer"
+                "aws-lambda-function-writer",
+                "serverless-cold-start-optimizer"
               ]
             }
           ]
@@ -6618,6 +6620,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/server-sent-events-implementer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/server-sent-events-implementer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill server-sent-events-implementer"
+    },
+    {
+      "name": "serverless-cold-start-optimizer",
+      "title": "Serverless Cold Start Optimizer",
+      "description": "Measure and cut serverless cold starts on AWS Lambda, Azure Functions, Google Cloud Run/Functions and Vercel/Cloudflare: measuring the real cold-start rate and init duration from logs (REPORT Init Duration, traces) before optimising, the cold-start budget (download, runtime boot, init code, first request), runtime choice and its cost, package size and bundling (esbuild tree-shaking, slim Python wheels, lazy imports), SnapStart for Java, Python and .NET with restore hooks, GraalVM native images, provisioned concurrency and its autoscaling, Azure Premium and Flex Consumption always-ready instances, Cloud Run min instances and startup CPU boost, keeping connection setup out of the critical path, memory sizing, avoiding warm-up ping hacks, and when cold starts don't matter (async work). Reviews functions for heavy imports, giant bundles, blocking init I/O and guessed provisioned concurrency. Use when serverless latency spikes or p99 is dominated by cold starts.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/serverless-cold-start-optimizer",
+      "files": [
+        "SKILL.md",
+        "references/measure-and-attribute.md",
+        "references/platform-fixes.md"
+      ],
+      "references": [
+        "references/measure-and-attribute.md",
+        "references/platform-fixes.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/serverless-cold-start-optimizer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/serverless-cold-start-optimizer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/serverless-cold-start-optimizer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/serverless-cold-start-optimizer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill serverless-cold-start-optimizer"
     },
     {
       "name": "session-cookie-security-configurator",
