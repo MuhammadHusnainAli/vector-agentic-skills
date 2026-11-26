@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 281,
+  "skill_count": 282,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 110,
+      "skill_count": 111,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 32,
+          "skill_count": 33,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -251,7 +251,8 @@
             "arc42-architecture-doc-writer",
             "sequence-diagram-generator",
             "mermaid-diagram-writer",
-            "technical-design-doc-writer"
+            "technical-design-doc-writer",
+            "rfc-proposal-writer"
           ],
           "groups": [
             {
@@ -308,7 +309,8 @@
                 "arc42-architecture-doc-writer",
                 "sequence-diagram-generator",
                 "mermaid-diagram-writer",
-                "technical-design-doc-writer"
+                "technical-design-doc-writer",
+                "rfc-proposal-writer"
               ]
             }
           ]
@@ -8377,6 +8379,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/rate-limiter-system-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/rate-limiter-system-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rate-limiter-system-designer"
+    },
+    {
+      "name": "rfc-proposal-writer",
+      "title": "RFC Proposal Writer",
+      "description": "Write engineering RFCs (requests for comments) that build consensus across teams for changes no single team can decide alone: org-wide standards, platform changes, deprecations, new languages or frameworks, process changes and cross-cutting architecture. Covers when an RFC is the right tool, structure (summary, motivation with evidence, guide-level and reference-level explanation, drawbacks, alternatives, prior art, adoption and migration plan, unresolved questions), pre-socialising with key stakeholders, the comment period, shepherds and final comment period, handling objections, recording the outcome, and setting up an RFC process with statuses and a repository. Includes templates modelled on Rust, Python PEP and company RFC processes, plus a facilitation guide. Reviews RFCs for weak motivation, no migration path, hidden costs to other teams, missing drawbacks, scope too broad for one RFC and decisions taken outside the process. Use when proposing cross-team changes or running an RFC process.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/rfc-proposal-writer",
+      "files": [
+        "SKILL.md",
+        "references/rfc-process.md",
+        "references/rfc-template.md"
+      ],
+      "references": [
+        "references/rfc-process.md",
+        "references/rfc-template.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/rfc-proposal-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/rfc-proposal-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/rfc-proposal-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/rfc-proposal-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rfc-proposal-writer"
     },
     {
       "name": "saga-pattern-designer",
