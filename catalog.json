@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 260,
+  "skill_count": 261,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 89,
+      "skill_count": 90,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 11,
+          "skill_count": 12,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -230,7 +230,8 @@
             "design-pattern-selector",
             "gof-pattern-implementer",
             "strategy-pattern-refactorer",
-            "observer-pattern-implementer"
+            "observer-pattern-implementer",
+            "dependency-injection-refactorer"
           ],
           "groups": [
             {
@@ -251,7 +252,8 @@
                 "design-pattern-selector",
                 "gof-pattern-implementer",
                 "strategy-pattern-refactorer",
-                "observer-pattern-implementer"
+                "observer-pattern-implementer",
+                "dependency-injection-refactorer"
               ]
             }
           ]
@@ -7780,6 +7782,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/clean-architecture-layer-reviewer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/clean-architecture-layer-reviewer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill clean-architecture-layer-reviewer"
+    },
+    {
+      "name": "dependency-injection-refactorer",
+      "title": "Dependency Injection Refactorer",
+      "description": "Refactor code to use dependency injection so it becomes testable and its dependencies visible: finding hidden dependencies (new inside methods, static calls, singletons, module-level clients, direct clock/random/env access), constructor injection as the default, composition roots, pure DI vs containers (Spring, .NET DI, NestJS, Dagger/Hilt, InversifyJS, dependency-injector, FastAPI Depends, Go wire/fx), lifetimes (singleton, scoped, transient) and captive dependency bugs, factories for runtime values, avoiding the service locator, and incremental refactoring of legacy code with seams. Examples in Java, C#, TypeScript, Python and Go. Reviews code for service locators, constructor over-injection (a sign of too many responsibilities), scoped services captured by singletons, containers leaking into the domain and tests that need the container. Use when making code testable or introducing or cleaning up a DI container.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/dependency-injection-refactorer",
+      "files": [
+        "SKILL.md",
+        "references/containers-and-lifetimes.md",
+        "references/refactoring-legacy.md"
+      ],
+      "references": [
+        "references/containers-and-lifetimes.md",
+        "references/refactoring-legacy.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/dependency-injection-refactorer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/dependency-injection-refactorer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/dependency-injection-refactorer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/dependency-injection-refactorer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill dependency-injection-refactorer"
     },
     {
       "name": "design-pattern-selector",
