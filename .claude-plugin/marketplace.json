@@ -147,7 +147,8 @@
         "./skills/programming/software-architecture/event-storming-facilitator",
         "./skills/programming/software-architecture/ubiquitous-language-glossary-builder",
         "./skills/programming/software-architecture/cqrs-event-sourcing-designer",
-        "./skills/programming/software-architecture/domain-event-catalog-writer"
+        "./skills/programming/software-architecture/domain-event-catalog-writer",
+        "./skills/programming/software-architecture/system-design-interview-coach"
       ]
     },
     {

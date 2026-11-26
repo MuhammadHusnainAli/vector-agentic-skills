@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 268,
+  "skill_count": 269,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 97,
+      "skill_count": 98,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 19,
+          "skill_count": 20,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -238,7 +238,8 @@
             "event-storming-facilitator",
             "ubiquitous-language-glossary-builder",
             "cqrs-event-sourcing-designer",
-            "domain-event-catalog-writer"
+            "domain-event-catalog-writer",
+            "system-design-interview-coach"
           ],
           "groups": [
             {
@@ -273,6 +274,12 @@
                 "ubiquitous-language-glossary-builder",
                 "cqrs-event-sourcing-designer",
                 "domain-event-catalog-writer"
+              ]
+            },
+            {
+              "title": "System design",
+              "skills": [
+                "system-design-interview-coach"
               ]
             }
           ]
@@ -8212,6 +8219,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/strategy-pattern-refactorer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/strategy-pattern-refactorer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill strategy-pattern-refactorer"
+    },
+    {
+      "name": "system-design-interview-coach",
+      "title": "System Design Interview Coach",
+      "description": "Coach candidates through system design interviews and run realistic mock sessions: a 45-minute framework (clarify requirements, estimate, API, data model, high-level design, deep dives, bottlenecks and trade-offs, wrap-up), what interviewers at different levels (mid, senior, staff) look for, back-of-envelope numbers worth memorising, a building-block toolkit (load balancers, caches, queues, sharding, replication, CDNs, consistent hashing, search, blob storage), a question bank with grading rubrics (URL shortener, rate limiter, news feed, chat, notification system, web crawler, typeahead, ride sharing, payments, video streaming, distributed key-value store), interviewer-style follow-up questions, and structured feedback after each mock. Reviews answers for jumping into components before requirements, no numbers, single points of failure, ignoring consistency and failure modes, and monologues without checking in. Use when preparing for or practising system design interviews.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/system-design-interview-coach",
+      "files": [
+        "SKILL.md",
+        "references/framework-and-rubric.md",
+        "references/question-bank.md"
+      ],
+      "references": [
+        "references/framework-and-rubric.md",
+        "references/question-bank.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/system-design-interview-coach/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/system-design-interview-coach/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/system-design-interview-coach.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/system-design-interview-coach",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill system-design-interview-coach"
     },
     {
       "name": "ubiquitous-language-glossary-builder",
