@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 244,
+  "skill_count": 245,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 73,
+      "skill_count": 74,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 42,
+          "skill_count": 43,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -116,7 +116,8 @@
             "server-sent-events-implementer",
             "socketio-chat-backend-builder",
             "realtime-presence-system-designer",
-            "long-polling-to-websocket-migrator"
+            "long-polling-to-websocket-migrator",
+            "aws-lambda-function-writer"
           ],
           "groups": [
             {
@@ -194,6 +195,12 @@
                 "socketio-chat-backend-builder",
                 "realtime-presence-system-designer",
                 "long-polling-to-websocket-migrator"
+              ]
+            },
+            {
+              "title": "Serverless backends",
+              "skills": [
+                "aws-lambda-function-writer"
               ]
             }
           ]
@@ -5796,6 +5803,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/api-rate-limit-handler-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/api-rate-limit-handler-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill api-rate-limit-handler-writer"
+    },
+    {
+      "name": "aws-lambda-function-writer",
+      "title": "AWS Lambda Function Writer",
+      "description": "Write AWS Lambda functions that are correct under retries and fast at high concurrency: handler structure with initialisation outside the handler, runtime and architecture choice (arm64/Graviton), memory as the CPU dial, timeouts aligned with callers and queues, event source semantics (API Gateway/Function URLs, ALB, SQS with partial batch failures, SNS, EventBridge, S3, DynamoDB Streams and Kinesis with bisect and checkpointing), retries, destinations and dead-letter queues, idempotency with Powertools, structured logging, metrics and tracing, secrets and configuration, VPC networking and RDS Proxy, concurrency math (reserved, provisioned, account limits, scaling rate), packaging, layers and response streaming. Reviews functions for per-invocation init, non-idempotent handlers on retried sources, whole-batch failures, timeouts above queue visibility, unbounded concurrency against databases and plaintext secrets. Use when writing, reviewing or scaling Lambda functions.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/aws-lambda-function-writer",
+      "files": [
+        "SKILL.md",
+        "references/event-sources.md",
+        "references/lambda-operations.md"
+      ],
+      "references": [
+        "references/event-sources.md",
+        "references/lambda-operations.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/aws-lambda-function-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/aws-lambda-function-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/aws-lambda-function-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/aws-lambda-function-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill aws-lambda-function-writer"
     },
     {
       "name": "background-job-queue-designer",

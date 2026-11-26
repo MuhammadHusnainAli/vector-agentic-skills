@@ -10,6 +10,7 @@
     {"title": "Messaging and async processing", "skills": ["kafka-producer-consumer-writer", "rabbitmq-queue-topology-designer", "background-job-queue-designer", "celery-task-writer", "outbox-pattern-implementer", "idempotency-key-designer", "webhook-receiver-builder"]},
     {"title": "Caching and data access", "skills": ["redis-cache-strategy-designer", "cache-aside-pattern-implementer", "orm-repository-layer-writer", "database-connection-pool-tuner", "read-replica-routing-designer"]},
     {"title": "API integration", "skills": ["third-party-api-client-generator", "api-rate-limit-handler-writer", "retry-backoff-policy-designer", "stripe-payment-integration-guide", "webhook-signature-verifier-writer", "sdk-from-openapi-generator"]},
-    {"title": "Realtime and streaming", "skills": ["websocket-server-builder", "server-sent-events-implementer", "socketio-chat-backend-builder", "realtime-presence-system-designer", "long-polling-to-websocket-migrator"]}
+    {"title": "Realtime and streaming", "skills": ["websocket-server-builder", "server-sent-events-implementer", "socketio-chat-backend-builder", "realtime-presence-system-designer", "long-polling-to-websocket-migrator"]},
+    {"title": "Serverless backends", "skills": ["aws-lambda-function-writer"]}
   ]
 }
