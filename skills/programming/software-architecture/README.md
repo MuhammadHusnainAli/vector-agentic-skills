@@ -9,12 +9,13 @@ Make and document architecture decisions that hold up: microservice boundaries, 
 | Skill | What it does | Scripts |
 |-------|--------------|---------|
 | [microservices-boundary-designer](microservices-boundary-designer/SKILL.md) | Draw microservice boundaries that let teams ship independently instead of creating a distributed monolith: boundaries from business capabilities and bounded contexts rather than entities or layers, data ownership (one writer per data set), coupling analysis (change coupling from git history, call graphs, shared tables), cohesion and team alignment with Conway's law and Team Topologies, granularity forces (disintegrators vs integrators from Ford and Richards), synchronous vs asynchronous contracts between services, handling cross-boundary queries and transactions, and a scorecard for candidate services. Reviews designs for entity services (OrderService, CustomerService calling each other on every request), shared databases, chatty call chains, services that always deploy together, nano-services and boundaries that cut across a team. | - |
+| [monolith-to-microservices-planner](monolith-to-microservices-planner/SKILL.md) | Plan an incremental migration from a monolith to services that delivers value at each step and can stop safely at any point: deciding whether to migrate at all (goals, costs, the modular monolith alternative), prerequisites (CI/CD, observability, platform, team ownership), choosing the first service (low coupling, high value, change frequency), extraction patterns (strangler fig, branch by abstraction, parallel run, decorating collaborator, change data capture), splitting the database (data ownership, sync strategies, foreign keys across services, reporting), sequencing by dependency and value, team and platform changes, metrics that prove progress (lead time, deploy frequency, change failure rate), and stop criteria. Reviews plans for big-bang rewrites, extracting the most tangled module first, splitting code but keeping the shared database, no platform readiness, and migrations without measurable goals. | - |
 
 ## Install
 
 ```bash
 # Any agent (Claude Code, Codex, Cursor, ...)
-npx skills add https://agenticskills.vector-ai-lab.com --skill microservices-boundary-designer
+npx skills add https://agenticskills.vector-ai-lab.com --skill microservices-boundary-designer --skill monolith-to-microservices-planner
 
 # Claude Code plugin with every Software Architecture & Design skill
 /plugin marketplace add MuhammadHusnainAli/vector-agentic-skills

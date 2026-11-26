@@ -129,7 +129,8 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/programming/software-architecture/microservices-boundary-designer"
+        "./skills/programming/software-architecture/microservices-boundary-designer",
+        "./skills/programming/software-architecture/monolith-to-microservices-planner"
       ]
     },
     {

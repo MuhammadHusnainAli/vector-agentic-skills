@@ -2,7 +2,7 @@
 
 # Sitemap
 
-Index of all 250 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
+Index of all 251 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
 
 | Category | Sub-category | Skills | Plugin |
 |----------|--------------|--------|--------|
@@ -10,7 +10,7 @@ Index of all 250 skills. Browse them at [agenticskills.vector-ai-lab.com](https:
 | [Programming](skills/programming/README.md) | [Python](skills/programming/python/README.md) | 13 | `python-skills` |
 | [Programming](skills/programming/README.md) | [Rust](skills/programming/rust/README.md) | 7 | `rust-skills` |
 | [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 47 | `backend-apis-skills` |
-| [Programming](skills/programming/README.md) | [Software Architecture & Design](skills/programming/software-architecture/README.md) | 1 | `software-architecture-skills` |
+| [Programming](skills/programming/README.md) | [Software Architecture & Design](skills/programming/software-architecture/README.md) | 2 | `software-architecture-skills` |
 | [Productivity](skills/productivity/README.md) | [Excel](skills/productivity/excel/README.md) | 3 | `excel-skills` |
 | [AI & Machine Learning](skills/ai-ml/README.md) | [Classical Machine Learning](skills/ai-ml/classical-ml/README.md) | 45 | `classical-ml-skills` |
 | [Manufacturing & Industrial Operations](skills/manufacturing/README.md) | [Quality Management & ISO 9001](skills/manufacturing/quality-management/README.md) | 42 | `quality-management-skills` |
@@ -130,6 +130,7 @@ Make and document architecture decisions that hold up: microservice boundaries, 
 | Skill | Description | Files |
 |-------|-------------|-------|
 | **microservices-boundary-designer** | Draw microservice boundaries that let teams ship independently instead of creating a distributed monolith: boundaries from business capabilities and bounded contexts rather than entities or layers, data ownership (one writer per data set), coupling analysis (change coupling from git history, call graphs, shared tables), cohesion and team alignment with Conway's law and Team Topologies, granularity forces (disintegrators vs integrators from Ford and Richards), synchronous vs asynchronous contracts between services, handling cross-boundary queries and transactions, and a scorecard for candidate services. Reviews designs for entity services (OrderService, CustomerService calling each other on every request), shared databases, chatty call chains, services that always deploy together, nano-services and boundaries that cut across a team. | [SKILL.md](skills/programming/software-architecture/microservices-boundary-designer/SKILL.md), [boundary-heuristics.md](skills/programming/software-architecture/microservices-boundary-designer/references/boundary-heuristics.md), [boundary-scorecard.md](skills/programming/software-architecture/microservices-boundary-designer/references/boundary-scorecard.md) |
+| **monolith-to-microservices-planner** | Plan an incremental migration from a monolith to services that delivers value at each step and can stop safely at any point: deciding whether to migrate at all (goals, costs, the modular monolith alternative), prerequisites (CI/CD, observability, platform, team ownership), choosing the first service (low coupling, high value, change frequency), extraction patterns (strangler fig, branch by abstraction, parallel run, decorating collaborator, change data capture), splitting the database (data ownership, sync strategies, foreign keys across services, reporting), sequencing by dependency and value, team and platform changes, metrics that prove progress (lead time, deploy frequency, change failure rate), and stop criteria. Reviews plans for big-bang rewrites, extracting the most tangled module first, splitting code but keeping the shared database, no platform readiness, and migrations without measurable goals. | [SKILL.md](skills/programming/software-architecture/monolith-to-microservices-planner/SKILL.md), [data-migration.md](skills/programming/software-architecture/monolith-to-microservices-planner/references/data-migration.md), [migration-playbook.md](skills/programming/software-architecture/monolith-to-microservices-planner/references/migration-playbook.md) |
 
 ## Productivity / Excel
 
@@ -425,7 +426,8 @@ skills/
 │   │   ├── serverless-framework-config-writer/  SKILL.md + references/
 │   │   └── step-functions-workflow-designer/  SKILL.md + references/ + scripts/
 │   └── software-architecture/
-│       └── microservices-boundary-designer/  SKILL.md + references/
+│       ├── microservices-boundary-designer/  SKILL.md + references/
+│       └── monolith-to-microservices-planner/  SKILL.md + references/
 ├── productivity/
 │   └── excel/
 │       ├── excel-advanced-formulas/  SKILL.md + references/ + scripts/
