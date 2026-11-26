@@ -4,6 +4,6 @@
   "order": 5,
   "scripts_optional": true,
   "groups": [
-    {"title": "Architecture styles", "skills": ["microservices-boundary-designer", "monolith-to-microservices-planner"]}
+    {"title": "Architecture styles", "skills": ["microservices-boundary-designer", "monolith-to-microservices-planner", "modular-monolith-designer"]}
   ]
 }
