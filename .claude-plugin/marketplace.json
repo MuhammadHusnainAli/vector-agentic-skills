@@ -100,7 +100,8 @@
         "./skills/programming/backend-apis/idempotency-key-designer",
         "./skills/programming/backend-apis/webhook-receiver-builder",
         "./skills/programming/backend-apis/redis-cache-strategy-designer",
-        "./skills/programming/backend-apis/cache-aside-pattern-implementer"
+        "./skills/programming/backend-apis/cache-aside-pattern-implementer",
+        "./skills/programming/backend-apis/orm-repository-layer-writer"
       ]
     },
     {
