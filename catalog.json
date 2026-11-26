@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 288,
+  "skill_count": 289,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 117,
+      "skill_count": 118,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 39,
+          "skill_count": 40,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -258,7 +258,8 @@
             "cap-theorem-tradeoff-explainer",
             "technology-stack-selector",
             "build-vs-buy-evaluator",
-            "architecture-fitness-function-writer"
+            "architecture-fitness-function-writer",
+            "api-gateway-pattern-designer"
           ],
           "groups": [
             {
@@ -328,6 +329,12 @@
                 "technology-stack-selector",
                 "build-vs-buy-evaluator",
                 "architecture-fitness-function-writer"
+              ]
+            },
+            {
+              "title": "API and integration architecture",
+              "skills": [
+                "api-gateway-pattern-designer"
               ]
             }
           ]
@@ -7853,6 +7860,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/anti-pattern-detector.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/anti-pattern-detector",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill anti-pattern-detector"
+    },
+    {
+      "name": "api-gateway-pattern-designer",
+      "title": "API Gateway Pattern Designer",
+      "description": "Design the API gateway layer: what belongs in a gateway (routing, TLS, authentication and token validation, rate limits and quotas, request size limits, CORS, caching, observability, API keys and developer portal) and what doesn't (business logic, orchestration that should live in a BFF or service), topology choices (single edge gateway, gateway per domain, BFF per client, internal vs external gateways, gateway plus service mesh), product choice (Kong, Envoy Gateway, NGINX, Traefik, AWS API Gateway, Azure API Management, Apigee, Cloudflare), Kubernetes Gateway API, high availability and latency budget, configuration as code, versioning and deprecation, and multi-tenant concerns. Reviews designs for business logic in the gateway, a single shared gateway as a team bottleneck, auth only at the edge with trusted internal traffic, missing timeouts and limits, and gateway config edited by hand in a console. Use when designing or reviewing an API gateway.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/api-gateway-pattern-designer",
+      "files": [
+        "SKILL.md",
+        "references/gateway-topologies.md",
+        "references/products-and-config.md"
+      ],
+      "references": [
+        "references/gateway-topologies.md",
+        "references/products-and-config.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/api-gateway-pattern-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/api-gateway-pattern-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/api-gateway-pattern-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/api-gateway-pattern-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill api-gateway-pattern-designer"
     },
     {
       "name": "arc42-architecture-doc-writer",

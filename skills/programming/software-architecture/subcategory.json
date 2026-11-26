@@ -9,6 +9,7 @@
     {"title": "Domain-driven design", "skills": ["ddd-bounded-context-mapper", "ddd-aggregate-designer", "event-storming-facilitator", "ubiquitous-language-glossary-builder", "cqrs-event-sourcing-designer", "domain-event-catalog-writer"]},
     {"title": "System design", "skills": ["system-design-interview-coach", "scalability-bottleneck-analyzer", "capacity-estimation-calculator", "distributed-consensus-pattern-explainer", "saga-pattern-designer", "rate-limiter-system-designer", "url-shortener-system-designer"]},
     {"title": "Architecture documentation", "skills": ["architecture-decision-record-writer", "c4-model-diagram-generator", "arc42-architecture-doc-writer", "sequence-diagram-generator", "mermaid-diagram-writer", "technical-design-doc-writer", "rfc-proposal-writer"]},
-    {"title": "Quality attributes and trade-offs", "skills": ["non-functional-requirements-definer", "architecture-tradeoff-analyzer", "cap-theorem-tradeoff-explainer", "technology-stack-selector", "build-vs-buy-evaluator", "architecture-fitness-function-writer"]}
+    {"title": "Quality attributes and trade-offs", "skills": ["non-functional-requirements-definer", "architecture-tradeoff-analyzer", "cap-theorem-tradeoff-explainer", "technology-stack-selector", "build-vs-buy-evaluator", "architecture-fitness-function-writer"]},
+    {"title": "API and integration architecture", "skills": ["api-gateway-pattern-designer"]}
   ]
 }

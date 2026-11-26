@@ -167,7 +167,8 @@
         "./skills/programming/software-architecture/cap-theorem-tradeoff-explainer",
         "./skills/programming/software-architecture/technology-stack-selector",
         "./skills/programming/software-architecture/build-vs-buy-evaluator",
-        "./skills/programming/software-architecture/architecture-fitness-function-writer"
+        "./skills/programming/software-architecture/architecture-fitness-function-writer",
+        "./skills/programming/software-architecture/api-gateway-pattern-designer"
       ]
     },
     {
