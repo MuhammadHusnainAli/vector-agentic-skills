@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 287,
+  "skill_count": 288,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 116,
+      "skill_count": 117,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 38,
+          "skill_count": 39,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -257,7 +257,8 @@
             "architecture-tradeoff-analyzer",
             "cap-theorem-tradeoff-explainer",
             "technology-stack-selector",
-            "build-vs-buy-evaluator"
+            "build-vs-buy-evaluator",
+            "architecture-fitness-function-writer"
           ],
           "groups": [
             {
@@ -325,7 +326,8 @@
                 "architecture-tradeoff-analyzer",
                 "cap-theorem-tradeoff-explainer",
                 "technology-stack-selector",
-                "build-vs-buy-evaluator"
+                "build-vs-buy-evaluator",
+                "architecture-fitness-function-writer"
               ]
             }
           ]
@@ -7902,6 +7904,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/architecture-decision-record-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/architecture-decision-record-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill architecture-decision-record-writer"
+    },
+    {
+      "name": "architecture-fitness-function-writer",
+      "title": "Architecture Fitness Function Writer",
+      "description": "Write architecture fitness functions: automated, objective checks that an architectural characteristic still holds as the system evolves (evolutionary architecture). Covers deriving fitness functions from quality requirements and ADRs, the taxonomy (atomic vs holistic, triggered vs continuous, static vs dynamic, automated vs manual), and concrete implementations: dependency, layering and coupling rules (ArchUnit, import-linter, dependency-cruiser), API compatibility checks (OpenAPI/protobuf diffs), performance budgets in CI (k6 thresholds, Lighthouse CI, bundle size), SLO-based production checks, security and licence scans, infrastructure policy as code (OPA/Conftest, Checkov), chaos experiments, and data-quality checks; plus where each runs (pre-commit, CI, nightly, production), baselining legacy violations and governance dashboards. Reviews fitness functions for vague assertions, ignored failures and flaky gates. Use when protecting architecture decisions with automated checks.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/architecture-fitness-function-writer",
+      "files": [
+        "SKILL.md",
+        "references/fitness-function-catalogue.md",
+        "references/implementation-and-governance.md"
+      ],
+      "references": [
+        "references/fitness-function-catalogue.md",
+        "references/implementation-and-governance.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/architecture-fitness-function-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/architecture-fitness-function-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/architecture-fitness-function-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/architecture-fitness-function-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill architecture-fitness-function-writer"
     },
     {
       "name": "architecture-tradeoff-analyzer",
