@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 220,
+  "skill_count": 221,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 49,
+      "skill_count": 50,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 18,
+          "skill_count": 19,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -92,7 +92,8 @@
             "oauth2-oidc-integration-guide",
             "session-cookie-security-configurator",
             "rbac-permission-model-designer",
-            "api-key-management-designer"
+            "api-key-management-designer",
+            "passkey-webauthn-implementer"
           ],
           "groups": [
             {
@@ -125,7 +126,8 @@
                 "oauth2-oidc-integration-guide",
                 "session-cookie-security-configurator",
                 "rbac-permission-model-designer",
-                "api-key-management-designer"
+                "api-key-management-designer",
+                "passkey-webauthn-implementer"
               ]
             }
           ]
@@ -5936,6 +5938,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/openapi-spec-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/openapi-spec-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill openapi-spec-writer"
+    },
+    {
+      "name": "passkey-webauthn-implementer",
+      "title": "Passkey / WebAuthn Implementer",
+      "description": "Implement passkeys (WebAuthn / FIDO2) for phishing-resistant sign-in on web, iOS and Android: registration and authentication ceremonies, server-generated challenges with expiry and single use, relying party ID and origin checks, user verification, resident (discoverable) credentials and autofill (conditional mediation), credential storage (credential ID, public key, sign count, transports, backup flags), synced vs device-bound passkeys, attestation choices, account recovery and fallback without reintroducing weak links, multiple passkeys per account, related origins, native app associations (apple-app-site-association, assetlinks.json), and libraries (SimpleWebAuthn, py_webauthn, webauthn4j, go-webauthn, Fido2NetLib). Reviews implementations for reused or long-lived challenges, unchecked origin or RP ID, missing user verification for sensitive actions, weak recovery paths and credential IDs not bound to users. Use when adding passkeys, replacing passwords or adding WebAuthn as a second factor.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/passkey-webauthn-implementer",
+      "files": [
+        "SKILL.md",
+        "references/ceremonies.md",
+        "references/rollout-and-recovery.md"
+      ],
+      "references": [
+        "references/ceremonies.md",
+        "references/rollout-and-recovery.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/passkey-webauthn-implementer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/passkey-webauthn-implementer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/passkey-webauthn-implementer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/passkey-webauthn-implementer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill passkey-webauthn-implementer"
     },
     {
       "name": "protobuf-schema-evolution-checker",
