@@ -103,3 +103,11 @@ t 'kafka_sizing: large messages' 1 'KS002 [warn] 2,000,000-byte messages exceed 
 t 'kafka_sizing: slow catch-up' 1 'KS005 [warn] catching up after a 30 min outage takes 3,750 min' \
   "$KZ" --msgs-per-sec 50000 --msg-bytes 2000000 --consumer-rate 100 --replication 2 --partition-mbps 1000 --growth 1
 t 'kafka_sizing: bad rate exits 2' 2 'must be > 0' "$KZ" --msgs-per-sec 0 --msg-bytes 1 --consumer-rate 1
+CL="$BE/celery-task-writer/scripts/celery_lint.py"
+t 'celery_lint: enqueue before commit' 1 'CL001 [high] tests/fixtures/be/celery/tasks_bad.py:30: .delay() inside a transaction' "$CL" "$FX/be/celery/tasks_bad.py"
+t 'celery_lint: result get inside task' 1 "CL002 [high] tests/fixtures/be/celery/tasks_bad.py:18: waiting on another task's result" "$CL" "$FX/be/celery/tasks_bad.py"
+t 'celery_lint: infinite retries' 1 'CL003 [high] tests/fixtures/be/celery/tasks_bad.py:8: task charge_order: max_retries=None' "$CL" "$FX/be/celery/tasks_bad.py"
+t 'celery_lint: object argument' 1 "CL007 [medium] tests/fixtures/be/celery/tasks_bad.py:8: task charge_order: parameter 'order: Order'" "$CL" "$FX/be/celery/tasks_bad.py"
+t 'celery_lint: sleep in task' 1 'CL008 [medium] tests/fixtures/be/celery/tasks_bad.py:17: time.sleep()' "$CL" "$FX/be/celery/tasks_bad.py"
+t 'celery_lint: reliable task passes' 0 '1 file(s): 0 high, 0 medium, 0 info' "$CL" "$FX/be/celery/tasks_good.py"
+STDIN='def broken(:' t 'celery_lint: syntax error exits 2' 2 'error:' "$CL" /dev/stdin

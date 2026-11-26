@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 224,
+  "skill_count": 225,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 53,
+      "skill_count": 54,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 22,
+          "skill_count": 23,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -96,7 +96,8 @@
             "passkey-webauthn-implementer",
             "kafka-producer-consumer-writer",
             "rabbitmq-queue-topology-designer",
-            "background-job-queue-designer"
+            "background-job-queue-designer",
+            "celery-task-writer"
           ],
           "groups": [
             {
@@ -138,7 +139,8 @@
               "skills": [
                 "kafka-producer-consumer-writer",
                 "rabbitmq-queue-topology-designer",
-                "background-job-queue-designer"
+                "background-job-queue-designer",
+                "celery-task-writer"
               ]
             }
           ]
@@ -5741,6 +5743,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/background-job-queue-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/background-job-queue-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill background-job-queue-designer"
+    },
+    {
+      "name": "celery-task-writer",
+      "title": "Celery Task Writer",
+      "description": "Write Celery tasks and configuration that are reliable in production: idempotent tasks that take IDs, acks_late with prefetch multiplier 1 for long tasks, autoretry_for specific exceptions with retry_backoff and jitter, bounded max_retries, soft and hard time limits, enqueueing with transaction.on_commit in Django and SQLAlchemy apps, canvas (chain, group, chord) instead of waiting on results inside tasks, task routing to dedicated queues, rate limits, Celery beat with a single scheduler, result backend choices (or none), broker settings for RabbitMQ and Redis (visibility timeout), worker pools (prefork, threads, gevent), memory limits per child, graceful shutdown, monitoring with Flower and metrics, and testing. Ships celery_lint.py, which analyses task modules with the Python AST and reports enqueue-before-commit, result.get() in tasks, unsafe retries, missing time limits and objects as arguments. Use when writing, reviewing or debugging Celery tasks and workers.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/celery-task-writer",
+      "files": [
+        "SKILL.md",
+        "references/celery-config.md",
+        "references/celery-operations.md",
+        "scripts/celery_lint.py"
+      ],
+      "references": [
+        "references/celery-config.md",
+        "references/celery-operations.md"
+      ],
+      "scripts": [
+        "scripts/celery_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/celery-task-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/celery-task-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/celery-task-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/celery-task-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill celery-task-writer"
     },
     {
       "name": "graphql-dataloader-n-plus-one-fixer",
