@@ -89,3 +89,17 @@ t 'cookie_audit: long-lived session' 1 'CA008 [warn] sessionid: lives 365 days' 
 t 'cookie_audit: email in readable cookie' 1 'CA009 [warn] prefs: readable by scripts and holds a token or email address' "$CA" "$FX/be/cookies_bad.txt"
 t 'cookie_audit: secure cookies pass' 0 '2 cookie(s): 0 error(s), 0 warning(s), 0 info' "$CA" "$FX/be/cookies_good.txt"
 STDIN=$'Content-Type: text/html\n' t 'cookie_audit: no cookies exits 2' 2 'no Set-Cookie headers found' "$CA" -
+
+# ---- Messaging and async processing
+KZ="$BE/kafka-producer-consumer-writer/scripts/kafka_sizing.py"
+t 'kafka_sizing: partitions from consumers and growth' 0 'Partitions             102 (consumers need 50, throughput needs 25' \
+  "$KZ" --msgs-per-sec 1000000 --msg-bytes 500 --consumer-rate 20000 --consumer-groups 4 --retention-hours 72
+t 'kafka_sizing: storage with replication' 0 'Storage                194.4 TB (72 h retention x RF 3)' \
+  "$KZ" --msgs-per-sec 1000000 --msg-bytes 500 --consumer-rate 20000 --consumer-groups 4 --retention-hours 72
+t 'kafka_sizing: brokers from disk' 0 'Brokers                25 (12 partition replicas each)' \
+  "$KZ" --msgs-per-sec 1000000 --msg-bytes 500 --consumer-rate 20000 --consumer-groups 4 --retention-hours 72
+t 'kafka_sizing: large messages' 1 'KS002 [warn] 2,000,000-byte messages exceed the 1 MB default' \
+  "$KZ" --msgs-per-sec 50000 --msg-bytes 2000000 --consumer-rate 100 --replication 2 --partition-mbps 1000 --growth 1
+t 'kafka_sizing: slow catch-up' 1 'KS005 [warn] catching up after a 30 min outage takes 3,750 min' \
+  "$KZ" --msgs-per-sec 50000 --msg-bytes 2000000 --consumer-rate 100 --replication 2 --partition-mbps 1000 --growth 1
+t 'kafka_sizing: bad rate exits 2' 2 'must be > 0' "$KZ" --msgs-per-sec 0 --msg-bytes 1 --consumer-rate 1

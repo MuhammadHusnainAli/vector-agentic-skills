@@ -91,7 +91,8 @@
         "./skills/programming/backend-apis/session-cookie-security-configurator",
         "./skills/programming/backend-apis/rbac-permission-model-designer",
         "./skills/programming/backend-apis/api-key-management-designer",
-        "./skills/programming/backend-apis/passkey-webauthn-implementer"
+        "./skills/programming/backend-apis/passkey-webauthn-implementer",
+        "./skills/programming/backend-apis/kafka-producer-consumer-writer"
       ]
     },
     {
