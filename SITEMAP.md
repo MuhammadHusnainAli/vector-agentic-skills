@@ -2,14 +2,14 @@
 
 # Sitemap
 
-Index of all 229 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
+Index of all 230 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
 
 | Category | Sub-category | Skills | Plugin |
 |----------|--------------|--------|--------|
 | [Programming](skills/programming/README.md) | [SQL](skills/programming/sql/README.md) | 11 | `sql-skills` |
 | [Programming](skills/programming/README.md) | [Python](skills/programming/python/README.md) | 13 | `python-skills` |
 | [Programming](skills/programming/README.md) | [Rust](skills/programming/rust/README.md) | 7 | `rust-skills` |
-| [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 27 | `backend-apis-skills` |
+| [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 28 | `backend-apis-skills` |
 | [Productivity](skills/productivity/README.md) | [Excel](skills/productivity/excel/README.md) | 3 | `excel-skills` |
 | [AI & Machine Learning](skills/ai-ml/README.md) | [Classical Machine Learning](skills/ai-ml/classical-ml/README.md) | 45 | `classical-ml-skills` |
 | [Manufacturing & Industrial Operations](skills/manufacturing/README.md) | [Quality Management & ISO 9001](skills/manufacturing/quality-management/README.md) | 42 | `quality-management-skills` |
@@ -101,6 +101,7 @@ Design and build backends that hold up at very high scale: REST endpoints and Op
 | **idempotency-key-designer** | Make retried requests and redelivered messages safe: Idempotency-Key headers for POST and PATCH (the IETF draft and Stripe's model), key scope per client and endpoint, request fingerprints to reject key reuse with a different body, storing in-progress and completed responses atomically, concurrent duplicates (lock or 409), replaying the original response, expiry windows, idempotent consumers for queues and webhooks (inbox tables, natural idempotency, conditional writes), idempotency across service calls with derived keys, storage choices (database unique constraints vs Redis) and their cost at very high request rates. Reviews designs for keys without request fingerprints, check-then-act races, responses not stored, keys that never expire and non-idempotent consumers. | [SKILL.md](skills/programming/backend-apis/idempotency-key-designer/SKILL.md), [consumer-idempotency.md](skills/programming/backend-apis/idempotency-key-designer/references/consumer-idempotency.md), [http-idempotency.md](skills/programming/backend-apis/idempotency-key-designer/references/http-idempotency.md) |
 | **webhook-receiver-builder** | Build webhook endpoints that accept third-party events (Stripe, GitHub, Shopify, Slack, Twilio, internal services) reliably and safely at high volume: verify signatures over the raw body and reject stale timestamps, respond 2xx fast and process asynchronously through a durable queue, deduplicate by event ID, handle out-of-order delivery by fetching current state or comparing versions, retries and the sender's retry schedule, poison events and dead-lettering, replay and backfill, tenant routing, IP allow-lists as defence in depth, payload size limits, secret rotation, observability and local testing with CLIs and tunnels. Reviews receivers for parsing JSON before verifying signatures, slow synchronous processing, no deduplication, trusting event payloads for critical state, and returning errors for events they will never process. | [SKILL.md](skills/programming/backend-apis/webhook-receiver-builder/SKILL.md), [receiver-implementation.md](skills/programming/backend-apis/webhook-receiver-builder/references/receiver-implementation.md), [webhook-operations.md](skills/programming/backend-apis/webhook-receiver-builder/references/webhook-operations.md) |
 | **redis-cache-strategy-designer** | Design caching with Redis (or Memcached) that cuts database load at high traffic without serving wrong data: what to cache and at which layer (in-process, Redis, CDN), patterns (cache-aside, read-through, write-through, write-behind, refresh-ahead), key design and versioning, TTLs with jitter, invalidation on writes (delete-on-write, events, tags), consistency trade-offs, stampede protection (single-flight, probabilistic early refresh, stale-while-revalidate), hot keys and big keys, negative caching, eviction policy (allkeys-lfu), Redis Cluster sharding and hash tags, pipelining, client-side caching and capacity planning. Ships cache_sizing.py, which estimates hit rate from a Zipf popularity model, database reads after the cache, memory with overhead and replicas, shard count, the hottest key's load and stampede size on expiry. | [SKILL.md](skills/programming/backend-apis/redis-cache-strategy-designer/SKILL.md), [caching-strategies.md](skills/programming/backend-apis/redis-cache-strategy-designer/references/caching-strategies.md), [redis-operations.md](skills/programming/backend-apis/redis-cache-strategy-designer/references/redis-operations.md), [cache_sizing.py](skills/programming/backend-apis/redis-cache-strategy-designer/scripts/cache_sizing.py) |
+| **cache-aside-pattern-implementer** | Implement cache-aside correctly in application code (Python, Node.js/TypeScript, Go, Java, C#): a get-or-load helper with typed serialisation, versioned keys, TTL with jitter, delete-on-write invalidation after commit, single-flight to collapse concurrent misses, stale-while-revalidate with soft and hard TTLs, negative caching, batch loading with MGET, an optional in-process L1 layer, timeouts and circuit breaking so a slow or dead Redis doesn't slow requests, metrics per keyspace, and tests for races and stampedes. Reviews code for caching without TTLs, updating instead of deleting on writes, invalidating before commit, unbounded concurrent misses, unhandled Redis errors, pickled objects and keys missing tenant IDs. | [SKILL.md](skills/programming/backend-apis/cache-aside-pattern-implementer/SKILL.md), [correctness-and-testing.md](skills/programming/backend-apis/cache-aside-pattern-implementer/references/correctness-and-testing.md), [implementations.md](skills/programming/backend-apis/cache-aside-pattern-implementer/references/implementations.md) |
 
 ## Productivity / Excel
 
@@ -374,7 +375,8 @@ skills/
 │       ├── outbox-pattern-implementer/  SKILL.md + references/
 │       ├── idempotency-key-designer/  SKILL.md + references/
 │       ├── webhook-receiver-builder/  SKILL.md + references/
-│       └── redis-cache-strategy-designer/  SKILL.md + references/ + scripts/
+│       ├── redis-cache-strategy-designer/  SKILL.md + references/ + scripts/
+│       └── cache-aside-pattern-implementer/  SKILL.md + references/
 ├── productivity/
 │   └── excel/
 │       ├── excel-advanced-formulas/  SKILL.md + references/ + scripts/
