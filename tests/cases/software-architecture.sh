@@ -83,3 +83,12 @@ t 'weighted_matrix: non-discriminating criterion' 0 "WM003 [info] 'Team experien
 t 'weighted_matrix: close call' 1 'WM001 [warning] Option A leads Option B by 2.2% of the maximum score' "$WMX" "$FX/ar/close_call.csv"
 t 'weighted_matrix: fragile ranking' 1 "WM002 [warning] Option B ties if 'Speed' weight moves from 4 to 3.00 (-25%)" "$WMX" "$FX/ar/close_call.csv"
 t 'weighted_matrix: bad file exits 2' 2 'error:' "$WMX" "$FX/ar/nope.csv"
+TCO="$AR/build-vs-buy-evaluator/scripts/tco_compare.py"
+t 'tco_compare: yearly costs and NPV' 0 'buy         80,000      84,000      96,300     111,628     130,926     305,452       808,306       633,074' "$TCO" --years 5 --discount 8% --option "build: upfront=600k annual=180k escalator=4% delay=9" --option "buy: upfront=80k annual=60k per-unit=12 units=2000 unit-growth=25% escalator=7% exit=150k" --value-per-month 40k
+t 'tco_compare: cost of delay included' 0 'build      600,000     540,000     187,200' "$TCO" --years 5 --discount 8% --option "build: upfront=600k annual=180k escalator=4% delay=9" --option "buy: upfront=80k annual=60k per-unit=12 units=2000 unit-growth=25% escalator=7% exit=150k" --value-per-month 40k
+t 'tco_compare: usage growth note' 0 'TC004 [info] buy: usage cost grows 3.2x by year 5' "$TCO" --years 5 --discount 8% --option "build: upfront=600k annual=180k escalator=4% delay=9" --option "buy: upfront=80k annual=60k per-unit=12 units=2000 unit-growth=25% escalator=7% exit=150k" --value-per-month 40k
+t 'tco_compare: close call' 1 'TC001 [warning] buy is only 7.3% cheaper than build' "$TCO" --option "build: upfront=300k annual=30k" --option "buy: annual=98k"
+t 'tco_compare: fragile winner' 1 "TC002 [warning] build ties if buy's annual cost is 7% higher" "$TCO" --option "build: upfront=300k annual=30k" --option "buy: annual=98k"
+t 'tco_compare: maintenance missing' 1 'TC003 [info] build: annual cost 30,000 is under 15% of upfront 300,000' "$TCO" --option "build: upfront=300k annual=30k" --option "buy: annual=98k"
+t 'tco_compare: one option exits 2' 2 'at least two --option' "$TCO" --option "build: upfront=1k"
+t 'tco_compare: unknown key exits 2' 2 'unknown key' "$TCO" --option "build: cost=1k" --option "buy: annual=1k"
