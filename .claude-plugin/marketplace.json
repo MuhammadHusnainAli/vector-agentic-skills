@@ -152,7 +152,8 @@
         "./skills/programming/software-architecture/scalability-bottleneck-analyzer",
         "./skills/programming/software-architecture/capacity-estimation-calculator",
         "./skills/programming/software-architecture/distributed-consensus-pattern-explainer",
-        "./skills/programming/software-architecture/saga-pattern-designer"
+        "./skills/programming/software-architecture/saga-pattern-designer",
+        "./skills/programming/software-architecture/rate-limiter-system-designer"
       ]
     },
     {

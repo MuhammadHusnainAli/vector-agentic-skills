@@ -37,3 +37,10 @@ t 'estimate: write-heavy note' 0 'CE001 [info] peak writes 6,944/s' "$ES" --dau 
 t 'estimate: url shortener totals' 0 'Cache        33.0 GB = 0.2 x one day of reads (165.0 GB)' "$ES" --writes-per-day 3.3M --reads-per-day 330M --object-size 500B --retention-years 10
 t 'estimate: no traffic exits 2' 2 'no traffic' "$ES" --dau 1M
 t 'estimate: bad size exits 2' 2 'expected a size' "$ES" --dau 1M --reads-per-user 5 --object-size 2XB
+LS="$AR/rate-limiter-system-designer/scripts/limiter_sim.py"
+t 'limiter_sim: fixed window boundary burst' 0 'LS001 [warning] fixed-window admitted 20 requests in one 10 s sliding window (limit 10, 2.0x)' "$LS" --limit 10 --window 10 --trace "$FX/ar/limiter_boundary.txt"
+t 'limiter_sim: sliding log is exact' 0 'sliding-log             14        10    41.7%                 10' "$LS" --limit 10 --window 10 --trace "$FX/ar/limiter_boundary.txt"
+t 'limiter_sim: per-key state' 0 'Traffic: 24 requests, 2 key(s)' "$LS" --limit 10 --window 10 --trace "$FX/ar/limiter_boundary.txt"
+t 'limiter_sim: token bucket burst allowance' 0 'LS001 [warning] token-bucket admitted 19 requests in one 1 s sliding window' "$LS" --limit 10 --window 1 --poisson 8 --seconds 30 --burst 25@10.95 --seed 7
+t 'limiter_sim: no traffic exits 2' 2 'give --trace FILE' "$LS" --limit 10 --window 1
+t 'limiter_sim: bad burst exits 2' 2 'expected COUNT@TIME' "$LS" --limit 10 --window 1 --burst 25

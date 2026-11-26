@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 273,
+  "skill_count": 274,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 102,
+      "skill_count": 103,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 24,
+          "skill_count": 25,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -243,7 +243,8 @@
             "scalability-bottleneck-analyzer",
             "capacity-estimation-calculator",
             "distributed-consensus-pattern-explainer",
-            "saga-pattern-designer"
+            "saga-pattern-designer",
+            "rate-limiter-system-designer"
           ],
           "groups": [
             {
@@ -287,7 +288,8 @@
                 "scalability-bottleneck-analyzer",
                 "capacity-estimation-calculator",
                 "distributed-consensus-pattern-explainer",
-                "saga-pattern-designer"
+                "saga-pattern-designer",
+                "rate-limiter-system-designer"
               ]
             }
           ]
@@ -8230,6 +8232,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/observer-pattern-implementer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/observer-pattern-implementer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill observer-pattern-implementer"
+    },
+    {
+      "name": "rate-limiter-system-designer",
+      "title": "Rate Limiter System Designer",
+      "description": "Design a distributed rate limiter for APIs and internal services: requirements (per user, API key, IP, tenant, endpoint; limits per second to per day; hard vs soft), algorithm choice with their real behaviour (token bucket/GCRA, leaky bucket, fixed window, sliding log, sliding window counter), where to enforce (edge/CDN, API gateway, service middleware, sidecar), shared state in Redis with atomic Lua scripts, local and hybrid limiters for very high request rates, multi-region accuracy vs latency, fail-open vs fail-closed, response headers and 429 semantics, quotas and tiers, and protecting against hot keys. Ships limiter_sim.py, which runs all four algorithms against a trace or synthetic traffic with bursts and reports admitted, rejected and the most admitted in any sliding window, exposing fixed-window boundary bursts and token-bucket burst allowance. Reviews designs for non-atomic check-then-increment and limiters as single points of failure. Use when designing or reviewing rate limiting.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/rate-limiter-system-designer",
+      "files": [
+        "SKILL.md",
+        "references/distributed-implementation.md",
+        "references/limiter-design.md",
+        "scripts/limiter_sim.py"
+      ],
+      "references": [
+        "references/distributed-implementation.md",
+        "references/limiter-design.md"
+      ],
+      "scripts": [
+        "scripts/limiter_sim.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/rate-limiter-system-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/rate-limiter-system-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/rate-limiter-system-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/rate-limiter-system-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rate-limiter-system-designer"
     },
     {
       "name": "saga-pattern-designer",
