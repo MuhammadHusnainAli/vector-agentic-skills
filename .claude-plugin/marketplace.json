@@ -89,7 +89,8 @@
         "./skills/programming/backend-apis/jwt-auth-flow-implementer",
         "./skills/programming/backend-apis/oauth2-oidc-integration-guide",
         "./skills/programming/backend-apis/session-cookie-security-configurator",
-        "./skills/programming/backend-apis/rbac-permission-model-designer"
+        "./skills/programming/backend-apis/rbac-permission-model-designer",
+        "./skills/programming/backend-apis/api-key-management-designer"
       ]
     },
     {

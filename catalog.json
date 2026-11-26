@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 219,
+  "skill_count": 220,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 48,
+      "skill_count": 49,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 17,
+          "skill_count": 18,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -91,7 +91,8 @@
             "jwt-auth-flow-implementer",
             "oauth2-oidc-integration-guide",
             "session-cookie-security-configurator",
-            "rbac-permission-model-designer"
+            "rbac-permission-model-designer",
+            "api-key-management-designer"
           ],
           "groups": [
             {
@@ -123,7 +124,8 @@
                 "jwt-auth-flow-implementer",
                 "oauth2-oidc-integration-guide",
                 "session-cookie-security-configurator",
-                "rbac-permission-model-designer"
+                "rbac-permission-model-designer",
+                "api-key-management-designer"
               ]
             }
           ]
@@ -5654,6 +5656,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/api-error-response-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/api-error-response-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill api-error-response-designer"
+    },
+    {
+      "name": "api-key-management-designer",
+      "title": "API Key Management Designer",
+      "description": "Design API key systems for developer platforms and B2B APIs that are secure, revocable and fast at high request rates: key format with type prefixes and checksums (detectable by secret scanners), high-entropy generation, storing only hashes (and why fast hashes are right for keys but wrong for passwords), lookup by key ID prefix, scopes and per-key restrictions (IP, referrer, environment, resource), test vs live keys, rotation with overlap, expiry, revocation that propagates in seconds, last-used tracking, leak response with GitHub secret scanning partner programmes, per-key rate limits and quotas, verification caching at the edge, audit logs, and when to prefer OAuth client credentials or signed requests instead. Reviews designs for plaintext key storage, keys in URLs, keys without scopes or owners, no rotation path, and per-request database lookups at scale. Use when designing, building or reviewing API keys, personal access tokens or service tokens.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/api-key-management-designer",
+      "files": [
+        "SKILL.md",
+        "references/key-lifecycle.md",
+        "references/verification-at-scale.md"
+      ],
+      "references": [
+        "references/key-lifecycle.md",
+        "references/verification-at-scale.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/api-key-management-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/api-key-management-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/api-key-management-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/api-key-management-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill api-key-management-designer"
     },
     {
       "name": "api-pagination-designer",
