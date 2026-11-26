@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 262,
+  "skill_count": 263,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 91,
+      "skill_count": 92,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 13,
+          "skill_count": 14,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -232,7 +232,8 @@
             "strategy-pattern-refactorer",
             "observer-pattern-implementer",
             "dependency-injection-refactorer",
-            "anti-pattern-detector"
+            "anti-pattern-detector",
+            "ddd-bounded-context-mapper"
           ],
           "groups": [
             {
@@ -256,6 +257,12 @@
                 "observer-pattern-implementer",
                 "dependency-injection-refactorer",
                 "anti-pattern-detector"
+              ]
+            },
+            {
+              "title": "Domain-driven design",
+              "skills": [
+                "ddd-bounded-context-mapper"
               ]
             }
           ]
@@ -7808,6 +7815,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/clean-architecture-layer-reviewer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/clean-architecture-layer-reviewer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill clean-architecture-layer-reviewer"
+    },
+    {
+      "name": "ddd-bounded-context-mapper",
+      "title": "DDD Bounded Context Mapper",
+      "description": "Identify bounded contexts and draw the context map that shows how they relate, using strategic domain-driven design: subdomain classification (core, supporting, generic) to decide where to invest, finding context boundaries from language shifts, business capabilities and team ownership, the context map relationship patterns (partnership, shared kernel, customer-supplier, conformist, anticorruption layer, open host service, published language, separate ways, big ball of mud), upstream/downstream power dynamics, translation at boundaries, mapping contexts to teams, modules and services, and the Bounded Context Canvas. Produces a context map diagram (Mermaid or Context Mapper DSL) and canvases. Reviews models for one giant model shared by everyone, contexts split by technical layers, shared kernels that grow without governance, missing anticorruption layers around legacy and core subdomains outsourced to generic tools. Use when mapping a domain or deciding service and team boundaries.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/ddd-bounded-context-mapper",
+      "files": [
+        "SKILL.md",
+        "references/context-discovery.md",
+        "references/context-map-notation.md"
+      ],
+      "references": [
+        "references/context-discovery.md",
+        "references/context-map-notation.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/ddd-bounded-context-mapper/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/ddd-bounded-context-mapper/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/ddd-bounded-context-mapper.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/ddd-bounded-context-mapper",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill ddd-bounded-context-mapper"
     },
     {
       "name": "dependency-injection-refactorer",
