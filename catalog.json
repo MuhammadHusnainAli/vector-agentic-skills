@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 238,
+  "skill_count": 239,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 67,
+      "skill_count": 68,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 36,
+          "skill_count": 37,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -110,7 +110,8 @@
             "api-rate-limit-handler-writer",
             "retry-backoff-policy-designer",
             "stripe-payment-integration-guide",
-            "webhook-signature-verifier-writer"
+            "webhook-signature-verifier-writer",
+            "sdk-from-openapi-generator"
           ],
           "groups": [
             {
@@ -176,7 +177,8 @@
                 "api-rate-limit-handler-writer",
                 "retry-backoff-policy-designer",
                 "stripe-payment-integration-guide",
-                "webhook-signature-verifier-writer"
+                "webhook-signature-verifier-writer",
+                "sdk-from-openapi-generator"
               ]
             }
           ]
@@ -6474,6 +6476,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/retry-backoff-policy-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/retry-backoff-policy-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill retry-backoff-policy-designer"
+    },
+    {
+      "name": "sdk-from-openapi-generator",
+      "title": "SDK from OpenAPI Generator",
+      "description": "Generate and ship client SDKs from an OpenAPI spec that developers enjoy using: preparing the spec for generation (operationIds, tags, named schemas, discriminators, examples), choosing a generator (OpenAPI Generator, Speakeasy, Fern, Stainless, Kiota, openapi-typescript, oapi-codegen, openapi-python-client), naming and idiomatic output per language, a thin hand-written layer for auth, retries with backoff, timeouts, pagination iterators, idempotency keys, errors as typed exceptions, webhook signature helpers, forward-compatible models (unknown enum values and fields), versioning and changelogs tied to the API, packaging and publishing to npm, PyPI, Maven Central, NuGet and Go modules, CI that regenerates on spec changes, and tests against mocks and the sandbox. Reviews SDKs for generic method names, closed enums that break on new values, no retries or timeouts, leaky HTTP details, untyped errors and drift from the spec. Use when creating or maintaining SDKs from an OpenAPI spec.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/sdk-from-openapi-generator",
+      "files": [
+        "SKILL.md",
+        "references/generation-setup.md",
+        "references/sdk-ergonomics.md"
+      ],
+      "references": [
+        "references/generation-setup.md",
+        "references/sdk-ergonomics.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/sdk-from-openapi-generator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/sdk-from-openapi-generator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/sdk-from-openapi-generator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/sdk-from-openapi-generator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill sdk-from-openapi-generator"
     },
     {
       "name": "session-cookie-security-configurator",
