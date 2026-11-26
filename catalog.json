@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 277,
+  "skill_count": 278,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 106,
+      "skill_count": 107,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 28,
+          "skill_count": 29,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -247,7 +247,8 @@
             "rate-limiter-system-designer",
             "url-shortener-system-designer",
             "architecture-decision-record-writer",
-            "c4-model-diagram-generator"
+            "c4-model-diagram-generator",
+            "arc42-architecture-doc-writer"
           ],
           "groups": [
             {
@@ -300,7 +301,8 @@
               "title": "Architecture documentation",
               "skills": [
                 "architecture-decision-record-writer",
-                "c4-model-diagram-generator"
+                "c4-model-diagram-generator",
+                "arc42-architecture-doc-writer"
               ]
             }
           ]
@@ -7826,6 +7828,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/anti-pattern-detector.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/anti-pattern-detector",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill anti-pattern-detector"
+    },
+    {
+      "name": "arc42-architecture-doc-writer",
+      "title": "arc42 Architecture Doc Writer",
+      "description": "Write architecture documentation with the arc42 template that is useful rather than exhaustive: the 12 sections (introduction and goals, constraints, context and scope, solution strategy, building block view, runtime view, deployment view, crosscutting concepts, architecture decisions, quality requirements, risks and technical debt, glossary), what each must answer, how much to write for small vs large systems (arc42 lean and essential variants), combining arc42 with C4 diagrams and ADRs, quality scenarios, docs-as-code in AsciiDoc or Markdown with diagrams rendered in CI, ownership and review cadence, and onboarding-oriented reading paths. Includes section templates with prompts and examples. Reviews documents for filled-in boilerplate, missing quality goals, building blocks without responsibilities, no runtime scenarios, undocumented crosscutting concepts and stale content. Use when creating or improving architecture documentation for a system.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/arc42-architecture-doc-writer",
+      "files": [
+        "SKILL.md",
+        "references/docs-as-code.md",
+        "references/section-templates.md"
+      ],
+      "references": [
+        "references/docs-as-code.md",
+        "references/section-templates.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/arc42-architecture-doc-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/arc42-architecture-doc-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/arc42-architecture-doc-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/arc42-architecture-doc-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill arc42-architecture-doc-writer"
     },
     {
       "name": "architecture-decision-record-writer",
