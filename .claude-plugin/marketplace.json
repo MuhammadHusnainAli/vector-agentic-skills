@@ -150,7 +150,8 @@
         "./skills/programming/software-architecture/domain-event-catalog-writer",
         "./skills/programming/software-architecture/system-design-interview-coach",
         "./skills/programming/software-architecture/scalability-bottleneck-analyzer",
-        "./skills/programming/software-architecture/capacity-estimation-calculator"
+        "./skills/programming/software-architecture/capacity-estimation-calculator",
+        "./skills/programming/software-architecture/distributed-consensus-pattern-explainer"
       ]
     },
     {
