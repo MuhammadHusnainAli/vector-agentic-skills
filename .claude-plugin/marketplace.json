@@ -135,7 +135,8 @@
         "./skills/programming/software-architecture/event-driven-architecture-designer",
         "./skills/programming/software-architecture/hexagonal-architecture-refactorer",
         "./skills/programming/software-architecture/clean-architecture-layer-reviewer",
-        "./skills/programming/software-architecture/serverless-architecture-evaluator"
+        "./skills/programming/software-architecture/serverless-architecture-evaluator",
+        "./skills/programming/software-architecture/design-pattern-selector"
       ]
     },
     {
