@@ -111,3 +111,12 @@ t 'celery_lint: object argument' 1 "CL007 [medium] tests/fixtures/be/celery/task
 t 'celery_lint: sleep in task' 1 'CL008 [medium] tests/fixtures/be/celery/tasks_bad.py:17: time.sleep()' "$CL" "$FX/be/celery/tasks_bad.py"
 t 'celery_lint: reliable task passes' 0 '1 file(s): 0 high, 0 medium, 0 info' "$CL" "$FX/be/celery/tasks_good.py"
 STDIN='def broken(:' t 'celery_lint: syntax error exits 2' 2 'error:' "$CL" /dev/stdin
+
+# ---- Caching and data access
+CS="$BE/redis-cache-strategy-designer/scripts/cache_sizing.py"
+t 'cache_sizing: zipf hit rate' 1 'Estimated hit rate    87.4%' "$CS" --items 50000000 --cache-items 5000000 --reads 800000 --value-bytes 1200
+t 'cache_sizing: hottest key load' 1 'Hottest key           43,705 reads/s' "$CS" --items 50000000 --cache-items 5000000 --reads 800000 --value-bytes 1200
+t 'cache_sizing: stampede warning' 1 'RC002 [warn] 874 concurrent misses' "$CS" --items 50000000 --cache-items 5000000 --reads 800000 --value-bytes 1200
+t 'cache_sizing: capacity from memory' 1 'Cached items          1,579,779 (79.0% of items)' "$CS" --items 2000000 --cache-gb 4 --reads 50000 --zipf 0.9 --value-bytes 2000
+t 'cache_sizing: healthy small cache' 0 'Estimated hit rate    97.0%' "$CS" --items 2000000 --cache-gb 4 --reads 50000 --zipf 0.9 --value-bytes 2000 --stampede-limit 50
+t 'cache_sizing: missing size exits 2' 2 'one of the arguments --cache-items --cache-gb is required' "$CS" --items 10 --reads 10

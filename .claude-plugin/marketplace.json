@@ -98,7 +98,8 @@
         "./skills/programming/backend-apis/celery-task-writer",
         "./skills/programming/backend-apis/outbox-pattern-implementer",
         "./skills/programming/backend-apis/idempotency-key-designer",
-        "./skills/programming/backend-apis/webhook-receiver-builder"
+        "./skills/programming/backend-apis/webhook-receiver-builder",
+        "./skills/programming/backend-apis/redis-cache-strategy-designer"
       ]
     },
     {
