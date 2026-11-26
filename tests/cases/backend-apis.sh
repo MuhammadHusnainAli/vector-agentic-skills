@@ -148,3 +148,12 @@ t 'verify_signature: stripe valid' 0 'VALID: stripe signature matches (48 body b
 t 'verify_signature: re-serialised body fails' 1 'INVALID: no stripe signature matches' "$VS" --provider stripe --secret whsec_test --body "$FX/be/webhook_body_reserialised.json" --signature "t=1767225600,v1=028d1818a78fedd06f1cf54d58ac42470586bc50e288dfb711f267044630ac00" --now 1767225630
 t 'verify_signature: replay window' 1 'INVALID: timestamp is 4400 s old' "$VS" --provider stripe --secret whsec_test --body "$FX/be/webhook_body.json" --signature "t=1767225600,v1=028d1818a78fedd06f1cf54d58ac42470586bc50e288dfb711f267044630ac00" --now 1767230000
 t 'verify_signature: standard needs id' 2 '--id is required' "$VS" --provider standard --secret whsec_MfKQ9r8GKYqrTwjUPD8ILPZIo2LaLaSw --body "$FX/be/standard_body.json" --sign
+
+# ---- Realtime and streaming
+WC="$BE/websocket-server-builder/scripts/ws_capacity.py"
+t 'ws_capacity: nodes limited by delivery rate' 1 'Nodes                13 incl. 1 spare (limited by delivery rate); 153,846 connections each' "$WC" --connections 2000000 --msgs-per-conn-min 2 --fanout 50 --msg-bytes 300
+t 'ws_capacity: deliveries and bandwidth' 1 'Outbound deliveries  3,333,333/s (8.00 Gbit/s)' "$WC" --connections 2000000 --msgs-per-conn-min 2 --fanout 50 --msg-bytes 300
+t 'ws_capacity: redeploy storm' 1 'WC002 [warn] full reconnect needs 5,128 handshakes/s per node' "$WC" --connections 2000000 --msgs-per-conn-min 2 --fanout 50 --msg-bytes 300
+t 'ws_capacity: huge fan-out' 1 'WC004 [warn] fan-out 5,000 per message' "$WC" --connections 500000 --msgs-per-conn-min 1 --fanout 5000
+t 'ws_capacity: small fleet' 0 'Nodes                2 incl. 1 spare (limited by connections per node)' "$WC" --connections 10000 --msgs-per-conn-min 6 --fanout 3
+t 'ws_capacity: bad connections exits 2' 2 'must be > 0' "$WC" --connections 0
