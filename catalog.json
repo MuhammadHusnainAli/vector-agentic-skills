@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 247,
+  "skill_count": 248,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 76,
+      "skill_count": 77,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 45,
+          "skill_count": 46,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -119,7 +119,8 @@
             "long-polling-to-websocket-migrator",
             "aws-lambda-function-writer",
             "serverless-cold-start-optimizer",
-            "azure-functions-trigger-writer"
+            "azure-functions-trigger-writer",
+            "serverless-framework-config-writer"
           ],
           "groups": [
             {
@@ -204,7 +205,8 @@
               "skills": [
                 "aws-lambda-function-writer",
                 "serverless-cold-start-optimizer",
-                "azure-functions-trigger-writer"
+                "azure-functions-trigger-writer",
+                "serverless-framework-config-writer"
               ]
             }
           ]
@@ -6670,6 +6672,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/serverless-cold-start-optimizer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/serverless-cold-start-optimizer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill serverless-cold-start-optimizer"
+    },
+    {
+      "name": "serverless-framework-config-writer",
+      "title": "Serverless Framework Config Writer",
+      "description": "Write production serverless infrastructure configuration with the Serverless Framework (serverless.yml v4), AWS SAM, SST or AWS CDK: per-stage parameters, per-function least-privilege IAM, event sources with correct failure settings (SQS batch failures, DLQs, stream bisect, API Gateway throttling), arm64 and memory/timeout defaults, bundling with esbuild, environment variables vs SSM/Secrets Manager, VPC configuration, provisioned concurrency on aliases, log retention, alarms, tags, gradual deployments with CodeDeploy canaries and rollback alarms, monorepo layouts and CI/CD with OIDC. Reviews configs for wildcard IAM, shared roles across functions, secrets in plain text, missing DLQs, SQS visibility shorter than function timeouts, unlimited log retention, no alarms and all-at-once production deploys. Use when writing or reviewing serverless.yml, template.yaml, SST or CDK stacks for serverless backends.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/serverless-framework-config-writer",
+      "files": [
+        "SKILL.md",
+        "references/config-templates.md",
+        "references/deploy-and-ci.md"
+      ],
+      "references": [
+        "references/config-templates.md",
+        "references/deploy-and-ci.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/serverless-framework-config-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/serverless-framework-config-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/serverless-framework-config-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/serverless-framework-config-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill serverless-framework-config-writer"
     },
     {
       "name": "session-cookie-security-configurator",
