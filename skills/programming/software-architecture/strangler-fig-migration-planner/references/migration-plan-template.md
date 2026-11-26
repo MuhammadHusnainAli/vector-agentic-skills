@@ -25,8 +25,13 @@ measurable legacy.
 ## Routing examples
 
 ```nginx
-location /search          { proxy_pass http://new-search; }
-location /account/orders  { if ($cookie_new_orders = "1") { proxy_pass http://new-orders; } proxy_pass http://legacy; }
+upstream legacy     { server legacy.internal:8080; }
+upstream new_search { server search.internal:8080; }
+upstream new_orders { server orders.internal:8080; }
+map $cookie_new_orders $orders_backend { "1" new_orders; default legacy; }   # cohort by cookie/flag
+
+location /search          { proxy_pass http://new_search; }
+location /account/orders  { proxy_pass http://$orders_backend; }
 location /                { proxy_pass http://legacy; }
 ```
 Gateways/feature flags allow percentage and cohort routing (Kubernetes HTTPRoute weights, Envoy runtime fractions,
