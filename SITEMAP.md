@@ -2,14 +2,14 @@
 
 # Sitemap
 
-Index of all 227 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
+Index of all 228 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
 
 | Category | Sub-category | Skills | Plugin |
 |----------|--------------|--------|--------|
 | [Programming](skills/programming/README.md) | [SQL](skills/programming/sql/README.md) | 11 | `sql-skills` |
 | [Programming](skills/programming/README.md) | [Python](skills/programming/python/README.md) | 13 | `python-skills` |
 | [Programming](skills/programming/README.md) | [Rust](skills/programming/rust/README.md) | 7 | `rust-skills` |
-| [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 25 | `backend-apis-skills` |
+| [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 26 | `backend-apis-skills` |
 | [Productivity](skills/productivity/README.md) | [Excel](skills/productivity/excel/README.md) | 3 | `excel-skills` |
 | [AI & Machine Learning](skills/ai-ml/README.md) | [Classical Machine Learning](skills/ai-ml/classical-ml/README.md) | 45 | `classical-ml-skills` |
 | [Manufacturing & Industrial Operations](skills/manufacturing/README.md) | [Quality Management & ISO 9001](skills/manufacturing/quality-management/README.md) | 42 | `quality-management-skills` |
@@ -99,6 +99,7 @@ Design and build backends that hold up at very high scale: REST endpoints and Op
 | **celery-task-writer** | Write Celery tasks and configuration that are reliable in production: idempotent tasks that take IDs, acks_late with prefetch multiplier 1 for long tasks, autoretry_for specific exceptions with retry_backoff and jitter, bounded max_retries, soft and hard time limits, enqueueing with transaction.on_commit in Django and SQLAlchemy apps, canvas (chain, group, chord) instead of waiting on results inside tasks, task routing to dedicated queues, rate limits, Celery beat with a single scheduler, result backend choices (or none), broker settings for RabbitMQ and Redis (visibility timeout), worker pools (prefork, threads, gevent), memory limits per child, graceful shutdown, monitoring with Flower and metrics, and testing. Ships celery_lint.py, which analyses task modules with the Python AST and reports enqueue-before-commit, result.get() in tasks, unsafe retries, missing time limits and objects as arguments. | [SKILL.md](skills/programming/backend-apis/celery-task-writer/SKILL.md), [celery-config.md](skills/programming/backend-apis/celery-task-writer/references/celery-config.md), [celery-operations.md](skills/programming/backend-apis/celery-task-writer/references/celery-operations.md), [celery_lint.py](skills/programming/backend-apis/celery-task-writer/scripts/celery_lint.py) |
 | **outbox-pattern-implementer** | Implement the transactional outbox so database changes and the events or messages describing them never disagree: why dual writes (commit then publish) lose or invent events, the outbox table written in the same transaction, relaying by polling with FOR UPDATE SKIP LOCKED or by change data capture (Debezium, logical replication, DynamoDB Streams), ordering per aggregate, at-least-once publishing with idempotent consumers and the inbox pattern for deduplication, event envelopes (ID, type, version, aggregate, timestamps, trace context), retention and cleanup, throughput tuning and partitioning of the relay for very high event rates, monitoring relay lag, and code for PostgreSQL, MySQL with Kafka, RabbitMQ or SNS/SQS in several languages. Reviews code for dual writes, reordering relays, missing deduplication and unbounded outbox growth. | [SKILL.md](skills/programming/backend-apis/outbox-pattern-implementer/SKILL.md), [outbox-at-scale.md](skills/programming/backend-apis/outbox-pattern-implementer/references/outbox-at-scale.md), [outbox-implementation.md](skills/programming/backend-apis/outbox-pattern-implementer/references/outbox-implementation.md) |
 | **idempotency-key-designer** | Make retried requests and redelivered messages safe: Idempotency-Key headers for POST and PATCH (the IETF draft and Stripe's model), key scope per client and endpoint, request fingerprints to reject key reuse with a different body, storing in-progress and completed responses atomically, concurrent duplicates (lock or 409), replaying the original response, expiry windows, idempotent consumers for queues and webhooks (inbox tables, natural idempotency, conditional writes), idempotency across service calls with derived keys, storage choices (database unique constraints vs Redis) and their cost at very high request rates. Reviews designs for keys without request fingerprints, check-then-act races, responses not stored, keys that never expire and non-idempotent consumers. | [SKILL.md](skills/programming/backend-apis/idempotency-key-designer/SKILL.md), [consumer-idempotency.md](skills/programming/backend-apis/idempotency-key-designer/references/consumer-idempotency.md), [http-idempotency.md](skills/programming/backend-apis/idempotency-key-designer/references/http-idempotency.md) |
+| **webhook-receiver-builder** | Build webhook endpoints that accept third-party events (Stripe, GitHub, Shopify, Slack, Twilio, internal services) reliably and safely at high volume: verify signatures over the raw body and reject stale timestamps, respond 2xx fast and process asynchronously through a durable queue, deduplicate by event ID, handle out-of-order delivery by fetching current state or comparing versions, retries and the sender's retry schedule, poison events and dead-lettering, replay and backfill, tenant routing, IP allow-lists as defence in depth, payload size limits, secret rotation, observability and local testing with CLIs and tunnels. Reviews receivers for parsing JSON before verifying signatures, slow synchronous processing, no deduplication, trusting event payloads for critical state, and returning errors for events they will never process. | [SKILL.md](skills/programming/backend-apis/webhook-receiver-builder/SKILL.md), [receiver-implementation.md](skills/programming/backend-apis/webhook-receiver-builder/references/receiver-implementation.md), [webhook-operations.md](skills/programming/backend-apis/webhook-receiver-builder/references/webhook-operations.md) |
 
 ## Productivity / Excel
 
@@ -370,7 +371,8 @@ skills/
 │       ├── background-job-queue-designer/  SKILL.md + references/
 │       ├── celery-task-writer/  SKILL.md + references/ + scripts/
 │       ├── outbox-pattern-implementer/  SKILL.md + references/
-│       └── idempotency-key-designer/  SKILL.md + references/
+│       ├── idempotency-key-designer/  SKILL.md + references/
+│       └── webhook-receiver-builder/  SKILL.md + references/
 ├── productivity/
 │   └── excel/
 │       ├── excel-advanced-formulas/  SKILL.md + references/ + scripts/

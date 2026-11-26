@@ -97,7 +97,8 @@
         "./skills/programming/backend-apis/background-job-queue-designer",
         "./skills/programming/backend-apis/celery-task-writer",
         "./skills/programming/backend-apis/outbox-pattern-implementer",
-        "./skills/programming/backend-apis/idempotency-key-designer"
+        "./skills/programming/backend-apis/idempotency-key-designer",
+        "./skills/programming/backend-apis/webhook-receiver-builder"
       ]
     },
     {
