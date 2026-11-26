@@ -110,7 +110,8 @@
         "./skills/programming/backend-apis/stripe-payment-integration-guide",
         "./skills/programming/backend-apis/webhook-signature-verifier-writer",
         "./skills/programming/backend-apis/sdk-from-openapi-generator",
-        "./skills/programming/backend-apis/websocket-server-builder"
+        "./skills/programming/backend-apis/websocket-server-builder",
+        "./skills/programming/backend-apis/server-sent-events-implementer"
       ]
     },
     {
