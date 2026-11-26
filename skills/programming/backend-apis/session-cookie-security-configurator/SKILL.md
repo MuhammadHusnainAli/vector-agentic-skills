@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Needs CSRF protection, session timeouts or logout behaviour
 - Reviews cookies from a security scan or pen test
 
-Token-based APIs: `jwt-auth-flow-implementer`. OAuth login: `oauth2-oidc-integration-guide`. Redis sizing:
-`redis-cache-strategy-designer`.
+Token-based APIs: [jwt-auth-flow-implementer](../jwt-auth-flow-implementer/SKILL.md). OAuth login: [oauth2-oidc-integration-guide](../oauth2-oidc-integration-guide/SKILL.md). Redis sizing:
+[redis-cache-strategy-designer](../redis-cache-strategy-designer/SKILL.md).
 
 ## The Session Cookie
 

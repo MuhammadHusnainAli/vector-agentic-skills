@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Had an incident where retries amplified load (retry storm, thundering herd)
 - Asks which errors to retry, how many times and how long to wait
 
-Idempotency for safe retries: `idempotency-key-designer`. Rate-limited APIs: `api-rate-limit-handler-writer`. Vendor
-clients: `third-party-api-client-generator`.
+Idempotency for safe retries: [idempotency-key-designer](../idempotency-key-designer/SKILL.md). Rate-limited APIs: [api-rate-limit-handler-writer](../api-rate-limit-handler-writer/SKILL.md). Vendor
+clients: [third-party-api-client-generator](../third-party-api-client-generator/SKILL.md).
 
 ## Workflow
 

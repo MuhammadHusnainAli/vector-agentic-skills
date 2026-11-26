@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Adds relationship fields to a schema
 - Reviews loader code or sees wrong data returned from a loader
 
-Resolver structure: `graphql-resolver-writer`. Schema design: `graphql-schema-designer`. Database pools:
-`database-connection-pool-tuner`.
+Resolver structure: [graphql-resolver-writer](../graphql-resolver-writer/SKILL.md). Schema design: [graphql-schema-designer](../graphql-schema-designer/SKILL.md). Database pools:
+[database-connection-pool-tuner](../database-connection-pool-tuner/SKILL.md).
 
 ## Workflow
 

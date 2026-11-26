@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Has memory growth, dropped messages, reconnect storms or idle disconnects behind proxies
 - Plans capacity for hundreds of thousands to millions of concurrent connections
 
-One-way server push: `server-sent-events-implementer`. Socket.IO: `socketio-chat-backend-builder`. Presence:
-`realtime-presence-system-designer`. Migration from polling: `long-polling-to-websocket-migrator`.
+One-way server push: [server-sent-events-implementer](../server-sent-events-implementer/SKILL.md). Socket.IO: [socketio-chat-backend-builder](../socketio-chat-backend-builder/SKILL.md). Presence:
+[realtime-presence-system-designer](../realtime-presence-system-designer/SKILL.md). Migration from polling: [long-polling-to-websocket-migrator](../long-polling-to-websocket-migrator/SKILL.md).
 
 ## Workflow
 

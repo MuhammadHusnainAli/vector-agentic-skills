@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Needs transactions, optimistic locking, bulk operations or multi-tenant scoping
 - Plans zero-downtime schema migrations
 
-N+1 in GraphQL: `graphql-dataloader-n-plus-one-fixer`. Caching: `cache-aside-pattern-implementer`. Pools:
-`database-connection-pool-tuner`. Replicas: `read-replica-routing-designer`.
+N+1 in GraphQL: [graphql-dataloader-n-plus-one-fixer](../graphql-dataloader-n-plus-one-fixer/SKILL.md). Caching: [cache-aside-pattern-implementer](../cache-aside-pattern-implementer/SKILL.md). Pools:
+[database-connection-pool-tuner](../database-connection-pool-tuner/SKILL.md). Replicas: [read-replica-routing-designer](../read-replica-routing-designer/SKILL.md).
 
 ## Workflow
 

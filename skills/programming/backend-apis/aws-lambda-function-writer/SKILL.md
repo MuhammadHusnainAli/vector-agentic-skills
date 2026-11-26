@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Has duplicate processing, poison messages, throttling, timeouts or database connection exhaustion
 - Plans Lambda concurrency and cost at high request rates
 
-Cold starts: `serverless-cold-start-optimizer`. Deployment config: `serverless-framework-config-writer`. Workflows:
-`step-functions-workflow-designer`. Idempotency in depth: `idempotency-key-designer`.
+Cold starts: [serverless-cold-start-optimizer](../serverless-cold-start-optimizer/SKILL.md). Deployment config: [serverless-framework-config-writer](../serverless-framework-config-writer/SKILL.md). Workflows:
+[step-functions-workflow-designer](../step-functions-workflow-designer/SKILL.md). Idempotency in depth: [idempotency-key-designer](../idempotency-key-designer/SKILL.md).
 
 ## Workflow
 

@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Chooses field types, numbering, enums, oneofs or well-known types
 - Sets up Buf linting and code generation
 
-Server code: `grpc-service-scaffolder`. Evolution and breaking changes: `protobuf-schema-evolution-checker`.
+Server code: [grpc-service-scaffolder](../grpc-service-scaffolder/SKILL.md). Evolution and breaking changes: [protobuf-schema-evolution-checker](../protobuf-schema-evolution-checker/SKILL.md).
 
 ## Workflow
 

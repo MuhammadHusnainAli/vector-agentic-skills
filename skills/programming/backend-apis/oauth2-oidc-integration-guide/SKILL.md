@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Builds auth for a SPA, mobile app, TV app or CLI
 - Reviews an OAuth/OIDC integration for security
 
-Token verification and lifetimes: `jwt-auth-flow-implementer`. Cookies for the BFF session:
-`session-cookie-security-configurator`. API keys for developers: `api-key-management-designer`.
+Token verification and lifetimes: [jwt-auth-flow-implementer](../jwt-auth-flow-implementer/SKILL.md). Cookies for the BFF session:
+[session-cookie-security-configurator](../session-cookie-security-configurator/SKILL.md). API keys for developers: [api-key-management-designer](../api-key-management-designer/SKILL.md).
 
 ## Flow per Client
 

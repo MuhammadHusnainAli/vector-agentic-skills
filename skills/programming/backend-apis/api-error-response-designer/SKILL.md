@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Reviews an API with inconsistent, vague or leaky errors
 - Needs validation errors that point at the exact field
 
-Status codes: `http-status-code-advisor`. Spec components: `openapi-spec-writer`.
+Status codes: [http-status-code-advisor](../http-status-code-advisor/SKILL.md). Spec components: [openapi-spec-writer](../openapi-spec-writer/SKILL.md).
 
 ## The Format
 

@@ -13,12 +13,13 @@ Each skill is a folder with a `SKILL.md` (YAML frontmatter + instructions), `ref
 | [Programming](skills/programming/README.md) | [SQL](skills/programming/sql/README.md) | 11 | Writing, syntax checking, explaining, optimising, performance tuning, debugging, window functions, analytics, reporting, data quality, dialect translation |
 | [Programming](skills/programming/README.md) | [Python](skills/programming/python/README.md) | 13 | Idiomatic code review, comprehensions, type hints, dataclasses, exception design, context managers, asyncio, threads, multiprocessing, the GIL, deadlocks, Trio/AnyIO, beginner tutoring (for AI engineers) |
 | [Programming](skills/programming/README.md) | [Rust](skills/programming/rust/README.md) | 7 | Borrow-checker errors, lifetimes, trait design, thiserror/anyhow error handling, unsafe audits, Tokio/axum services, Cargo workspaces |
+| [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 47 | REST endpoints with capacity planning to 1M requests/s, OpenAPI linting and breaking-change diffs, pagination, errors, naming, GraphQL schemas and DataLoader, gRPC/protobuf design and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys, passkeys, Kafka sizing, RabbitMQ, job queues, Celery, outbox, idempotency, Redis cache sizing, connection pools, read replicas, API clients, rate limits, retries, Stripe, webhook signatures, SDK generation, WebSockets, SSE, Socket.IO chat, presence, Lambda, cold starts, Azure Functions, serverless config, Step Functions |
 | [Productivity](skills/productivity/README.md) | [Excel](skills/productivity/excel/README.md) | 3 | Formulas, advanced formulas (LAMBDA, LET, dynamic arrays, regex), workbook fundamentals |
 | [AI & Machine Learning](skills/ai-ml/README.md) | [Classical Machine Learning](skills/ai-ml/classical-ml/README.md) | 45 | Problem framing, feature engineering, scikit-learn/XGBoost/LightGBM/CatBoost, clustering, validation, SHAP/PDP/LIME/counterfactuals, model cards, forecasting, survival, recommenders, ranking, fraud, uplift |
 | [Languages, Linguistics & Translation](skills/languages/README.md) | [Language Teaching](skills/languages/language-teaching/README.md) | 38 | Lesson planning (PPP, TBL), worksheets, text adaptation, listening and dialogues, CEFR/ACTFL syllabuses and can-dos, placement tests, rubrics, quizzes, error correction, pronunciation, reports, CELTA/Delta, observation, classroom management, online teaching, ESP, EAP, young learners, adult literacy, refugee support |
 | [Design & Visual Arts](skills/design/README.md) | [UI Design](skills/design/ui-design/README.md) | 43 | AI-slop redesign, component specs, breakpoints, buttons, forms, navigation, dashboards, cards, design tokens, component inventory, docs, governance, naming, adoption, Apple HIG, Material 3, adaptive icons, watchOS, TV, Fluent, spacing, icon grids, dark mode, elevation, empty states, motion, prototyping (Figma, ProtoPie), demos, handoff, redlines, visual QA, assets, design-to-code drift, accessibility annotations, checkout, fintech, automotive HMI, game HUD, kiosks, voice UI |
 
-Skills for people who write code ship at least one helper script, written in the skill's language (Rust skills ship std-only `.rs` files compiled with `rustc`) and smoke-tested in CI by `tests/run_tests.sh`. UI Design skills are Markdown-first, because designers don't run scripts: templates, reference tables and review checklists the agent applies itself, plus dependency-free Node `.mjs` scripts only where a skill works on code or needs exact math:
+Skills for people who write code ship at least one helper script, written in the skill's language (Rust skills ship std-only `.rs` files compiled with `rustc`) and smoke-tested in CI by `tests/run_tests.sh`. Backend & API skills ship Python stdlib scripts only where a check or a number needs exact computation (linters, diffs, capacity and sizing models, signature verification); design and pattern skills there are Markdown. UI Design skills are Markdown-first, because designers don't run scripts: templates, reference tables and review checklists the agent applies itself, plus dependency-free Node `.mjs` scripts only where a skill works on code or needs exact math:
 
 | Skill | Script | What it does |
 |-------|--------|--------------|
@@ -140,6 +141,23 @@ Skills for people who write code ship at least one helper script, written in the
 | young-learner-esl-activity-generator | `yl_lesson_timer.py` | Stir/settle lesson sequence within children's attention span |
 | adult-literacy-esl-lesson-builder | `decodable_check.py` | Decodability of a text against taught graphemes and sight words |
 | refugee-language-support-planner | `learner_pathways.py` | Learner pathways and class groups from intake data |
+| rest-api-endpoint-designer | `capacity_plan.py` | Capacity plan from peak rps: edge, regions, cells, instances, concurrency, database and bandwidth |
+| openapi-spec-writer | `openapi_lint.py` | Lints OpenAPI 3.0/3.1 for correctness, client usability and behaviour at scale |
+| rest-api-versioning-strategist | `openapi_diff.py` | Classifies every change between two OpenAPI specs as breaking or non-breaking |
+| rest-api-naming-reviewer | `path_naming_lint.py` | Reviews paths, parameters and property names across a whole API |
+| graphql-schema-designer | `graphql_schema_lint.py` | Lints GraphQL SDL for unbounded lists, nullability, mutations and naming |
+| grpc-protobuf-definition-writer | `proto_lint.py` | Lints .proto files against protobuf rules and the Google/Buf style guides |
+| protobuf-schema-evolution-checker | `proto_diff.py` | Wire, JSON and generated-code compatibility of every change between two .proto versions |
+| jwt-auth-flow-implementer | `jwt_inspect.py` | Decodes and audits a JWT (alg, lifetime, claims) and verifies HS signatures |
+| session-cookie-security-configurator | `cookie_audit.py` | Audits Set-Cookie headers for Secure, HttpOnly, SameSite, prefixes and lifetime |
+| kafka-producer-consumer-writer | `kafka_sizing.py` | Partitions, brokers, storage and consumer count from message rate, size and retention |
+| celery-task-writer | `celery_lint.py` | Flags Celery tasks without acks_late, time limits, idempotency or safe retries |
+| redis-cache-strategy-designer | `cache_sizing.py` | Hit rate from a Zipf model, database load after the cache, memory and cluster size |
+| database-connection-pool-tuner | `pool_size.py` | Pool sizes from traffic and query time with Erlang C queueing and database limits |
+| retry-backoff-policy-designer | `retry_sim.py` | Delay schedule, give-up time, deadline fit and load amplification of a retry policy |
+| webhook-signature-verifier-writer | `verify_signature.py` | Verifies or creates Stripe, GitHub, Slack, Shopify and Standard Webhooks signatures with replay checks |
+| websocket-server-builder | `ws_capacity.py` | Nodes, deliveries, bandwidth, backplane load and reconnect storms for a WebSocket/SSE fleet |
+| step-functions-workflow-designer | `asl_lint.py` | Lints Step Functions definitions: broken transitions, missing Retry/Catch, callbacks without timeouts, unbounded Map |
 | design-token-architecture-builder | `token_lint.mjs` | Lints DTCG tokens: broken aliases, cycles, invalid values, tier skips, mode parity |
 | component-library-inventory-auditor | `inventory_scan.mjs` | Component definitions and usages, near-duplicates, local copies of design-system components |
 | design-system-adoption-tracker | `adoption_scan.mjs` | Design-system adoption per app with change since a baseline, raw HTML and version lag |
@@ -172,6 +190,7 @@ Each sub-category is a plugin:
 /plugin install sql-skills@vector-agentic-skills
 /plugin install python-skills@vector-agentic-skills
 /plugin install rust-skills@vector-agentic-skills
+/plugin install backend-apis-skills@vector-agentic-skills
 /plugin install excel-skills@vector-agentic-skills
 /plugin install classical-ml-skills@vector-agentic-skills
 /plugin install language-teaching-skills@vector-agentic-skills

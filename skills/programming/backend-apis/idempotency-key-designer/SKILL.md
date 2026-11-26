@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Adds client retries and needs the server side to be safe
 - Has duplicate side effects from retries
 
-Retry policies: `retry-backoff-policy-designer`. Webhooks: `webhook-receiver-builder`. Outbox and inbox:
-`outbox-pattern-implementer`.
+Retry policies: [retry-backoff-policy-designer](../retry-backoff-policy-designer/SKILL.md). Webhooks: [webhook-receiver-builder](../webhook-receiver-builder/SKILL.md). Outbox and inbox:
+[outbox-pattern-implementer](../outbox-pattern-implementer/SKILL.md).
 
 ## HTTP Flow
 

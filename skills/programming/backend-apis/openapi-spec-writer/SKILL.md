@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Sets up design-first API development, mocks, SDK generation or contract testing
 - Migrates from Swagger 2.0 or OpenAPI 3.0 to 3.1
 
-Endpoint design and capacity: `rest-api-endpoint-designer`. Breaking-change policy: `rest-api-versioning-strategist`.
-SDKs: `sdk-from-openapi-generator`.
+Endpoint design and capacity: [rest-api-endpoint-designer](../rest-api-endpoint-designer/SKILL.md). Breaking-change policy: [rest-api-versioning-strategist](../rest-api-versioning-strategist/SKILL.md).
+SDKs: [sdk-from-openapi-generator](../sdk-from-openapi-generator/SKILL.md).
 
 ## Workflow
 

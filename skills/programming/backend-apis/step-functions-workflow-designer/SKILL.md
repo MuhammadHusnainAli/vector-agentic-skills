@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Chooses between Standard and Express workflows, or Step Functions and queues/code
 - Debugs failed, stuck or expensive executions
 
-Lambda functions inside the workflow: `aws-lambda-function-writer`. Deployment: `serverless-framework-config-writer`.
-Idempotency: `idempotency-key-designer`.
+Lambda functions inside the workflow: [aws-lambda-function-writer](../aws-lambda-function-writer/SKILL.md). Deployment: [serverless-framework-config-writer](../serverless-framework-config-writer/SKILL.md).
+Idempotency: [idempotency-key-designer](../idempotency-key-designer/SKILL.md).
 
 ## Standard vs Express
 

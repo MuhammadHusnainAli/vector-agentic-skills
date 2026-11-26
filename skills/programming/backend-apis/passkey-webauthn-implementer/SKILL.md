@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Supports passkeys in iOS/Android apps alongside the web
 - Designs account recovery or migration from passwords
 
-Sessions after login: `session-cookie-security-configurator`. OIDC providers that offer passkeys:
-`oauth2-oidc-integration-guide`.
+Sessions after login: [session-cookie-security-configurator](../session-cookie-security-configurator/SKILL.md). OIDC providers that offer passkeys:
+[oauth2-oidc-integration-guide](../oauth2-oidc-integration-guide/SKILL.md).
 
 ## Workflow
 

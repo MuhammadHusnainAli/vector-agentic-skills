@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Scales out instances or adopts serverless with a relational database
 - Evaluates PgBouncer, RDS Proxy or ProxySQL
 
-Query-level performance lives in the SQL skills. Read scaling: `read-replica-routing-designer`. ORM usage:
-`orm-repository-layer-writer`.
+Query-level performance lives in the SQL skills. Read scaling: [read-replica-routing-designer](../read-replica-routing-designer/SKILL.md). ORM usage:
+[orm-repository-layer-writer](../orm-repository-layer-writer/SKILL.md).
 
 ## Workflow
 

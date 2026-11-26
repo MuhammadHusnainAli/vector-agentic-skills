@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Needs to deprecate or sunset endpoints or a version
 - Wants to block breaking changes in CI
 
-Spec authoring: `openapi-spec-writer`. Protobuf/gRPC evolution: `protobuf-schema-evolution-checker`. GraphQL evolution:
-`graphql-schema-designer`.
+Spec authoring: [openapi-spec-writer](../openapi-spec-writer/SKILL.md). Protobuf/gRPC evolution: [protobuf-schema-evolution-checker](../protobuf-schema-evolution-checker/SKILL.md). GraphQL evolution:
+[graphql-schema-designer](../graphql-schema-designer/SKILL.md).
 
 ## Workflow
 

@@ -23,9 +23,9 @@ Activate this skill when the user:
 - Wants a typed client generated from a vendor's OpenAPI spec
 - Reviews integration code
 
-Retry math: `retry-backoff-policy-designer`. Rate limits: `api-rate-limit-handler-writer`. Generated SDKs:
-`sdk-from-openapi-generator`. Stripe specifics: `stripe-payment-integration-guide`. Incoming webhooks:
-`webhook-receiver-builder`.
+Retry math: [retry-backoff-policy-designer](../retry-backoff-policy-designer/SKILL.md). Rate limits: [api-rate-limit-handler-writer](../api-rate-limit-handler-writer/SKILL.md). Generated SDKs:
+[sdk-from-openapi-generator](../sdk-from-openapi-generator/SKILL.md). Stripe specifics: [stripe-payment-integration-guide](../stripe-payment-integration-guide/SKILL.md). Incoming webhooks:
+[webhook-receiver-builder](../webhook-receiver-builder/SKILL.md).
 
 ## Architecture
 

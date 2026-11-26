@@ -23,9 +23,9 @@ Activate this skill when the user:
 - Needs caching, conditional requests, bulk operations or long-running operation patterns
 - Asks how many servers, regions or database shards an API needs
 
-Spec writing: `openapi-spec-writer`. Pagination: `api-pagination-designer`. Errors:
-`api-error-response-designer`. Status codes: `http-status-code-advisor`. Versioning:
-`rest-api-versioning-strategist`.
+Spec writing: [openapi-spec-writer](../openapi-spec-writer/SKILL.md). Pagination: [api-pagination-designer](../api-pagination-designer/SKILL.md). Errors:
+[api-error-response-designer](../api-error-response-designer/SKILL.md). Status codes: [http-status-code-advisor](../http-status-code-advisor/SKILL.md). Versioning:
+[rest-api-versioning-strategist](../rest-api-versioning-strategist/SKILL.md).
 
 ## Workflow
 

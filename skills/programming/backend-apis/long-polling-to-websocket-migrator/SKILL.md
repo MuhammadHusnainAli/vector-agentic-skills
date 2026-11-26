@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Has polling load dominating API traffic or database reads
 - Plans the rollout, fallback and decommissioning of a real-time transport change
 
-Target transports: `websocket-server-builder`, `server-sent-events-implementer`. Event publishing:
-`outbox-pattern-implementer`.
+Target transports: [websocket-server-builder](../websocket-server-builder/SKILL.md), [server-sent-events-implementer](../server-sent-events-implementer/SKILL.md). Event publishing:
+[outbox-pattern-implementer](../outbox-pattern-implementer/SKILL.md).
 
 ## Workflow
 

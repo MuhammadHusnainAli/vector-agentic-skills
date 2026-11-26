@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Responds to leaked keys or wants secret-scanning integration
 - Decides between API keys, OAuth client credentials and signed requests
 
-OAuth for machines: `oauth2-oidc-integration-guide`. Rate limits: `api-rate-limit-handler-writer`. Permissions:
-`rbac-permission-model-designer`.
+OAuth for machines: [oauth2-oidc-integration-guide](../oauth2-oidc-integration-guide/SKILL.md). Rate limits: [api-rate-limit-handler-writer](../api-rate-limit-handler-writer/SKILL.md). Permissions:
+[rbac-permission-model-designer](../rbac-permission-model-designer/SKILL.md).
 
 ## Key Format
 

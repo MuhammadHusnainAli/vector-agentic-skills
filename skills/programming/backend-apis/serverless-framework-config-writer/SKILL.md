@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Sets up stages, secrets, IAM, event sources, alarms or CI/CD for serverless apps
 - Migrates between Serverless Framework, SAM, SST and CDK
 
-Function code: `aws-lambda-function-writer`. Latency: `serverless-cold-start-optimizer`. Workflows:
-`step-functions-workflow-designer`.
+Function code: [aws-lambda-function-writer](../aws-lambda-function-writer/SKILL.md). Latency: [serverless-cold-start-optimizer](../serverless-cold-start-optimizer/SKILL.md). Workflows:
+[step-functions-workflow-designer](../step-functions-workflow-designer/SKILL.md).
 
 ## Tool Choice
 

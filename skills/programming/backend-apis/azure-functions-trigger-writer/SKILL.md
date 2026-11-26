@@ -23,7 +23,7 @@ Activate this skill when the user:
 - Builds Durable Functions orchestrations
 - Has duplicate processing, lost events, poison messages or scaling problems on Azure Functions
 
-Cold starts: `serverless-cold-start-optimizer`. Queue design: `background-job-queue-designer`.
+Cold starts: [serverless-cold-start-optimizer](../serverless-cold-start-optimizer/SKILL.md). Queue design: [background-job-queue-designer](../background-job-queue-designer/SKILL.md).
 
 ## Trigger Semantics
 

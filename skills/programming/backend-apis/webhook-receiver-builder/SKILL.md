@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Receives high webhook volume or bursts (backfills, replays)
 - Reviews webhook security
 
-Signature code per provider: `webhook-signature-verifier-writer`. Stripe flows: `stripe-payment-integration-guide`.
-Dedup design: `idempotency-key-designer`.
+Signature code per provider: [webhook-signature-verifier-writer](../webhook-signature-verifier-writer/SKILL.md). Stripe flows: [stripe-payment-integration-guide](../stripe-payment-integration-guide/SKILL.md).
+Dedup design: [idempotency-key-designer](../idempotency-key-designer/SKILL.md).
 
 ## The Shape
 

@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Has duplicate side effects, stuck or lost jobs, retry storms or a growing backlog
 - Needs per-tenant fairness, rate limits to third parties or long-running workflows
 
-Celery specifics: `celery-task-writer`. Broker topology: `rabbitmq-queue-topology-designer`. Enqueue from DB transactions:
-`outbox-pattern-implementer`. Retry math: `retry-backoff-policy-designer`.
+Celery specifics: [celery-task-writer](../celery-task-writer/SKILL.md). Broker topology: [rabbitmq-queue-topology-designer](../rabbitmq-queue-topology-designer/SKILL.md). Enqueue from DB transactions:
+[outbox-pattern-implementer](../outbox-pattern-implementer/SKILL.md). Retry math: [retry-backoff-policy-designer](../retry-backoff-policy-designer/SKILL.md).
 
 ## Workflow
 

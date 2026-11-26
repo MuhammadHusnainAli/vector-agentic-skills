@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Builds event-driven microservices, sagas or CQRS read models
 - Chooses between a polling relay and change data capture
 
-Kafka clients: `kafka-producer-consumer-writer`. Consumer deduplication: `idempotency-key-designer`. Job enqueueing in the
-same transaction: `background-job-queue-designer`.
+Kafka clients: [kafka-producer-consumer-writer](../kafka-producer-consumer-writer/SKILL.md). Consumer deduplication: [idempotency-key-designer](../idempotency-key-designer/SKILL.md). Job enqueueing in the
+same transaction: [background-job-queue-designer](../background-job-queue-designer/SKILL.md).
 
 ## Workflow
 

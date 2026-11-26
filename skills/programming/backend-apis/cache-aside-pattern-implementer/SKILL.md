@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Reviews caching code
 - Needs batch caching for lists (MGET) or an in-process cache layer
 
-Strategy and sizing: `redis-cache-strategy-designer`. Repository layer: `orm-repository-layer-writer`.
+Strategy and sizing: [redis-cache-strategy-designer](../redis-cache-strategy-designer/SKILL.md). Repository layer: [orm-repository-layer-writer](../orm-repository-layer-writer/SKILL.md).
 
 ## The Helper
 

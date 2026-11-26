@@ -23,7 +23,7 @@ Activate this skill when the user:
 - Chooses between RBAC, ABAC and ReBAC, or a policy engine
 - Has authorization bugs (cross-tenant access, leaky list endpoints) or role explosion
 
-Authentication and tokens: `jwt-auth-flow-implementer`. API keys with scopes: `api-key-management-designer`.
+Authentication and tokens: [jwt-auth-flow-implementer](../jwt-auth-flow-implementer/SKILL.md). API keys with scopes: [api-key-management-designer](../api-key-management-designer/SKILL.md).
 
 ## Choosing a Model
 

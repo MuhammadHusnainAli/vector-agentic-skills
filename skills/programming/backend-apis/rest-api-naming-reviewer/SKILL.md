@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Writes or enforces an API style guide
 - Asks how to name a path, parameter, field or action
 
-Endpoint design: `rest-api-endpoint-designer`. Renaming safely: `rest-api-versioning-strategist`.
+Endpoint design: [rest-api-endpoint-designer](../rest-api-endpoint-designer/SKILL.md). Renaming safely: [rest-api-versioning-strategist](../rest-api-versioning-strategist/SKILL.md).
 
 ## Workflow
 

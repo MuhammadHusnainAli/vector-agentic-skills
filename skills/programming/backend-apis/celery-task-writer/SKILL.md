@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Sets up retries, rate limits, routing or beat schedules
 - Uses Celery with Django, Flask or FastAPI
 
-General job design: `background-job-queue-designer`. Broker topology: `rabbitmq-queue-topology-designer`. Retry math:
-`retry-backoff-policy-designer`.
+General job design: [background-job-queue-designer](../background-job-queue-designer/SKILL.md). Broker topology: [rabbitmq-queue-topology-designer](../rabbitmq-queue-topology-designer/SKILL.md). Retry math:
+[retry-backoff-policy-designer](../retry-backoff-policy-designer/SKILL.md).
 
 ## Task Template
 

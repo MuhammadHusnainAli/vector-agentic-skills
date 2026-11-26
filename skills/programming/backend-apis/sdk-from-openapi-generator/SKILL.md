@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Maintains SDKs that are awkward, drift from the API or break on API additions
 - Publishes SDKs to package registries with CI
 
-Spec quality: `openapi-spec-writer`. Breaking changes: `rest-api-versioning-strategist`. Consuming third-party APIs:
-`third-party-api-client-generator`.
+Spec quality: [openapi-spec-writer](../openapi-spec-writer/SKILL.md). Breaking changes: [rest-api-versioning-strategist](../rest-api-versioning-strategist/SKILL.md). Consuming third-party APIs:
+[third-party-api-client-generator](../third-party-api-client-generator/SKILL.md).
 
 ## Workflow
 

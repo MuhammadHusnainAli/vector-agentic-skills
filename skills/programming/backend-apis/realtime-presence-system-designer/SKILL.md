@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Has ghost-online users, flapping status or presence traffic overwhelming the system
 - Scales presence to large rooms or millions of users
 
-Transport: `websocket-server-builder`, `socketio-chat-backend-builder`. Caching/Redis sizing: `redis-cache-strategy-designer`.
+Transport: [websocket-server-builder](../websocket-server-builder/SKILL.md), [socketio-chat-backend-builder](../socketio-chat-backend-builder/SKILL.md). Caching/Redis sizing: [redis-cache-strategy-designer](../redis-cache-strategy-designer/SKILL.md).
 
 ## Model
 

@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Sends webhooks to customers and needs a signing scheme
 - Reviews webhook security
 
-Receiver architecture (enqueue, dedupe, ordering): `webhook-receiver-builder`. Stripe flows:
-`stripe-payment-integration-guide`.
+Receiver architecture (enqueue, dedupe, ordering): [webhook-receiver-builder](../webhook-receiver-builder/SKILL.md). Stripe flows:
+[stripe-payment-integration-guide](../stripe-payment-integration-guide/SKILL.md).
 
 ## Provider Schemes
 

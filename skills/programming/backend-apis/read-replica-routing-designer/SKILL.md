@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Has stale reads after writes or inconsistent pages
 - Needs more read capacity and is weighing replicas vs caching
 
-Caching alternative: `redis-cache-strategy-designer`. Pools per replica: `database-connection-pool-tuner`. Repositories:
-`orm-repository-layer-writer`.
+Caching alternative: [redis-cache-strategy-designer](../redis-cache-strategy-designer/SKILL.md). Pools per replica: [database-connection-pool-tuner](../database-connection-pool-tuner/SKILL.md). Repositories:
+[orm-repository-layer-writer](../orm-repository-layer-writer/SKILL.md).
 
 ## Read Classification
 

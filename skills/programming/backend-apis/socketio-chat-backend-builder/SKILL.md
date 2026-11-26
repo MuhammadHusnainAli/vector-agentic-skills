@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Has duplicate, lost or out-of-order messages, or users seeing rooms they shouldn't
 - Adds typing indicators, presence, read receipts or push notifications
 
-Raw WebSockets: `websocket-server-builder`. Presence at scale: `realtime-presence-system-designer`. Rate limits:
-`api-rate-limit-handler-writer`.
+Raw WebSockets: [websocket-server-builder](../websocket-server-builder/SKILL.md). Presence at scale: [realtime-presence-system-designer](../realtime-presence-system-designer/SKILL.md). Rate limits:
+[api-rate-limit-handler-writer](../api-rate-limit-handler-writer/SKILL.md).
 
 ## Message Flow
 

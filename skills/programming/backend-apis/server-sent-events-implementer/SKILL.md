@@ -23,7 +23,7 @@ Activate this skill when the user:
 - Has SSE streams that arrive all at once, disconnect after 60 s, or hit connection limits
 - Scales SSE across many nodes
 
-Bidirectional real time: `websocket-server-builder`. Migrating from polling: `long-polling-to-websocket-migrator`.
+Bidirectional real time: [websocket-server-builder](../websocket-server-builder/SKILL.md). Migrating from polling: [long-polling-to-websocket-migrator](../long-polling-to-websocket-migrator/SKILL.md).
 
 ## SSE vs Alternatives
 

@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Exposes a public or partner GraphQL API and needs abuse protection
 - Plans federation or splits a graph across teams
 
-Resolvers: `graphql-resolver-writer`. N+1 problems: `graphql-dataloader-n-plus-one-fixer`. Pagination internals:
-`api-pagination-designer`.
+Resolvers: [graphql-resolver-writer](../graphql-resolver-writer/SKILL.md). N+1 problems: [graphql-dataloader-n-plus-one-fixer](../graphql-dataloader-n-plus-one-fixer/SKILL.md). Pagination internals:
+[api-pagination-designer](../api-pagination-designer/SKILL.md).
 
 ## Workflow
 

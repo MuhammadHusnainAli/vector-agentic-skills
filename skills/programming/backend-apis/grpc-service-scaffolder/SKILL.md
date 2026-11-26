@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Sees uneven load across gRPC backends, deadline errors or stream leaks
 - Needs browser or REST access to gRPC services
 
-Proto design: `grpc-protobuf-definition-writer`. Breaking changes: `protobuf-schema-evolution-checker`. Retries:
-`retry-backoff-policy-designer`.
+Proto design: [grpc-protobuf-definition-writer](../grpc-protobuf-definition-writer/SKILL.md). Breaking changes: [protobuf-schema-evolution-checker](../protobuf-schema-evolution-checker/SKILL.md). Retries:
+[retry-backoff-policy-designer](../retry-backoff-policy-designer/SKILL.md).
 
 ## Workflow
 

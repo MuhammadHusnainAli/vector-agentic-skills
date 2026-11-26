@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Debugs retries, caching or alerting that misbehave because of status codes
 - Reviews an API that returns 200 for errors or 500 for client mistakes
 
-Error body format: `api-error-response-designer`. Endpoint design: `rest-api-endpoint-designer`.
+Error body format: [api-error-response-designer](../api-error-response-designer/SKILL.md). Endpoint design: [rest-api-endpoint-designer](../rest-api-endpoint-designer/SKILL.md).
 
 ## Decision Path
 

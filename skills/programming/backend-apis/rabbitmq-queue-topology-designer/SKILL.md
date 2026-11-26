@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Adds retries, delays, dead-lettering or priorities
 - Chooses between RabbitMQ queue types, or between RabbitMQ and Kafka
 
-Kafka: `kafka-producer-consumer-writer`. Job frameworks on top: `background-job-queue-designer`, `celery-task-writer`.
-Publishing from DB transactions: `outbox-pattern-implementer`.
+Kafka: [kafka-producer-consumer-writer](../kafka-producer-consumer-writer/SKILL.md). Job frameworks on top: [background-job-queue-designer](../background-job-queue-designer/SKILL.md), [celery-task-writer](../celery-task-writer/SKILL.md).
+Publishing from DB transactions: [outbox-pattern-implementer](../outbox-pattern-implementer/SKILL.md).
 
 ## Workflow
 

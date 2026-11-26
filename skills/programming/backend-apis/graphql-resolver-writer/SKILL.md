@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Writes mutation resolvers, connection resolvers or subscriptions
 - Reviews or tests resolver code
 
-Schema design: `graphql-schema-designer`. Batching in depth: `graphql-dataloader-n-plus-one-fixer`.
+Schema design: [graphql-schema-designer](../graphql-schema-designer/SKILL.md). Batching in depth: [graphql-dataloader-n-plus-one-fixer](../graphql-dataloader-n-plus-one-fixer/SKILL.md).
 
 ## Workflow
 

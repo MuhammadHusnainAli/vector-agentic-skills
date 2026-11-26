@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Has payments marked paid that weren't, double charges, missing fulfilment or failed 3DS flows
 - Reviews a Stripe integration before launch
 
-Webhook endpoint mechanics: `webhook-receiver-builder`. Signature details: `webhook-signature-verifier-writer`.
-Checkout UX: `ecommerce-checkout-ui-designer` (UI design skills). Idempotency: `idempotency-key-designer`.
+Webhook endpoint mechanics: [webhook-receiver-builder](../webhook-receiver-builder/SKILL.md). Signature details: [webhook-signature-verifier-writer](../webhook-signature-verifier-writer/SKILL.md).
+Checkout UX: [ecommerce-checkout-ui-designer](../../../design/ui-design/ecommerce-checkout-ui-designer/SKILL.md). Idempotency: [idempotency-key-designer](../idempotency-key-designer/SKILL.md).
 
 ## Choosing the Integration
 

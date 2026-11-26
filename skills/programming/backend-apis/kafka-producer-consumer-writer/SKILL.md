@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Has lost, duplicated or out-of-order messages, consumer lag or rebalancing storms
 - Adds retries, dead-letter topics or exactly-once processing
 
-Publishing from a database transaction: `outbox-pattern-implementer`. Duplicate handling: `idempotency-key-designer`.
-RabbitMQ: `rabbitmq-queue-topology-designer`. Schema evolution: `protobuf-schema-evolution-checker`.
+Publishing from a database transaction: [outbox-pattern-implementer](../outbox-pattern-implementer/SKILL.md). Duplicate handling: [idempotency-key-designer](../idempotency-key-designer/SKILL.md).
+RabbitMQ: [rabbitmq-queue-topology-designer](../rabbitmq-queue-topology-designer/SKILL.md). Schema evolution: [protobuf-schema-evolution-checker](../protobuf-schema-evolution-checker/SKILL.md).
 
 ## Workflow
 

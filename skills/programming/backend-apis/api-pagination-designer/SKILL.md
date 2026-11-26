@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Builds sync APIs ("give me everything that changed since X")
 - Paginates across shards, a search engine or a GraphQL schema
 
-Endpoint and capacity design: `rest-api-endpoint-designer`. Spec snippets: `openapi-spec-writer`. GraphQL connections:
-`graphql-schema-designer`.
+Endpoint and capacity design: [rest-api-endpoint-designer](../rest-api-endpoint-designer/SKILL.md). Spec snippets: [openapi-spec-writer](../openapi-spec-writer/SKILL.md). GraphQL connections:
+[graphql-schema-designer](../graphql-schema-designer/SKILL.md).
 
 ## Choosing a Method
 

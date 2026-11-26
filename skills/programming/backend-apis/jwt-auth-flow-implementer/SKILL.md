@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Debugs "invalid token" errors, clock skew or key rotation problems
 - Reviews JWT security or decides between JWTs, opaque tokens and sessions
 
-OAuth2/OIDC flows: `oauth2-oidc-integration-guide`. Browser sessions and cookies: `session-cookie-security-configurator`.
-Permissions: `rbac-permission-model-designer`.
+OAuth2/OIDC flows: [oauth2-oidc-integration-guide](../oauth2-oidc-integration-guide/SKILL.md). Browser sessions and cookies: [session-cookie-security-configurator](../session-cookie-security-configurator/SKILL.md).
+Permissions: [rbac-permission-model-designer](../rbac-permission-model-designer/SKILL.md).
 
 ## Workflow
 

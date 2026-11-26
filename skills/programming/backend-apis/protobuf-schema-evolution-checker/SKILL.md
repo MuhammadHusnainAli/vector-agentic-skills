@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Sets up `buf breaking` or a schema registry compatibility mode
 - Asks whether a rename, type change or removal is safe
 
-Proto authoring: `grpc-protobuf-definition-writer`. REST/OpenAPI equivalent: `rest-api-versioning-strategist`. Kafka:
-`kafka-producer-consumer-writer`.
+Proto authoring: [grpc-protobuf-definition-writer](../grpc-protobuf-definition-writer/SKILL.md). REST/OpenAPI equivalent: [rest-api-versioning-strategist](../rest-api-versioning-strategist/SKILL.md). Kafka:
+[kafka-producer-consumer-writer](../kafka-producer-consumer-writer/SKILL.md).
 
 ## Compatibility Levels
 

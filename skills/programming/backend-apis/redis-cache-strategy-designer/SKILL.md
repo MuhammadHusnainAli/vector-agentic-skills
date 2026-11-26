@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Chooses TTLs, invalidation strategy or cache layers
 - Sizes a cache for a traffic target
 
-Cache-aside code: `cache-aside-pattern-implementer`. Read replicas as an alternative: `read-replica-routing-designer`.
-API-level capacity: `rest-api-endpoint-designer`.
+Cache-aside code: [cache-aside-pattern-implementer](../cache-aside-pattern-implementer/SKILL.md). Read replicas as an alternative: [read-replica-routing-designer](../read-replica-routing-designer/SKILL.md).
+API-level capacity: [rest-api-endpoint-designer](../rest-api-endpoint-designer/SKILL.md).
 
 ## Workflow
 

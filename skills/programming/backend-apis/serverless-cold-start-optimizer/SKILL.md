@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Asks about SnapStart, provisioned concurrency, min instances, warmers or runtime choice for latency
 - Ships large serverless bundles or heavyweight frameworks (Spring, NestJS, Django) on functions
 
-Function design: `aws-lambda-function-writer`. Deployment config: `serverless-framework-config-writer`.
+Function design: [aws-lambda-function-writer](../aws-lambda-function-writer/SKILL.md). Deployment config: [serverless-framework-config-writer](../serverless-framework-config-writer/SKILL.md).
 
 ## Workflow
 

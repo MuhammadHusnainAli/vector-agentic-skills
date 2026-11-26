@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Calls third-party APIs with published limits, or gets 429s from them
 - Needs limits that work at very high request rates or across regions
 
-Capacity planning: `rest-api-endpoint-designer`. Retries after 429: `retry-backoff-policy-designer`. Per-key limits
-for API keys: `api-key-management-designer`.
+Capacity planning: [rest-api-endpoint-designer](../rest-api-endpoint-designer/SKILL.md). Retries after 429: [retry-backoff-policy-designer](../retry-backoff-policy-designer/SKILL.md). Per-key limits
+for API keys: [api-key-management-designer](../api-key-management-designer/SKILL.md).
 
 ## Choosing an Algorithm
 
