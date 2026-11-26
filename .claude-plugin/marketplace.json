@@ -93,7 +93,8 @@
         "./skills/programming/backend-apis/api-key-management-designer",
         "./skills/programming/backend-apis/passkey-webauthn-implementer",
         "./skills/programming/backend-apis/kafka-producer-consumer-writer",
-        "./skills/programming/backend-apis/rabbitmq-queue-topology-designer"
+        "./skills/programming/backend-apis/rabbitmq-queue-topology-designer",
+        "./skills/programming/backend-apis/background-job-queue-designer"
       ]
     },
     {
