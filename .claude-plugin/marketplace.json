@@ -168,7 +168,8 @@
         "./skills/programming/software-architecture/technology-stack-selector",
         "./skills/programming/software-architecture/build-vs-buy-evaluator",
         "./skills/programming/software-architecture/architecture-fitness-function-writer",
-        "./skills/programming/software-architecture/api-gateway-pattern-designer"
+        "./skills/programming/software-architecture/api-gateway-pattern-designer",
+        "./skills/programming/software-architecture/backend-for-frontend-designer"
       ]
     },
     {
