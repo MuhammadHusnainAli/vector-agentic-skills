@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 255,
+  "skill_count": 256,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 84,
+      "skill_count": 85,
       "subcategories": [
         {
           "name": "sql",
@@ -218,14 +218,15 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 6,
+          "skill_count": 7,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
             "modular-monolith-designer",
             "event-driven-architecture-designer",
             "hexagonal-architecture-refactorer",
-            "clean-architecture-layer-reviewer"
+            "clean-architecture-layer-reviewer",
+            "serverless-architecture-evaluator"
           ],
           "groups": [
             {
@@ -236,7 +237,8 @@
                 "modular-monolith-designer",
                 "event-driven-architecture-designer",
                 "hexagonal-architecture-refactorer",
-                "clean-architecture-layer-reviewer"
+                "clean-architecture-layer-reviewer",
+                "serverless-architecture-evaluator"
               ]
             }
           ]
@@ -7888,6 +7890,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/monolith-to-microservices-planner.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/monolith-to-microservices-planner",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill monolith-to-microservices-planner"
+    },
+    {
+      "name": "serverless-architecture-evaluator",
+      "title": "Serverless Architecture Evaluator",
+      "description": "Decide whether serverless (functions, managed queues, event buses, serverless databases) fits a workload, and where it doesn't, using evidence rather than fashion: workload profile (traffic shape, duration, latency SLOs, state, connections), cost crossover against containers at sustained load, cold-start and concurrency limits, vendor lock-in and portability, operational model and team skills, data access patterns (connection-heavy SQL vs DynamoDB), observability and local development, security and compliance, and hybrid designs (serverless edges and glue around container cores). Includes a fit rubric, cost formulas, reference architectures and an ADR template. Reviews proposals for long-running work on functions, function-to-function chains, unpooled relational databases and missing cost estimates. Use when evaluating serverless for a new system or migration.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/serverless-architecture-evaluator",
+      "files": [
+        "SKILL.md",
+        "references/evaluation-model.md",
+        "references/reference-architectures.md"
+      ],
+      "references": [
+        "references/evaluation-model.md",
+        "references/reference-architectures.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/serverless-architecture-evaluator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/serverless-architecture-evaluator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/serverless-architecture-evaluator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/serverless-architecture-evaluator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill serverless-architecture-evaluator"
     },
     {
       "name": "sql-analytics",
