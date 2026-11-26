@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 236,
+  "skill_count": 237,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 65,
+      "skill_count": 66,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 34,
+          "skill_count": 35,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -108,7 +108,8 @@
             "read-replica-routing-designer",
             "third-party-api-client-generator",
             "api-rate-limit-handler-writer",
-            "retry-backoff-policy-designer"
+            "retry-backoff-policy-designer",
+            "stripe-payment-integration-guide"
           ],
           "groups": [
             {
@@ -172,7 +173,8 @@
               "skills": [
                 "third-party-api-client-generator",
                 "api-rate-limit-handler-writer",
-                "retry-backoff-policy-designer"
+                "retry-backoff-policy-designer",
+                "stripe-payment-integration-guide"
               ]
             }
           ]
@@ -6497,6 +6499,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/session-cookie-security-configurator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/session-cookie-security-configurator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill session-cookie-security-configurator"
+    },
+    {
+      "name": "stripe-payment-integration-guide",
+      "title": "Stripe Payment Integration Guide",
+      "description": "Integrate Stripe payments correctly: choosing Checkout, Payment Element or Payment Links, PaymentIntents and SetupIntents lifecycles, server-side amount calculation, confirming on the client with Stripe.js, handling requires_action and 3D Secure/SCA, idempotency keys on every POST, webhooks as the source of truth for fulfilment (payment_intent.succeeded, checkout.session.completed, invoice.paid), subscriptions and Billing (prices, trials, proration, dunning, customer portal), refunds and disputes, saved payment methods and off-session charges, Connect for marketplaces, test mode and test clocks, API version pinning, and reconciliation. Reviews integrations for prices sent from the browser, fulfilment on the client redirect instead of webhooks, missing idempotency keys, unverified webhooks, unhandled requires_action, card data touching your servers and no reconciliation. Use when adding one-time payments, subscriptions or marketplace payouts with Stripe.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/stripe-payment-integration-guide",
+      "files": [
+        "SKILL.md",
+        "references/billing-connect-operations.md",
+        "references/payment-flows.md"
+      ],
+      "references": [
+        "references/billing-connect-operations.md",
+        "references/payment-flows.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/stripe-payment-integration-guide/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/stripe-payment-integration-guide/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/stripe-payment-integration-guide.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/stripe-payment-integration-guide",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill stripe-payment-integration-guide"
     },
     {
       "name": "third-party-api-client-generator",
