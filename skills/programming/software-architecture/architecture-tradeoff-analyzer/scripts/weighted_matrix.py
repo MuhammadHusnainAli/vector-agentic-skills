@@ -15,7 +15,7 @@ Input CSV (header: criterion, weight, then one column per option; scores 0..--sc
 
 Findings:
   WM001 warning top two options within 5% of the maximum score: a close call; decide on evidence for the key criteria
-  WM002 warning winner changes if one criterion's weight moves by 25% or less of its value (fragile ranking)
+  WM002 warning another option ties the winner if one criterion's weight moves by 25% or less of its value (fragile ranking)
   WM003 info    criterion gives every option the same score (does not discriminate; consider dropping it)
   WM004 info    option eliminated by a knock-out criterion
 
@@ -123,7 +123,7 @@ def main():
                      "winner_score_drop_to_tie": score_drop if score_drop is not None and score_drop <= c["scores"][w0] else None}
             sens.append(entry)
             if best and c["weight"] and abs(best["change"]) <= 0.25 * c["weight"]:
-                findings.append(("WM002", "warning", f"{best['challenger']} wins if '{c['name']}' weight goes from {c['weight']:g} "
+                findings.append(("WM002", "warning", f"{best['challenger']} ties if '{c['name']}' weight moves from {c['weight']:g} "
                                                      f"to {best['new_weight']:.2f} ({best['change'] / c['weight']:+.0%})"))
 
     warnings = sum(f[1] == "warning" for f in findings)

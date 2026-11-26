@@ -81,5 +81,5 @@ t 'weighted_matrix: weight flip' 0 'Write scalability             weight 3 -> 13
 t 'weighted_matrix: knock-out' 0 "WM004 [info] SQS eliminated: scores 1 on knock-out 'Ordering guarantees' (needs >= 2)" "$WMX" "$FX/ar/queue_choice.csv"
 t 'weighted_matrix: non-discriminating criterion' 0 "WM003 [info] 'Team experience' scores every remaining option 3" "$WMX" "$FX/ar/queue_choice.csv"
 t 'weighted_matrix: close call' 1 'WM001 [warning] Option A leads Option B by 2.2% of the maximum score' "$WMX" "$FX/ar/close_call.csv"
-t 'weighted_matrix: fragile ranking' 1 "WM002 [warning] Option B wins if 'Speed' weight goes from 4 to 3.00 (-25%)" "$WMX" "$FX/ar/close_call.csv"
+t 'weighted_matrix: fragile ranking' 1 "WM002 [warning] Option B ties if 'Speed' weight moves from 4 to 3.00 (-25%)" "$WMX" "$FX/ar/close_call.csv"
 t 'weighted_matrix: bad file exits 2' 2 'error:' "$WMX" "$FX/ar/nope.csv"
