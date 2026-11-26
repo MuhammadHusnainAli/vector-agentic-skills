@@ -19,3 +19,13 @@ t 'layer_rules: clean TS layers' 0 '0 errors, 0 warnings' "$LR" --root "$FX/ar/l
 t 'layer_rules: strict mode skip' 1 "LR003 [warning] infrastructure/prisma-order-repository.ts:2: adapters skips application to import domain" "$LR" --root "$FX/ar/layers_good" --prefix @/ --strict
 t 'layer_rules: custom layers' 0 'Layers (inner -> outer): domain (1 files) -> application (1 files) -> adapters (1 files)' "$LR" --root "$FX/ar/layers_good" --prefix @/ --layer domain --layer application --layer adapters=infrastructure
 t 'layer_rules: unknown forbid layer exits 2' 2 'unknown layer' "$LR" --root "$FX/ar/layers_good" --forbid nope=x
+
+# ---- System design
+QM="$AR/scalability-bottleneck-analyzer/scripts/queue_model.py"
+t 'queue_model: M/M/1 matches 1/(mu-lambda)' 0 'End to end at 8 req/s: mean 500.0 ms' "$QM" --rate 8 --stage single:100:1 --max-util 0.85
+t 'queue_model: Erlang C(2,1) = 1/3' 0 'pair        1    100 ms        2   0.50    0.333   33.33 ms' "$QM" --rate 10 --stage pair:100:2
+t 'queue_model: saturated db stage' 1 'QM001 [error] db saturated: utilisation 1.20; needs >= 10 servers to be stable, 12 for 80% utilisation' "$QM" --rate 800 --stage api:20:32 --stage db:4:8:3 --stage cache:0.5:4:2 --target-ms 100
+t 'queue_model: bottleneck and rate at target' 1 'QM004 [info] bottleneck db: max 667 req/s (0.83x current); p99 <= 100 ms up to 603 req/s' "$QM" --rate 800 --stage api:20:32 --stage db:4:8:3 --stage cache:0.5:4:2 --target-ms 100
+t 'queue_model: healthy path' 0 'End to end at 500 req/s: mean 34.1 ms, p99 <= 53.5 ms' "$QM" --rate 500 --stage api:20:32 --stage db:4:8:3 --target-ms 100
+t 'queue_model: high utilisation warning' 1 'QM002 [warning] db at 90% utilisation' "$QM" --rate 600 --stage api:20:32 --stage db:4:8:3
+t 'queue_model: bad stage exits 2' 2 'expected NAME:SERVICE_MS:SERVERS' "$QM" --rate 10 --stage api:20

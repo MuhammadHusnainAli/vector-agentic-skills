@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 269,
+  "skill_count": 270,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 98,
+      "skill_count": 99,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 20,
+          "skill_count": 21,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -239,7 +239,8 @@
             "ubiquitous-language-glossary-builder",
             "cqrs-event-sourcing-designer",
             "domain-event-catalog-writer",
-            "system-design-interview-coach"
+            "system-design-interview-coach",
+            "scalability-bottleneck-analyzer"
           ],
           "groups": [
             {
@@ -279,7 +280,8 @@
             {
               "title": "System design",
               "skills": [
-                "system-design-interview-coach"
+                "system-design-interview-coach",
+                "scalability-bottleneck-analyzer"
               ]
             }
           ]
@@ -8171,6 +8173,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/observer-pattern-implementer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/observer-pattern-implementer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill observer-pattern-implementer"
+    },
+    {
+      "name": "scalability-bottleneck-analyzer",
+      "title": "Scalability Bottleneck Analyzer",
+      "description": "Find what limits a system's throughput and latency, and what to fix first, using measurements and queueing theory instead of guesses: the USE method (utilisation, saturation, errors) per resource, the RED method per service, Little's law, Amdahl's and Gunther's Universal Scalability Law for why adding servers stops helping, locating the bottleneck along a request path (app threads, connection pools, database CPU and locks, caches, downstream APIs, queues), load testing to find the knee, and fixes ranked by leverage (remove work, cache, batch, parallelise, partition, scale out). Ships queue_model.py, which models each stage of a request path as a G/G/c queue (Erlang C with the Allen-Cunneen correction) and reports utilisation, waiting time, the bottleneck, maximum throughput, throughput at a latency target and a load sweep. Reviews analyses for scaling the wrong tier, averages hiding tails and coordinated omission. Use when a system is slow under load or before scaling it.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/scalability-bottleneck-analyzer",
+      "files": [
+        "SKILL.md",
+        "references/finding-bottlenecks.md",
+        "references/fixes-by-leverage.md",
+        "scripts/queue_model.py"
+      ],
+      "references": [
+        "references/finding-bottlenecks.md",
+        "references/fixes-by-leverage.md"
+      ],
+      "scripts": [
+        "scripts/queue_model.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/scalability-bottleneck-analyzer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/scalability-bottleneck-analyzer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/scalability-bottleneck-analyzer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/scalability-bottleneck-analyzer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill scalability-bottleneck-analyzer"
     },
     {
       "name": "serverless-architecture-evaluator",
