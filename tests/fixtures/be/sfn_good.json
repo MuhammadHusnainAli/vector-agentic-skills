@@ -1,0 +1,52 @@
+{
+  "Comment": "Order fulfilment",
+  "StartAt": "ValidateOrder",
+  "States": {
+    "ValidateOrder": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {"FunctionName": "validate-order", "Payload.$": "$"},
+      "Retry": [{"ErrorEquals": ["Lambda.ServiceException", "Lambda.TooManyRequestsException"], "IntervalSeconds": 1, "MaxAttempts": 4, "BackoffRate": 2, "JitterStrategy": "FULL"}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "OrderFailed"}],
+      "Next": "IsPaid"
+    },
+    "IsPaid": {
+      "Type": "Choice",
+      "Choices": [{"Variable": "$.Payload.paid", "BooleanEquals": true, "Next": "ShipItems"}],
+      "Default": "WaitForPayment"
+    },
+    "WaitForPayment": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::sqs:sendMessage.waitForTaskToken",
+      "Parameters": {"QueueUrl": "https://sqs.eu-west-1.amazonaws.com/111111111111/payments", "MessageBody": {"token.$": "$$.Task.Token"}},
+      "TimeoutSeconds": 86400,
+      "Retry": [{"ErrorEquals": ["SQS.SdkClientException"], "MaxAttempts": 3, "BackoffRate": 2}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "OrderFailed"}],
+      "Next": "ShipItems"
+    },
+    "ShipItems": {
+      "Type": "Map",
+      "ItemsPath": "$.items",
+      "MaxConcurrency": 10,
+      "ItemProcessor": {
+        "ProcessorConfig": {"Mode": "INLINE"},
+        "StartAt": "ShipItem",
+        "States": {
+          "ShipItem": {
+            "Type": "Task",
+            "Resource": "arn:aws:states:::lambda:invoke",
+            "Parameters": {"FunctionName": "ship-item", "Payload.$": "$"},
+            "Retry": [{"ErrorEquals": ["States.TaskFailed"], "MaxAttempts": 3, "BackoffRate": 2}],
+            "Catch": [{"ErrorEquals": ["States.ALL"], "Next": "ItemFailed"}],
+            "End": true
+          },
+          "ItemFailed": {"Type": "Pass", "Result": {"shipped": false}, "End": true}
+        }
+      },
+      "Catch": [{"ErrorEquals": ["States.ALL"], "ResultPath": "$.error", "Next": "OrderFailed"}],
+      "Next": "Done"
+    },
+    "Done": {"Type": "Succeed"},
+    "OrderFailed": {"Type": "Fail", "Error": "OrderFailed", "Cause": "See execution history"}
+  }
+}

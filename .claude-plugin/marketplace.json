@@ -118,7 +118,8 @@
         "./skills/programming/backend-apis/aws-lambda-function-writer",
         "./skills/programming/backend-apis/serverless-cold-start-optimizer",
         "./skills/programming/backend-apis/azure-functions-trigger-writer",
-        "./skills/programming/backend-apis/serverless-framework-config-writer"
+        "./skills/programming/backend-apis/serverless-framework-config-writer",
+        "./skills/programming/backend-apis/step-functions-workflow-designer"
       ]
     },
     {

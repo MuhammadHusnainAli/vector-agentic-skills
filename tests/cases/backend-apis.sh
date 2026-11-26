@@ -157,3 +157,16 @@ t 'ws_capacity: redeploy storm' 1 'WC002 [warn] full reconnect needs 5,128 hands
 t 'ws_capacity: huge fan-out' 1 'WC004 [warn] fan-out 5,000 per message' "$WC" --connections 500000 --msgs-per-conn-min 1 --fanout 5000
 t 'ws_capacity: small fleet' 0 'Nodes                2 incl. 1 spare (limited by connections per node)' "$WC" --connections 10000 --msgs-per-conn-min 6 --fanout 3
 t 'ws_capacity: bad connections exits 2' 2 'must be > 0' "$WC" --connections 0
+
+# ---- Serverless backends
+AL="$BE/step-functions-workflow-designer/scripts/asl_lint.py"
+t 'asl_lint: good workflow is clean' 0 '0 errors, 0 warnings, 0 info' "$AL" "$FX/be/sfn_good.json"
+t 'asl_lint: broken transition in Map processor' 1 "AS002 [error] Fanout > ItemProcessor > Notify: Next -> 'Missing' does not exist" "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: missing Next/End' 1 'AS003 [error] Approve: Task state needs exactly one of Next or End' "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: States.ALL placement' 1 'AS004 [error] Charge: Retry[0]: States.ALL must be the only error' "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: unreachable state' 1 'AS005 [warning] Orphan: unreachable from StartAt' "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: callback without timeout' 1 'AS008 [warning] Approve: waits for a callback' "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: unbounded map' 1 'AS009 [warning] Fanout: Map without MaxConcurrency' "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: choice without default' 1 'AS010 [warning] Route: Choice has no Default' "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: totals' 1 '3 errors, 7 warnings, 1 info' "$AL" "$FX/be/sfn_bad.json"
+t 'asl_lint: non-object exits 2' 2 'definition must be an object' "$AL" "$FX/be/sfn_not_object.json"

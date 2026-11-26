@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 248,
+  "skill_count": 249,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 77,
+      "skill_count": 78,
       "subcategories": [
         {
           "name": "sql",
@@ -73,7 +73,7 @@
           "title": "Backend & API Development",
           "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
           "plugin": "backend-apis-skills",
-          "skill_count": 46,
+          "skill_count": 47,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -120,7 +120,8 @@
             "aws-lambda-function-writer",
             "serverless-cold-start-optimizer",
             "azure-functions-trigger-writer",
-            "serverless-framework-config-writer"
+            "serverless-framework-config-writer",
+            "step-functions-workflow-designer"
           ],
           "groups": [
             {
@@ -206,7 +207,8 @@
                 "aws-lambda-function-writer",
                 "serverless-cold-start-optimizer",
                 "azure-functions-trigger-writer",
-                "serverless-framework-config-writer"
+                "serverless-framework-config-writer",
+                "step-functions-workflow-designer"
               ]
             }
           ]
@@ -6747,6 +6749,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/socketio-chat-backend-builder.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/socketio-chat-backend-builder",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill socketio-chat-backend-builder"
+    },
+    {
+      "name": "step-functions-workflow-designer",
+      "title": "Step Functions Workflow Designer",
+      "description": "Design AWS Step Functions workflows that survive failures and scale: Standard vs Express workflows by duration, volume and exactly-once needs, direct service integrations instead of glue Lambdas, Retry with backoff and jitter and Catch with compensation (sagas), callbacks with task tokens and heartbeats, Map and Distributed Map for large fan-out with concurrency limits and failure tolerance, Parallel branches, JSONata and variables for data flow, payload limits and S3 offloading, idempotent executions by name, versions and aliases for safe deploys, cost math per state transition, and observability. Ships asl_lint.py, which checks state machine definitions (including nested branches and Map processors) for broken transitions, unreachable states, missing Next/End, misplaced States.ALL, Tasks without Retry or Catch, callbacks without timeouts, unbounded Map concurrency and Choices without Default. Use when designing, reviewing or debugging Step Functions workflows.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/step-functions-workflow-designer",
+      "files": [
+        "SKILL.md",
+        "references/operations-and-cost.md",
+        "references/workflow-patterns.md",
+        "scripts/asl_lint.py"
+      ],
+      "references": [
+        "references/operations-and-cost.md",
+        "references/workflow-patterns.md"
+      ],
+      "scripts": [
+        "scripts/asl_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/step-functions-workflow-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/step-functions-workflow-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/step-functions-workflow-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/step-functions-workflow-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill step-functions-workflow-designer"
     },
     {
       "name": "stripe-payment-integration-guide",

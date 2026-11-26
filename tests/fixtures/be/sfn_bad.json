@@ -1,0 +1,32 @@
+{
+  "StartAt": "Charge",
+  "States": {
+    "Charge": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Retry": [{"ErrorEquals": ["States.ALL", "Lambda.ServiceException"]}],
+      "Next": "Route"
+    },
+    "Route": {
+      "Type": "Choice",
+      "Choices": [{"Variable": "$.ok", "BooleanEquals": true, "Next": "Fanout"}]
+    },
+    "Fanout": {
+      "Type": "Map",
+      "ItemsPath": "$.items",
+      "ItemProcessor": {
+        "StartAt": "Notify",
+        "States": {"Notify": {"Type": "Task", "Resource": "arn:aws:states:::sns:publish", "Next": "Missing"}}
+      },
+      "Next": "Approve"
+    },
+    "Approve": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::lambda:invoke.waitForTaskToken",
+      "Retry": [{"ErrorEquals": ["States.TaskFailed"], "MaxAttempts": 2, "BackoffRate": 2}],
+      "Catch": [{"ErrorEquals": ["States.ALL"], "Next": "Done"}]
+    },
+    "Done": {"Type": "Succeed"},
+    "Orphan": {"Type": "Pass", "End": true}
+  }
+}
