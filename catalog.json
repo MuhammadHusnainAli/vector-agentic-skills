@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 261,
+  "skill_count": 262,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 90,
+      "skill_count": 91,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 12,
+          "skill_count": 13,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -231,7 +231,8 @@
             "gof-pattern-implementer",
             "strategy-pattern-refactorer",
             "observer-pattern-implementer",
-            "dependency-injection-refactorer"
+            "dependency-injection-refactorer",
+            "anti-pattern-detector"
           ],
           "groups": [
             {
@@ -253,7 +254,8 @@
                 "gof-pattern-implementer",
                 "strategy-pattern-refactorer",
                 "observer-pattern-implementer",
-                "dependency-injection-refactorer"
+                "dependency-injection-refactorer",
+                "anti-pattern-detector"
               ]
             }
           ]
@@ -7755,6 +7757,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/rust-unsafe-block-auditor.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/rust/rust-unsafe-block-auditor",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rust-unsafe-block-auditor"
+    },
+    {
+      "name": "anti-pattern-detector",
+      "title": "Anti-Pattern Detector",
+      "description": "Find and prioritise design and architecture anti-patterns in a codebase, with evidence and a fix for each: code-level (god class, feature envy, shotgun surgery, primitive obsession, long parameter lists, anaemic domain model, boolean flags, temporal coupling), design-level (singleton abuse, service locator, inheritance for reuse, leaky abstractions, golden hammer) and architecture-level (big ball of mud, distributed monolith, shared database, chatty services, cyclic dependencies, god service, lava flow, vendor lock-in by accident). Uses measurable signals (size, churn, change coupling, fan-in/fan-out, cycles) and hotspot analysis (complexity x change frequency) to rank what to fix first, and maps each smell to the refactoring that removes it. Reviews pull requests and repositories, distinguishing real harm from style preferences. Use when assessing code health, planning refactoring or reviewing a design.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/anti-pattern-detector",
+      "files": [
+        "SKILL.md",
+        "references/anti-pattern-catalogue.md",
+        "references/detection-signals.md"
+      ],
+      "references": [
+        "references/anti-pattern-catalogue.md",
+        "references/detection-signals.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/anti-pattern-detector/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/anti-pattern-detector/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/anti-pattern-detector.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/anti-pattern-detector",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill anti-pattern-detector"
     },
     {
       "name": "clean-architecture-layer-reviewer",
