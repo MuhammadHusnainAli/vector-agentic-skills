@@ -44,3 +44,11 @@ t 'limiter_sim: per-key state' 0 'Traffic: 24 requests, 2 key(s)' "$LS" --limit 
 t 'limiter_sim: token bucket burst allowance' 0 'LS001 [warning] token-bucket admitted 19 requests in one 1 s sliding window' "$LS" --limit 10 --window 1 --poisson 8 --seconds 30 --burst 25@10.95 --seed 7
 t 'limiter_sim: no traffic exits 2' 2 'give --trace FILE' "$LS" --limit 10 --window 1
 t 'limiter_sim: bad burst exits 2' 2 'expected COUNT@TIME' "$LS" --limit 10 --window 1 --burst 25
+IDS="$AR/url-shortener-system-designer/scripts/id_space.py"
+t 'id_space: recommended counter length' 0 'counter / sequence (encode an integer)      6' "$IDS" --ids 36.5B
+t 'id_space: random with check' 0 'random + uniqueness check and retry         8' "$IDS" --ids 36.5B
+t 'id_space: exhaustion time' 1 '  7     3.5e+12     0.0104                 1        0.0104     0.0104             964.8' "$IDS" --ids 36.5B --per-day 10M --length 7
+t 'id_space: guessable links' 1 'ID003 [warning] a random guess hits a live ID with probability 0.0104' "$IDS" --ids 36.5B --length 7
+t 'id_space: too short' 1 'ID001 [warning] length 5 holds' "$IDS" --ids 36.5B --length 5
+t 'id_space: hex counter length' 0 'counter / sequence (encode an integer)      5' "$IDS" --ids 1M --alphabet hex
+t 'id_space: bad alphabet exits 2' 2 'at least 2 distinct characters' "$IDS" --ids 1M --alphabet aa
