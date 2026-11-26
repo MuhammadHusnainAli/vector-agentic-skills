@@ -1,0 +1,2 @@
+Set-Cookie: __Host-session=Fe26.2**opaque; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=28800
+Set-Cookie: __Host-csrf=r4nd0m; Path=/; Secure; SameSite=Strict

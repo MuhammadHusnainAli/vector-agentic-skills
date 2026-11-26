@@ -81,3 +81,11 @@ t 'jwt_inspect: sensitive claim' 1 "JW009 [warn] claim 'password' looks sensitiv
 t 'jwt_inspect: long lifetime and size' 1 'JW011 [warn] token is 3035 bytes' "$JI" "$FX/be/jwt_long.txt" --now 1767226000
 t 'jwt_inspect: missing kid' 1 'JW008 [warn] asymmetric alg without kid' "$JI" "$FX/be/jwt_long.txt" --now 1767226000
 t 'jwt_inspect: not a jwt exits 2' 2 'not a JWT' "$JI" abc.def
+CA="$BE/session-cookie-security-configurator/scripts/cookie_audit.py"
+t 'cookie_audit: missing HttpOnly' 1 'CA001 [error] sessionid: session cookie without HttpOnly' "$CA" "$FX/be/cookies_bad.txt"
+t 'cookie_audit: SameSite None without Secure' 1 'CA003 [error] auth_token: SameSite=None requires Secure' "$CA" "$FX/be/cookies_bad.txt"
+t 'cookie_audit: host prefix rules' 1 'CA004 [error] __Host-csrf: __Host- cookies need Secure, Path=/ and no Domain' "$CA" "$FX/be/cookies_bad.txt"
+t 'cookie_audit: long-lived session' 1 'CA008 [warn] sessionid: lives 365 days' "$CA" "$FX/be/cookies_bad.txt"
+t 'cookie_audit: email in readable cookie' 1 'CA009 [warn] prefs: readable by scripts and holds a token or email address' "$CA" "$FX/be/cookies_bad.txt"
+t 'cookie_audit: secure cookies pass' 0 '2 cookie(s): 0 error(s), 0 warning(s), 0 info' "$CA" "$FX/be/cookies_good.txt"
+STDIN=$'Content-Type: text/html\n' t 'cookie_audit: no cookies exits 2' 2 'no Set-Cookie headers found' "$CA" -

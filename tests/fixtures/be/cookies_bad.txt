@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+Content-Type: text/html
+Set-Cookie: sessionid=abc123; Path=/; Domain=.example.com; Max-Age=31536000
+Set-Cookie: auth_token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIn0.sig; Path=/; SameSite=None
+Set-Cookie: __Host-csrf=xyz; Secure; Path=/app
+Set-Cookie: prefs=theme%3Ddark%26email%3Dann%40example.com; Path=/
