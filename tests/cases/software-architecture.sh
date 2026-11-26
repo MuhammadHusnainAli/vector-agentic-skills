@@ -75,3 +75,11 @@ t 'slo_budget: budget exhausted' 1 'SB002 [warning] 130% of the error budget spe
 t 'slo_budget: burn projection' 1 'SB003 [warning] burn rate 1.25: budget runs out in 12.00 d, before the period ends in 18.00 d' "$SBU" --slo 99.9 --bad 20000 --total 40M --elapsed 12d
 t 'slo_budget: four nines note' 0 'SB004 [info] 99.99% allows 4.3 min per 30 days' "$SBU" --slo 99.99
 t 'slo_budget: bad part exits 2' 2 'expected NAME=AVAILABILITY' "$SBU" --slo 99.9 --part api
+WMX="$AR/architecture-tradeoff-analyzer/scripts/weighted_matrix.py"
+t 'weighted_matrix: ranking' 0 'Ranking: PostgreSQL (73/85) > MongoDB (63/85) > DynamoDB (51/85)' "$WMX" "$FX/ar/db_choice.csv"
+t 'weighted_matrix: weight flip' 0 'Write scalability             weight 3 -> 13.00 lets MongoDB tie' "$WMX" "$FX/ar/db_choice.csv"
+t 'weighted_matrix: knock-out' 0 "WM004 [info] SQS eliminated: scores 1 on knock-out 'Ordering guarantees' (needs >= 2)" "$WMX" "$FX/ar/queue_choice.csv"
+t 'weighted_matrix: non-discriminating criterion' 0 "WM003 [info] 'Team experience' scores every remaining option 3" "$WMX" "$FX/ar/queue_choice.csv"
+t 'weighted_matrix: close call' 1 'WM001 [warning] Option A leads Option B by 2.2% of the maximum score' "$WMX" "$FX/ar/close_call.csv"
+t 'weighted_matrix: fragile ranking' 1 "WM002 [warning] Option B wins if 'Speed' weight goes from 4 to 3.00 (-25%)" "$WMX" "$FX/ar/close_call.csv"
+t 'weighted_matrix: bad file exits 2' 2 'error:' "$WMX" "$FX/ar/nope.csv"

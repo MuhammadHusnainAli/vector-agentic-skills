@@ -162,7 +162,8 @@
         "./skills/programming/software-architecture/mermaid-diagram-writer",
         "./skills/programming/software-architecture/technical-design-doc-writer",
         "./skills/programming/software-architecture/rfc-proposal-writer",
-        "./skills/programming/software-architecture/non-functional-requirements-definer"
+        "./skills/programming/software-architecture/non-functional-requirements-definer",
+        "./skills/programming/software-architecture/architecture-tradeoff-analyzer"
       ]
     },
     {

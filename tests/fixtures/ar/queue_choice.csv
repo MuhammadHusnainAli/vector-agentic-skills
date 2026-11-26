@@ -1,0 +1,7 @@
+criterion,weight,Kafka,RabbitMQ,SQS
+Throughput,4,5,3,4
+Replay,3,5,2,1
+Operational effort,3,2,3,5
+Routing flexibility,2,2,5,2
+Team experience,2,3,3,3
+Ordering guarantees,must>=2,5,3,1

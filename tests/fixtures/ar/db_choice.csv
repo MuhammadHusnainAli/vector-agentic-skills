@@ -1,0 +1,8 @@
+criterion,weight,PostgreSQL,DynamoDB,MongoDB
+Transactions across entities,5,5,2,4
+Team experience,3,5,2,3
+Write scalability,3,3,5,4
+Operational effort,2,3,5,4
+Query flexibility,2,5,2,4
+Cost at expected load,2,4,3,3
+Managed service available,must>=3,5,5,4
