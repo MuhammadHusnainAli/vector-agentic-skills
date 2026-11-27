@@ -176,7 +176,8 @@
         "./skills/programming/software-architecture/user-story-writer",
         "./skills/programming/software-architecture/acceptance-criteria-writer",
         "./skills/programming/software-architecture/software-requirements-spec-writer",
-        "./skills/programming/software-architecture/use-case-diagram-builder"
+        "./skills/programming/software-architecture/use-case-diagram-builder",
+        "./skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner"
       ]
     },
     {

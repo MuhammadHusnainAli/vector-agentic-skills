@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 297,
+  "skill_count": 298,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 126,
+      "skill_count": 127,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 48,
+          "skill_count": 49,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -267,7 +267,8 @@
             "user-story-writer",
             "acceptance-criteria-writer",
             "software-requirements-spec-writer",
-            "use-case-diagram-builder"
+            "use-case-diagram-builder",
+            "feature-spec-to-tasks-breakdown-planner"
           ],
           "groups": [
             {
@@ -355,7 +356,8 @@
                 "user-story-writer",
                 "acceptance-criteria-writer",
                 "software-requirements-spec-writer",
-                "use-case-diagram-builder"
+                "use-case-diagram-builder",
+                "feature-spec-to-tasks-breakdown-planner"
               ]
             }
           ]
@@ -8400,6 +8402,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/event-storming-facilitator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/event-storming-facilitator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill event-storming-facilitator"
+    },
+    {
+      "name": "feature-spec-to-tasks-breakdown-planner",
+      "title": "Feature Spec to Tasks Breakdown Planner",
+      "description": "Turn a feature spec, PRD or design doc into an ordered plan of small engineering tasks that a team (or coding agents) can pick up in parallel: reading the spec for scope, acceptance criteria and open questions, finding the walking skeleton (thinnest end-to-end path), vertical slicing into shippable increments, deriving tasks per slice across layers (schema and migrations, API contract, domain logic, UI, integrations, observability, docs), dependency graph and critical path, parallel tracks and contract-first work to unblock teams, feature flags for incremental delivery, task sizing (half a day to two days), definition of done per task, risk-first ordering with spikes, and range estimates. Includes a breakdown template, task card format and worked example. Reviews plans for layer-by-layer phases, oversized tasks, hidden dependencies and missing rollout or monitoring tasks. Use when planning implementation of a feature.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner",
+      "files": [
+        "SKILL.md",
+        "references/breakdown-method.md",
+        "references/task-templates.md"
+      ],
+      "references": [
+        "references/breakdown-method.md",
+        "references/task-templates.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/feature-spec-to-tasks-breakdown-planner/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/feature-spec-to-tasks-breakdown-planner.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill feature-spec-to-tasks-breakdown-planner"
     },
     {
       "name": "gof-pattern-implementer",
