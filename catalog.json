@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 296,
+  "skill_count": 297,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 125,
+      "skill_count": 126,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 47,
+          "skill_count": 48,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -266,7 +266,8 @@
             "integration-pattern-selector",
             "user-story-writer",
             "acceptance-criteria-writer",
-            "software-requirements-spec-writer"
+            "software-requirements-spec-writer",
+            "use-case-diagram-builder"
           ],
           "groups": [
             {
@@ -353,7 +354,8 @@
               "skills": [
                 "user-story-writer",
                 "acceptance-criteria-writer",
-                "software-requirements-spec-writer"
+                "software-requirements-spec-writer",
+                "use-case-diagram-builder"
               ]
             }
           ]
@@ -8989,6 +8991,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/url-shortener-system-designer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/url-shortener-system-designer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill url-shortener-system-designer"
+    },
+    {
+      "name": "use-case-diagram-builder",
+      "title": "Use Case Diagram Builder",
+      "description": "Build use case models that clarify scope and behaviour: identifying actors (primary, supporting, offstage) and user-goal level use cases, drawing UML use case diagrams with a clear system boundary as code (PlantUML, Mermaid workaround, draw.io), using include, extend and generalisation sparingly and correctly, and writing fully dressed use case specifications in Cockburn's style (stakeholders, guarantees, main scenario, extensions with failure handling) with goal levels (summary, user goal, subfunction). Covers deriving use cases from interviews or EventStorming and turning them into user stories and test cases. Includes templates and a worked example. Reviews models for functional decomposition, CRUD-per-entity diagrams, include/extend overuse and missing extensions. Use when scoping a system or documenting behaviour with use cases.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/use-case-diagram-builder",
+      "files": [
+        "SKILL.md",
+        "references/diagram-and-notation.md",
+        "references/use-case-specification.md"
+      ],
+      "references": [
+        "references/diagram-and-notation.md",
+        "references/use-case-specification.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/use-case-diagram-builder/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/use-case-diagram-builder/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/use-case-diagram-builder.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/use-case-diagram-builder",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill use-case-diagram-builder"
     },
     {
       "name": "user-story-writer",
