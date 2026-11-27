@@ -173,7 +173,8 @@
         "./skills/programming/software-architecture/service-mesh-adoption-evaluator",
         "./skills/programming/software-architecture/strangler-fig-migration-planner",
         "./skills/programming/software-architecture/integration-pattern-selector",
-        "./skills/programming/software-architecture/user-story-writer"
+        "./skills/programming/software-architecture/user-story-writer",
+        "./skills/programming/software-architecture/acceptance-criteria-writer"
       ]
     },
     {

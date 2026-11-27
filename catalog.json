@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 294,
+  "skill_count": 295,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 123,
+      "skill_count": 124,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 45,
+          "skill_count": 46,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -264,7 +264,8 @@
             "service-mesh-adoption-evaluator",
             "strangler-fig-migration-planner",
             "integration-pattern-selector",
-            "user-story-writer"
+            "user-story-writer",
+            "acceptance-criteria-writer"
           ],
           "groups": [
             {
@@ -349,7 +350,8 @@
             {
               "title": "Requirements engineering",
               "skills": [
-                "user-story-writer"
+                "user-story-writer",
+                "acceptance-criteria-writer"
               ]
             }
           ]
@@ -7851,6 +7853,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/rust-unsafe-block-auditor.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/rust/rust-unsafe-block-auditor",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill rust-unsafe-block-auditor"
+    },
+    {
+      "name": "acceptance-criteria-writer",
+      "title": "Acceptance Criteria Writer",
+      "description": "Write acceptance criteria that remove ambiguity before coding starts and turn directly into tests: rule-based checklists vs Given/When/Then scenarios, Example Mapping to discover rules, examples and questions in a short conversation, concrete data in examples, covering happy paths, edge cases, errors, permissions, empty and boundary values, and non-functional criteria (performance, accessibility, security, analytics), keeping criteria about behaviour rather than UI implementation, scenario outlines with example tables, and automating them as executable specifications (Cucumber, SpecFlow/Reqnroll, Behave, Playwright, pytest-bdd). Includes templates, an edge-case checklist and before/after rewrites. Reviews criteria for vague words (fast, user-friendly, properly), UI-click scripts instead of behaviour, missing error and permission cases, untestable statements and criteria that restate the story. Use when writing or reviewing acceptance criteria or BDD scenarios.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/acceptance-criteria-writer",
+      "files": [
+        "SKILL.md",
+        "references/edge-cases-and-automation.md",
+        "references/example-mapping-and-templates.md"
+      ],
+      "references": [
+        "references/edge-cases-and-automation.md",
+        "references/example-mapping-and-templates.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/acceptance-criteria-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/acceptance-criteria-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/acceptance-criteria-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/acceptance-criteria-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill acceptance-criteria-writer"
     },
     {
       "name": "anti-pattern-detector",

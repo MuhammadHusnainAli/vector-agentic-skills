@@ -11,6 +11,6 @@
     {"title": "Architecture documentation", "skills": ["architecture-decision-record-writer", "c4-model-diagram-generator", "arc42-architecture-doc-writer", "sequence-diagram-generator", "mermaid-diagram-writer", "technical-design-doc-writer", "rfc-proposal-writer"]},
     {"title": "Quality attributes and trade-offs", "skills": ["non-functional-requirements-definer", "architecture-tradeoff-analyzer", "cap-theorem-tradeoff-explainer", "technology-stack-selector", "build-vs-buy-evaluator", "architecture-fitness-function-writer"]},
     {"title": "API and integration architecture", "skills": ["api-gateway-pattern-designer", "backend-for-frontend-designer", "service-mesh-adoption-evaluator", "strangler-fig-migration-planner", "integration-pattern-selector"]},
-    {"title": "Requirements engineering", "skills": ["user-story-writer"]}
+    {"title": "Requirements engineering", "skills": ["user-story-writer", "acceptance-criteria-writer"]}
   ]
 }
