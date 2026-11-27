@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Needs routing, data sync and rollback per migrated slice
 - Has a migration that has stalled with both systems running
 
-Decomposition strategy: `monolith-to-microservices-planner`. Integration with legacy models:
-`ddd-bounded-context-mapper` (anticorruption layer). Edge routing: `api-gateway-pattern-designer`.
+Decomposition strategy: [monolith-to-microservices-planner](../monolith-to-microservices-planner/SKILL.md). Integration with legacy models:
+[ddd-bounded-context-mapper](../ddd-bounded-context-mapper/SKILL.md) (anticorruption layer). Edge routing: [api-gateway-pattern-designer](../api-gateway-pattern-designer/SKILL.md).
 
 ## Interception Points
 

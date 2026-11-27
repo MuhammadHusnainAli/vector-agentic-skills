@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Runs refinement or Three Amigos sessions
 - Wants BDD/executable specifications or reviews existing criteria
 
-Stories themselves: `user-story-writer`. Formal requirements: `software-requirements-spec-writer`.
+Stories themselves: [user-story-writer](../user-story-writer/SKILL.md). Formal requirements: [software-requirements-spec-writer](../software-requirements-spec-writer/SKILL.md).
 
 ## Two Formats
 

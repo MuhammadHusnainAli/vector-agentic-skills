@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Wants a mock interview, feedback on an answer, or a study plan
 - Asks how to approach a classic question (URL shortener, chat, news feed, rate limiter)
 
-Deep dives with numbers: `capacity-estimation-calculator` (`estimate.py`), `scalability-bottleneck-analyzer`,
-`rate-limiter-system-designer`, `url-shortener-system-designer`, `distributed-consensus-pattern-explainer`.
+Deep dives with numbers: [capacity-estimation-calculator](../capacity-estimation-calculator/SKILL.md) (`estimate.py`), [scalability-bottleneck-analyzer](../scalability-bottleneck-analyzer/SKILL.md),
+[rate-limiter-system-designer](../rate-limiter-system-designer/SKILL.md), [url-shortener-system-designer](../url-shortener-system-designer/SKILL.md), [distributed-consensus-pattern-explainer](../distributed-consensus-pattern-explainer/SKILL.md).
 
 ## The 45-Minute Framework
 

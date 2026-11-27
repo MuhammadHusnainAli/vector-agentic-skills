@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Writes an RFC, PEP-style proposal or engineering proposal
 - Sets up or improves an RFC process
 
-Single-team designs: `technical-design-doc-writer`. Recording the outcome: `architecture-decision-record-writer`.
-Technology choices: `technology-stack-selector`.
+Single-team designs: [technical-design-doc-writer](../technical-design-doc-writer/SKILL.md). Recording the outcome: [architecture-decision-record-writer](../architecture-decision-record-writer/SKILL.md).
+Technology choices: [technology-stack-selector](../technology-stack-selector/SKILL.md).
 
 ## RFC vs Design Doc vs ADR
 

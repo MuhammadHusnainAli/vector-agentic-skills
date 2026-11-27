@@ -24,7 +24,7 @@ Activate this skill when the user:
 - Scales a limiter across nodes or regions
 - Answers the "design a rate limiter" interview question
 
-Client side (respecting others' limits): `api-rate-limit-handler-writer`. Gateway placement: `api-gateway-pattern-designer`.
+Client side (respecting others' limits): [api-rate-limit-handler-writer](../../backend-apis/api-rate-limit-handler-writer/SKILL.md). Gateway placement: [api-gateway-pattern-designer](../api-gateway-pattern-designer/SKILL.md).
 
 ## Algorithms
 

@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Reviews a pull request for design problems
 - Suspects a distributed monolith, big ball of mud or god class
 
-Module graph metrics: `modular-monolith-designer` (`module_coupling.py`). Layer violations:
-`clean-architecture-layer-reviewer` (`layer_rules.py`). Pattern choice: `design-pattern-selector`.
+Module graph metrics: [modular-monolith-designer](../modular-monolith-designer/SKILL.md) (`module_coupling.py`). Layer violations:
+[clean-architecture-layer-reviewer](../clean-architecture-layer-reviewer/SKILL.md) (`layer_rules.py`). Pattern choice: [design-pattern-selector](../design-pattern-selector/SKILL.md).
 
 ## Workflow
 

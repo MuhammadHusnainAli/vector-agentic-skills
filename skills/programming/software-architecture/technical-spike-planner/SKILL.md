@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Evaluates a technology, vendor, architecture option or performance risk
 - Wants a proof of concept or prototype, or reviews spike results
 
-Decision recording: `architecture-decision-record-writer`. Comparing options after spikes:
-`architecture-tradeoff-analyzer`. Load characteristics: `scalability-bottleneck-analyzer`.
+Decision recording: [architecture-decision-record-writer](../architecture-decision-record-writer/SKILL.md). Comparing options after spikes:
+[architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md). Load characteristics: [scalability-bottleneck-analyzer](../scalability-bottleneck-analyzer/SKILL.md).
 
 ## Spike Card
 

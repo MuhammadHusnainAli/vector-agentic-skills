@@ -23,7 +23,7 @@ Activate this skill when the user:
 - Chooses consistency settings (quorums, read/write concerns, replication modes, multi-region)
 - Designs multi-region or offline-capable data
 
-Consensus internals: `distributed-consensus-pattern-explainer`. Broader trade-off analysis: `architecture-tradeoff-analyzer`.
+Consensus internals: [distributed-consensus-pattern-explainer](../distributed-consensus-pattern-explainer/SKILL.md). Broader trade-off analysis: [architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md).
 
 ## CAP and PACELC in One Table
 

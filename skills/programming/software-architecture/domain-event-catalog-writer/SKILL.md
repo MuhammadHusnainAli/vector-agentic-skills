@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Writes AsyncAPI specs or schema registry conventions
 - Needs governance for event changes and consumer impact
 
-Event design: `event-driven-architecture-designer`. Discovering events: `event-storming-facilitator`. Event-sourced
-events: `cqrs-event-sourcing-designer`.
+Event design: [event-driven-architecture-designer](../event-driven-architecture-designer/SKILL.md). Discovering events: [event-storming-facilitator](../event-storming-facilitator/SKILL.md). Event-sourced
+events: [cqrs-event-sourcing-designer](../cqrs-event-sourcing-designer/SKILL.md).
 
 ## Event Entry Template
 

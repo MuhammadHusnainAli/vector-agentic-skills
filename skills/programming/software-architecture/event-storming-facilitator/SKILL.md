@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Needs to discover a domain, find bounded contexts, or align business and engineering
 - Has a finished board and needs to turn it into contexts, events, aggregates and backlog items
 
-Follow-ups: `ddd-bounded-context-mapper`, `domain-event-catalog-writer`, `ddd-aggregate-designer`,
-`ubiquitous-language-glossary-builder`.
+Follow-ups: [ddd-bounded-context-mapper](../ddd-bounded-context-mapper/SKILL.md), [domain-event-catalog-writer](../domain-event-catalog-writer/SKILL.md), [ddd-aggregate-designer](../ddd-aggregate-designer/SKILL.md),
+[ubiquitous-language-glossary-builder](../ubiquitous-language-glossary-builder/SKILL.md).
 
 ## Formats
 

@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Questions an existing build or vendor (renewal, price rise, outgrown tool)
 - Needs a TCO comparison or business case
 
-Technology due diligence: `technology-stack-selector`. Multi-criteria scoring: `architecture-tradeoff-analyzer`.
-Recording: `architecture-decision-record-writer`.
+Technology due diligence: [technology-stack-selector](../technology-stack-selector/SKILL.md). Multi-criteria scoring: [architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md).
+Recording: [architecture-decision-record-writer](../architecture-decision-record-writer/SKILL.md).
 
 ## Classify First
 

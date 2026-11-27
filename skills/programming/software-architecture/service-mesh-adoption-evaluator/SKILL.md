@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Needs mTLS between services, uniform telemetry, canary traffic shifting or multi-cluster connectivity
 - Runs a mesh that causes latency, outages or upgrade pain
 
-Edge traffic: `api-gateway-pattern-designer`. Retry policy design: `retry-backoff-policy-designer`. Decision method:
-`architecture-tradeoff-analyzer`.
+Edge traffic: [api-gateway-pattern-designer](../api-gateway-pattern-designer/SKILL.md). Retry policy design: [retry-backoff-policy-designer](../../backend-apis/retry-backoff-policy-designer/SKILL.md). Decision method:
+[architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md).
 
 ## Do You Need One?
 

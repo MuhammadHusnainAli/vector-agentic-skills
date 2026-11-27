@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Needs availability, latency, scalability, security or compliance targets for a design
 - Asks how many nines are achievable, or how to alert on an error budget
 
-Trade-offs between attributes: `architecture-tradeoff-analyzer`. Continuous checks: `architecture-fitness-function-writer`.
-Capacity: `capacity-estimation-calculator`.
+Trade-offs between attributes: [architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md). Continuous checks: [architecture-fitness-function-writer](../architecture-fitness-function-writer/SKILL.md).
+Capacity: [capacity-estimation-calculator](../capacity-estimation-calculator/SKILL.md).
 
 ## Quality Attribute Scenario
 

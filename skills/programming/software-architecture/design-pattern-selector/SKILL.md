@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Has duplicated conditionals, rigid object creation, tangled cross-cutting concerns or hard-to-extend code
 - Reviews code for pattern misuse
 
-Implementation of a chosen pattern: `gof-pattern-implementer`, `strategy-pattern-refactorer`,
-`observer-pattern-implementer`, `dependency-injection-refactorer`. Smells: `anti-pattern-detector`.
+Implementation of a chosen pattern: [gof-pattern-implementer](../gof-pattern-implementer/SKILL.md), [strategy-pattern-refactorer](../strategy-pattern-refactorer/SKILL.md),
+[observer-pattern-implementer](../observer-pattern-implementer/SKILL.md), [dependency-injection-refactorer](../dependency-injection-refactorer/SKILL.md). Smells: [anti-pattern-detector](../anti-pattern-detector/SKILL.md).
 
 ## From Symptom to Pattern
 

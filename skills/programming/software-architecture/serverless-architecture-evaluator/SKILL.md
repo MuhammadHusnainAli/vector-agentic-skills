@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Sees serverless costs or latency growing and questions the choice
 - Needs an ADR for the hosting model
 
-Implementation: `aws-lambda-function-writer`, `serverless-cold-start-optimizer`. Trade-off method:
-`architecture-tradeoff-analyzer`. Cost comparison over years: `build-vs-buy-evaluator` (`tco_compare.py`).
+Implementation: [aws-lambda-function-writer](../../backend-apis/aws-lambda-function-writer/SKILL.md), [serverless-cold-start-optimizer](../../backend-apis/serverless-cold-start-optimizer/SKILL.md). Trade-off method:
+[architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md). Cost comparison over years: [build-vs-buy-evaluator](../build-vs-buy-evaluator/SKILL.md) (`tco_compare.py`).
 
 ## Fit Rubric
 

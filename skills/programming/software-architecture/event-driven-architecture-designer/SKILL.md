@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Has lost, duplicated or out-of-order events, or can't trace what happens after an event
 - Designs event schemas and their evolution
 
-Implementation detail: `kafka-producer-consumer-writer`, `outbox-pattern-implementer`, `idempotency-key-designer`.
-Event sourcing: `cqrs-event-sourcing-designer`. Event catalogue: `domain-event-catalog-writer`. Sagas: `saga-pattern-designer`.
+Implementation detail: [kafka-producer-consumer-writer](../../backend-apis/kafka-producer-consumer-writer/SKILL.md), [outbox-pattern-implementer](../../backend-apis/outbox-pattern-implementer/SKILL.md), [idempotency-key-designer](../../backend-apis/idempotency-key-designer/SKILL.md).
+Event sourcing: [cqrs-event-sourcing-designer](../cqrs-event-sourcing-designer/SKILL.md). Event catalogue: [domain-event-catalog-writer](../domain-event-catalog-writer/SKILL.md). Sagas: [saga-pattern-designer](../saga-pattern-designer/SKILL.md).
 
 ## The Four Patterns
 

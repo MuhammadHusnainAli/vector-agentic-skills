@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Interprets load test results or production metrics for capacity
 - Asks why adding servers didn't help
 
-Capacity estimates from scratch: `capacity-estimation-calculator` (`estimate.py`). Connection pools:
-`database-connection-pool-tuner`. Caching: `redis-cache-strategy-designer`.
+Capacity estimates from scratch: [capacity-estimation-calculator](../capacity-estimation-calculator/SKILL.md) (`estimate.py`). Connection pools:
+[database-connection-pool-tuner](../../backend-apis/database-connection-pool-tuner/SKILL.md). Caching: [redis-cache-strategy-designer](../../backend-apis/redis-cache-strategy-designer/SKILL.md).
 
 ## Laws to Reason With
 

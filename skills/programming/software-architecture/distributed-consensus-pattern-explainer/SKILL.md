@@ -24,7 +24,7 @@ Activate this skill when the user:
 - Chooses cluster sizes or reasons about split brain and partitions
 - Compares 2PC, sagas and consensus-based databases
 
-Cross-service transactions: `saga-pattern-designer`. Consistency trade-offs: `cap-theorem-tradeoff-explainer`.
+Cross-service transactions: [saga-pattern-designer](../saga-pattern-designer/SKILL.md). Consistency trade-offs: [cap-theorem-tradeoff-explainer](../cap-theorem-tradeoff-explainer/SKILL.md).
 
 ## Quorum Math
 

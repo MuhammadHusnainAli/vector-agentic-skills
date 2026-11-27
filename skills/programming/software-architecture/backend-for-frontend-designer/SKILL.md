@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Has chatty clients, over-fetching or client-specific logic leaking into domain services
 - Considers BFFs vs a general-purpose API vs GraphQL federation
 
-Edge concerns: `api-gateway-pattern-designer`. GraphQL BFFs: `graphql-schema-designer`, `graphql-resolver-writer`.
+Edge concerns: [api-gateway-pattern-designer](../api-gateway-pattern-designer/SKILL.md). GraphQL BFFs: [graphql-schema-designer](../../backend-apis/graphql-schema-designer/SKILL.md), [graphql-resolver-writer](../../backend-apis/graphql-resolver-writer/SKILL.md).
 
 ## When to Use a BFF
 

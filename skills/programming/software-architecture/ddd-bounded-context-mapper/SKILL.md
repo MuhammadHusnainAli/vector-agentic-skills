@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Integrates with legacy systems or external providers and needs to protect their model
 - Has one "shared" model that every team fights over
 
-Discovery workshop: `event-storming-facilitator`. Language: `ubiquitous-language-glossary-builder`. Tactical design:
-`ddd-aggregate-designer`. Service sizing: `microservices-boundary-designer`.
+Discovery workshop: [event-storming-facilitator](../event-storming-facilitator/SKILL.md). Language: [ubiquitous-language-glossary-builder](../ubiquitous-language-glossary-builder/SKILL.md). Tactical design:
+[ddd-aggregate-designer](../ddd-aggregate-designer/SKILL.md). Service sizing: [microservices-boundary-designer](../microservices-boundary-designer/SKILL.md).
 
 ## Subdomains
 

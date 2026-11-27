@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Has terminology confusion between teams, or code names that don't match business terms
 - Wants a glossary that stays current and connected to code
 
-Context boundaries: `ddd-bounded-context-mapper`. Discovery workshops: `event-storming-facilitator`.
+Context boundaries: [ddd-bounded-context-mapper](../ddd-bounded-context-mapper/SKILL.md). Discovery workshops: [event-storming-facilitator](../event-storming-facilitator/SKILL.md).
 
 ## Entry Template
 

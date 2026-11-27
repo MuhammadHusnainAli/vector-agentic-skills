@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Has fat controllers, logic in ORM entities, or tests that need a real database for every rule
 - Asks about ports and adapters, or how to structure a service around use cases
 
-Layer dependency checks: `clean-architecture-layer-reviewer`. Dependency injection: `dependency-injection-refactorer`.
-Domain modelling: `ddd-aggregate-designer`.
+Layer dependency checks: [clean-architecture-layer-reviewer](../clean-architecture-layer-reviewer/SKILL.md). Dependency injection: [dependency-injection-refactorer](../dependency-injection-refactorer/SKILL.md).
+Domain modelling: [ddd-aggregate-designer](../ddd-aggregate-designer/SKILL.md).
 
 ## Shape
 

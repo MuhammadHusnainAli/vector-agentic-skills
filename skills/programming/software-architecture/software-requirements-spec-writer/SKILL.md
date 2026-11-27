@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Writes or reviews "shall" requirements, a requirements baseline or traceability matrix
 - Converts an informal backlog into a specification (or the reverse)
 
-Agile stories: `user-story-writer`, `acceptance-criteria-writer`. Quality requirements: `non-functional-requirements-definer`.
-Use cases: `use-case-diagram-builder`.
+Agile stories: [user-story-writer](../user-story-writer/SKILL.md), [acceptance-criteria-writer](../acceptance-criteria-writer/SKILL.md). Quality requirements: [non-functional-requirements-definer](../non-functional-requirements-definer/SKILL.md).
+Use cases: [use-case-diagram-builder](../use-case-diagram-builder/SKILL.md).
 
 ## EARS Patterns
 

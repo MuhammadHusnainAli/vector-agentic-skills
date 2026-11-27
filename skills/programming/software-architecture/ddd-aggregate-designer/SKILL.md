@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Has optimistic-lock conflicts, slow loads of large object graphs, or invariants broken under concurrency
 - Asks how to split a large model or where a rule should live
 
-Context boundaries: `ddd-bounded-context-mapper`. Event-sourced aggregates: `cqrs-event-sourcing-designer`. Layering:
-`clean-architecture-layer-reviewer`.
+Context boundaries: [ddd-bounded-context-mapper](../ddd-bounded-context-mapper/SKILL.md). Event-sourced aggregates: [cqrs-event-sourcing-designer](../cqrs-event-sourcing-designer/SKILL.md). Layering:
+[clean-architecture-layer-reviewer](../clean-architecture-layer-reviewer/SKILL.md).
 
 ## Vernon's Rules
 

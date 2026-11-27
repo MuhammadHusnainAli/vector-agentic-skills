@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Starts an ADR practice or cleans up an existing ADR folder
 - Needs an ADR template, review checklist or CI check for ADRs
 
-Options analysis: `architecture-tradeoff-analyzer` (`weighted_matrix.py`). Larger proposals: `rfc-proposal-writer`,
-`technical-design-doc-writer`. Diagrams: `c4-model-diagram-generator`.
+Options analysis: [architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md) (`weighted_matrix.py`). Larger proposals: [rfc-proposal-writer](../rfc-proposal-writer/SKILL.md),
+[technical-design-doc-writer](../technical-design-doc-writer/SKILL.md). Diagrams: [c4-model-diagram-generator](../c4-model-diagram-generator/SKILL.md).
 
 ## Does It Need an ADR?
 

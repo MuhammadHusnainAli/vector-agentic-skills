@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Designs read models/projections, event stores, snapshots or event versioning
 - Needs audit history, temporal queries or rebuildable views
 
-Aggregate boundaries: `ddd-aggregate-designer`. Events between services: `event-driven-architecture-designer`. Event
-documentation: `domain-event-catalog-writer`.
+Aggregate boundaries: [ddd-aggregate-designer](../ddd-aggregate-designer/SKILL.md). Events between services: [event-driven-architecture-designer](../event-driven-architecture-designer/SKILL.md). Event
+documentation: [domain-event-catalog-writer](../domain-event-catalog-writer/SKILL.md).
 
 ## When It Fits
 

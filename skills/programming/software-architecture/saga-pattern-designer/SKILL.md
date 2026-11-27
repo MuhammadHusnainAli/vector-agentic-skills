@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Chooses orchestration vs choreography for a multi-step process
 - Has inconsistent data after partial failures, or compensations that don't work
 
-Event infrastructure: `event-driven-architecture-designer`, `outbox-pattern-implementer`, `idempotency-key-designer`.
-Workflow engines: `step-functions-workflow-designer`. Consensus/2PC background: `distributed-consensus-pattern-explainer`.
+Event infrastructure: [event-driven-architecture-designer](../event-driven-architecture-designer/SKILL.md), [outbox-pattern-implementer](../../backend-apis/outbox-pattern-implementer/SKILL.md), [idempotency-key-designer](../../backend-apis/idempotency-key-designer/SKILL.md).
+Workflow engines: [step-functions-workflow-designer](../../backend-apis/step-functions-workflow-designer/SKILL.md). Consensus/2PC background: [distributed-consensus-pattern-explainer](../distributed-consensus-pattern-explainer/SKILL.md).
 
 ## Step Types (Richardson)
 

@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Has memory leaks from listeners, handlers that never run, or events for rolled-back changes
 - Chooses between synchronous observers, async dispatch, message brokers and reactive streams
 
-Events between services: `event-driven-architecture-designer`. Domain event catalogue: `domain-event-catalog-writer`.
+Events between services: [event-driven-architecture-designer](../event-driven-architecture-designer/SKILL.md). Domain event catalogue: [domain-event-catalog-writer](../domain-event-catalog-writer/SKILL.md).
 
 ## Choosing the Form
 

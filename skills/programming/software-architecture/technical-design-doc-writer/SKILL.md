@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Reviews a design doc and wants structured feedback
 - Sets up a design review process for a team
 
-Cross-team proposals needing broad consensus: `rfc-proposal-writer`. Single decisions: `architecture-decision-record-writer`.
-Estimates: `capacity-estimation-calculator`. Diagrams: `c4-model-diagram-generator`, `sequence-diagram-generator`.
+Cross-team proposals needing broad consensus: [rfc-proposal-writer](../rfc-proposal-writer/SKILL.md). Single decisions: [architecture-decision-record-writer](../architecture-decision-record-writer/SKILL.md).
+Estimates: [capacity-estimation-calculator](../capacity-estimation-calculator/SKILL.md). Diagrams: [c4-model-diagram-generator](../c4-model-diagram-generator/SKILL.md), [sequence-diagram-generator](../sequence-diagram-generator/SKILL.md).
 
 ## When to Write One
 

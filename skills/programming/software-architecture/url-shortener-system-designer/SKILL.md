@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Answers the URL shortener system design interview question
 - Chooses ID length, alphabet and generation strategy
 
-Capacity numbers: `capacity-estimation-calculator` (`estimate.py`). Interview framing: `system-design-interview-coach`.
+Capacity numbers: [capacity-estimation-calculator](../capacity-estimation-calculator/SKILL.md) (`estimate.py`). Interview framing: [system-design-interview-coach](../system-design-interview-coach/SKILL.md).
 
 ## ID Strategies
 

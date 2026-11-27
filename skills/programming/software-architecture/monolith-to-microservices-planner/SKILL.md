@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Is mid-migration with services that still share a database or deploy together
 - Needs a business case, sequencing, or success metrics for a decomposition
 
-Boundary design: `microservices-boundary-designer`. Routing traffic during the migration: `strangler-fig-migration-planner`.
-Staying monolithic but modular: `modular-monolith-designer`.
+Boundary design: [microservices-boundary-designer](../microservices-boundary-designer/SKILL.md). Routing traffic during the migration: [strangler-fig-migration-planner](../strangler-fig-migration-planner/SKILL.md).
+Staying monolithic but modular: [modular-monolith-designer](../modular-monolith-designer/SKILL.md).
 
 ## Workflow
 

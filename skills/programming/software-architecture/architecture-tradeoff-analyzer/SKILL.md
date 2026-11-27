@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Builds or reviews a decision matrix or ATAM-style evaluation
 - Needs to defend or challenge a decision
 
-Requirements that drive criteria: `non-functional-requirements-definer`. Technology choices: `technology-stack-selector`.
-Cost comparison: `build-vs-buy-evaluator` (`tco_compare.py`). Recording: `architecture-decision-record-writer`.
+Requirements that drive criteria: [non-functional-requirements-definer](../non-functional-requirements-definer/SKILL.md). Technology choices: [technology-stack-selector](../technology-stack-selector/SKILL.md).
+Cost comparison: [build-vs-buy-evaluator](../build-vs-buy-evaluator/SKILL.md) (`tco_compare.py`). Recording: [architecture-decision-record-writer](../architecture-decision-record-writer/SKILL.md).
 
 ## Workflow
 

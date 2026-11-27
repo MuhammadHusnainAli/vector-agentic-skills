@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Needs a UML use case diagram or written use case specifications
 - Converts use cases into stories or test cases, or reviews an existing use case model
 
-Stories: `user-story-writer`. Formal specs: `software-requirements-spec-writer`. Interaction detail:
-`sequence-diagram-generator`.
+Stories: [user-story-writer](../user-story-writer/SKILL.md). Formal specs: [software-requirements-spec-writer](../software-requirements-spec-writer/SKILL.md). Interaction detail:
+[sequence-diagram-generator](../sequence-diagram-generator/SKILL.md).
 
 ## Goal Levels (Cockburn)
 

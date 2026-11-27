@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Needs to split a story that's too big for a sprint
 - Builds a story map for a release or MVP
 
-Acceptance criteria: `acceptance-criteria-writer`. Breaking stories into engineering tasks:
-`feature-spec-to-tasks-breakdown-planner`. Uncertain stories: `technical-spike-planner`.
+Acceptance criteria: [acceptance-criteria-writer](../acceptance-criteria-writer/SKILL.md). Breaking stories into engineering tasks:
+[feature-spec-to-tasks-breakdown-planner](../feature-spec-to-tasks-breakdown-planner/SKILL.md). Uncertain stories: [technical-spike-planner](../technical-spike-planner/SKILL.md).
 
 ## Template
 

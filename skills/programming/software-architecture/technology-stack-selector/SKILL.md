@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Evaluates a specific technology (framework, database, queue, cloud service, SaaS)
 - Wants to standardise technologies across teams or build a tech radar
 
-Scoring options: `architecture-tradeoff-analyzer` (`weighted_matrix.py`). Buy vs build: `build-vs-buy-evaluator`.
-Serverless fit: `serverless-architecture-evaluator`.
+Scoring options: [architecture-tradeoff-analyzer](../architecture-tradeoff-analyzer/SKILL.md) (`weighted_matrix.py`). Buy vs build: [build-vs-buy-evaluator](../build-vs-buy-evaluator/SKILL.md).
+Serverless fit: [serverless-architecture-evaluator](../serverless-architecture-evaluator/SKILL.md).
 
 ## Innovation Tokens
 

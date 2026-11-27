@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Documents an existing flow from code, traces or logs
 - Reviews a design's interactions, failure handling or async behaviour
 
-Static structure: `c4-model-diagram-generator`. Other diagram types: `mermaid-diagram-writer`. Saga flows:
-`saga-pattern-designer`.
+Static structure: [c4-model-diagram-generator](../c4-model-diagram-generator/SKILL.md). Other diagram types: [mermaid-diagram-writer](../mermaid-diagram-writer/SKILL.md). Saga flows:
+[saga-pattern-designer](../saga-pattern-designer/SKILL.md).
 
 ## Notation (Mermaid)
 

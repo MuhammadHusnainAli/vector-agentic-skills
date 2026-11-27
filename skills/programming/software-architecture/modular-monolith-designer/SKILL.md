@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Has circular dependencies, a growing "common/utils" module or cross-module database joins
 - Wants dependency rules enforced in CI
 
-Splitting into services: `microservices-boundary-designer`, `monolith-to-microservices-planner`. Layer rules inside a
-module: `clean-architecture-layer-reviewer`.
+Splitting into services: [microservices-boundary-designer](../microservices-boundary-designer/SKILL.md), [monolith-to-microservices-planner](../monolith-to-microservices-planner/SKILL.md). Layer rules inside a
+module: [clean-architecture-layer-reviewer](../clean-architecture-layer-reviewer/SKILL.md).
 
 ## Module Rules
 

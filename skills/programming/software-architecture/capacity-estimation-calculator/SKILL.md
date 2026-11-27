@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Writes the "scale" section of a design document or answers an interview question
 - Sanity-checks a vendor quote or infrastructure plan
 
-Where the system saturates: `scalability-bottleneck-analyzer` (`queue_model.py`). API fleet at very high rps:
-`rest-api-endpoint-designer` (`capacity_plan.py`). Interview practice: `system-design-interview-coach`.
+Where the system saturates: [scalability-bottleneck-analyzer](../scalability-bottleneck-analyzer/SKILL.md) (`queue_model.py`). API fleet at very high rps:
+[rest-api-endpoint-designer](../../backend-apis/rest-api-endpoint-designer/SKILL.md) (`capacity_plan.py`). Interview practice: [system-design-interview-coach](../system-design-interview-coach/SKILL.md).
 
 ## Workflow
 

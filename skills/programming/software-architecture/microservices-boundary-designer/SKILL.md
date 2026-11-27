@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Has services that must deploy together, chatty synchronous chains or shared databases
 - Asks how big a microservice should be, or whether to merge or split services
 
-Incremental extraction from a monolith: `monolith-to-microservices-planner`. Staying in one deployable:
-`modular-monolith-designer`. Context mapping: `ddd-bounded-context-mapper`.
+Incremental extraction from a monolith: [monolith-to-microservices-planner](../monolith-to-microservices-planner/SKILL.md). Staying in one deployable:
+[modular-monolith-designer](../modular-monolith-designer/SKILL.md). Context mapping: [ddd-bounded-context-mapper](../ddd-bounded-context-mapper/SKILL.md).
 
 ## Workflow
 

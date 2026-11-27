@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Introduces a DI container or cleans one up
 - Has lifetime bugs (stale DbContext, cross-request state), or service-locator code
 
-Ports and adapters structure: `hexagonal-architecture-refactorer`. Strategies chosen via DI: `strategy-pattern-refactorer`.
+Ports and adapters structure: [hexagonal-architecture-refactorer](../hexagonal-architecture-refactorer/SKILL.md). Strategies chosen via DI: [strategy-pattern-refactorer](../strategy-pattern-refactorer/SKILL.md).
 
 ## Hidden Dependencies to Find
 

@@ -21,8 +21,8 @@ Activate this skill when the user:
 - Wants an existing pattern implementation checked
 - Needs tests that verify a pattern's behaviour
 
-Choosing whether to use a pattern: `design-pattern-selector`. Focused refactorings: `strategy-pattern-refactorer`,
-`observer-pattern-implementer`.
+Choosing whether to use a pattern: [design-pattern-selector](../design-pattern-selector/SKILL.md). Focused refactorings: [strategy-pattern-refactorer](../strategy-pattern-refactorer/SKILL.md),
+[observer-pattern-implementer](../observer-pattern-implementer/SKILL.md).
 
 ## Workflow
 

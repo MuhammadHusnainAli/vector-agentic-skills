@@ -21,7 +21,7 @@ Activate this skill when the user:
 - Has a Mermaid diagram that doesn't render or is unreadable
 - Sets up diagram validation in CI for docs
 
-C4 specifics: `c4-model-diagram-generator`. Sequence specifics: `sequence-diagram-generator`.
+C4 specifics: [c4-model-diagram-generator](../c4-model-diagram-generator/SKILL.md). Sequence specifics: [sequence-diagram-generator](../sequence-diagram-generator/SKILL.md).
 
 ## Choosing the Type
 

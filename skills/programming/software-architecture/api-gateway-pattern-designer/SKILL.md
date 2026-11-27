@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Chooses an API gateway product or Kubernetes Gateway API implementation
 - Has a gateway that became a bottleneck, a single point of failure or a dumping ground for logic
 
-Client-specific aggregation: `backend-for-frontend-designer`. East-west traffic: `service-mesh-adoption-evaluator`.
-Rate limiting design: `rate-limiter-system-designer`. API design: `rest-api-endpoint-designer`.
+Client-specific aggregation: [backend-for-frontend-designer](../backend-for-frontend-designer/SKILL.md). East-west traffic: [service-mesh-adoption-evaluator](../service-mesh-adoption-evaluator/SKILL.md).
+Rate limiting design: [rate-limiter-system-designer](../rate-limiter-system-designer/SKILL.md). API design: [rest-api-endpoint-designer](../../backend-apis/rest-api-endpoint-designer/SKILL.md).
 
 ## Responsibilities
 

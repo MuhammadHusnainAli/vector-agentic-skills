@@ -22,7 +22,7 @@ Activate this skill when the user:
 - Adds a new variant and must change many files
 - Asks how to make behaviour pluggable or configurable at runtime
 
-Choosing among patterns: `design-pattern-selector`. Wiring strategies with a container: `dependency-injection-refactorer`.
+Choosing among patterns: [design-pattern-selector](../design-pattern-selector/SKILL.md). Wiring strategies with a container: [dependency-injection-refactorer](../dependency-injection-refactorer/SKILL.md).
 
 ## Decision
 

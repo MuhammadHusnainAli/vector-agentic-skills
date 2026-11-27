@@ -23,9 +23,9 @@ Activate this skill when the user:
 - Sets up CI checks for dependencies, layering, API compatibility, performance or security
 - Asks about evolutionary architecture or architecture governance without review boards
 
-Sources of rules: `non-functional-requirements-definer`, `architecture-decision-record-writer`. Ready-made checks:
-`modular-monolith-designer` (`module_coupling.py`), `clean-architecture-layer-reviewer` (`layer_rules.py`),
-`rest-api-versioning-strategist` (`openapi_diff.py`).
+Sources of rules: [non-functional-requirements-definer](../non-functional-requirements-definer/SKILL.md), [architecture-decision-record-writer](../architecture-decision-record-writer/SKILL.md). Ready-made checks:
+[modular-monolith-designer](../modular-monolith-designer/SKILL.md) (`module_coupling.py`), [clean-architecture-layer-reviewer](../clean-architecture-layer-reviewer/SKILL.md) (`layer_rules.py`),
+[rest-api-versioning-strategist](../../backend-apis/rest-api-versioning-strategist/SKILL.md) (`openapi_diff.py`).
 
 ## Taxonomy
 

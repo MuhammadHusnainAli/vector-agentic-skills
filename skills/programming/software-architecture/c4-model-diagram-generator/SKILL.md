@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Asks for C4, Structurizr, PlantUML C4, Mermaid C4 or D2 diagrams
 - Has diagrams nobody understands or that drift from the system
 
-Other diagram types: `sequence-diagram-generator`, `mermaid-diagram-writer`. Full documentation structure:
-`arc42-architecture-doc-writer`.
+Other diagram types: [sequence-diagram-generator](../sequence-diagram-generator/SKILL.md), [mermaid-diagram-writer](../mermaid-diagram-writer/SKILL.md). Full documentation structure:
+[arc42-architecture-doc-writer](../arc42-architecture-doc-writer/SKILL.md).
 
 ## Levels
 

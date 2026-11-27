@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Chooses between API calls, events, webhooks, CDC, files and ETL
 - Has fragile integrations: cascading failures, lost messages, duplicated data, point-to-point sprawl
 
-Event-driven design: `event-driven-architecture-designer`. Webhooks: `webhook-receiver-builder`. Third-party APIs:
-`third-party-api-client-generator`. Legacy migration: `strangler-fig-migration-planner`.
+Event-driven design: [event-driven-architecture-designer](../event-driven-architecture-designer/SKILL.md). Webhooks: [webhook-receiver-builder](../../backend-apis/webhook-receiver-builder/SKILL.md). Third-party APIs:
+[third-party-api-client-generator](../../backend-apis/third-party-api-client-generator/SKILL.md). Legacy migration: [strangler-fig-migration-planner](../strangler-fig-migration-planner/SKILL.md).
 
 ## Choosing the Style
 

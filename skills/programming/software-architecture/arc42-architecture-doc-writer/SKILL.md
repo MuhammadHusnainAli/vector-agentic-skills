@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Mentions arc42, or needs a structure for architecture docs
 - Prepares documentation for onboarding, audits, handovers or reviews
 
-Diagrams: `c4-model-diagram-generator`, `sequence-diagram-generator`. Decisions: `architecture-decision-record-writer`.
-Quality requirements: `non-functional-requirements-definer`.
+Diagrams: [c4-model-diagram-generator](../c4-model-diagram-generator/SKILL.md), [sequence-diagram-generator](../sequence-diagram-generator/SKILL.md). Decisions: [architecture-decision-record-writer](../architecture-decision-record-writer/SKILL.md).
+Quality requirements: [non-functional-requirements-definer](../non-functional-requirements-definer/SKILL.md).
 
 ## Sections and What They Answer
 

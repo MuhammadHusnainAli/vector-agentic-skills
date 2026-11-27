@@ -22,8 +22,8 @@ Activate this skill when the user:
 - Wants tasks for a team, a sprint, or coding agents working in parallel
 - Has a plan that delivers nothing until the end, or keeps slipping on hidden dependencies
 
-Upstream artefacts: `technical-design-doc-writer`, `user-story-writer`, `acceptance-criteria-writer`. Unknowns:
-`technical-spike-planner`.
+Upstream artefacts: [technical-design-doc-writer](../technical-design-doc-writer/SKILL.md), [user-story-writer](../user-story-writer/SKILL.md), [acceptance-criteria-writer](../acceptance-criteria-writer/SKILL.md). Unknowns:
+[technical-spike-planner](../technical-spike-planner/SKILL.md).
 
 ## Workflow
 

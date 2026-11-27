@@ -23,8 +23,8 @@ Activate this skill when the user:
 - Needs layer rules enforced in CI
 - Has framework types leaking into business logic
 
-Refactoring toward ports and adapters: `hexagonal-architecture-refactorer`. Module boundaries (vertical):
-`modular-monolith-designer`. Patterns inside layers: `design-pattern-selector`.
+Refactoring toward ports and adapters: [hexagonal-architecture-refactorer](../hexagonal-architecture-refactorer/SKILL.md). Module boundaries (vertical):
+[modular-monolith-designer](../modular-monolith-designer/SKILL.md). Patterns inside layers: [design-pattern-selector](../design-pattern-selector/SKILL.md).
 
 ## Layers and the Dependency Rule
 
