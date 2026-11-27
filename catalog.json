@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 295,
+  "skill_count": 296,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 124,
+      "skill_count": 125,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 46,
+          "skill_count": 47,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -265,7 +265,8 @@
             "strangler-fig-migration-planner",
             "integration-pattern-selector",
             "user-story-writer",
-            "acceptance-criteria-writer"
+            "acceptance-criteria-writer",
+            "software-requirements-spec-writer"
           ],
           "groups": [
             {
@@ -351,7 +352,8 @@
               "title": "Requirements engineering",
               "skills": [
                 "user-story-writer",
-                "acceptance-criteria-writer"
+                "acceptance-criteria-writer",
+                "software-requirements-spec-writer"
               ]
             }
           ]
@@ -8792,6 +8794,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/service-mesh-adoption-evaluator.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/service-mesh-adoption-evaluator",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill service-mesh-adoption-evaluator"
+    },
+    {
+      "name": "software-requirements-spec-writer",
+      "title": "Software Requirements Spec Writer",
+      "description": "Write software requirements specifications (SRS) when a project needs a formal, reviewable contract (regulated, contracted, safety-related or certified systems): structure following ISO/IEC/IEEE 29148 (purpose, scope, stakeholders, context, constraints, functional and non-functional requirements, interfaces, data, verification), writing individual requirements that are necessary, unambiguous, singular, feasible, verifiable and traceable, EARS patterns for requirement statements, unique IDs and attributes (priority, source, rationale, verification method), traceability from business needs to tests, change control and baselines, and keeping an SRS lean alongside agile backlogs. Includes a template, EARS cheat sheet and quality checklist. Reviews specs for bundled 'shall' statements, vague terms and missing verification methods. Use when writing or reviewing a formal requirements specification.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/software-requirements-spec-writer",
+      "files": [
+        "SKILL.md",
+        "references/requirement-quality.md",
+        "references/srs-template.md"
+      ],
+      "references": [
+        "references/requirement-quality.md",
+        "references/srs-template.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/software-requirements-spec-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/software-requirements-spec-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/software-requirements-spec-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/software-requirements-spec-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill software-requirements-spec-writer"
     },
     {
       "name": "strangler-fig-migration-planner",
