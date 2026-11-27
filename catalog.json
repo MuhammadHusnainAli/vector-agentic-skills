@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 298,
+  "skill_count": 299,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 127,
+      "skill_count": 128,
       "subcategories": [
         {
           "name": "sql",
@@ -218,7 +218,7 @@
           "title": "Software Architecture & Design",
           "description": "Make and document architecture decisions that hold up: microservice boundaries, modular monoliths, event-driven and hexagonal/clean architecture with dependency checks, design patterns and anti-patterns, domain-driven design, system design with queueing, capacity, rate-limiter and ID-space math, ADRs, C4, arc42 and diagrams, non-functional requirements with SLO budgets, weighted trade-off and build-vs-buy analysis, API gateways, BFFs, service meshes, strangler-fig migrations, and requirements from user stories to technical spikes.",
           "plugin": "software-architecture-skills",
-          "skill_count": 49,
+          "skill_count": 50,
           "skills": [
             "microservices-boundary-designer",
             "monolith-to-microservices-planner",
@@ -268,7 +268,8 @@
             "acceptance-criteria-writer",
             "software-requirements-spec-writer",
             "use-case-diagram-builder",
-            "feature-spec-to-tasks-breakdown-planner"
+            "feature-spec-to-tasks-breakdown-planner",
+            "technical-spike-planner"
           ],
           "groups": [
             {
@@ -357,7 +358,8 @@
                 "acceptance-criteria-writer",
                 "software-requirements-spec-writer",
                 "use-case-diagram-builder",
-                "feature-spec-to-tasks-breakdown-planner"
+                "feature-spec-to-tasks-breakdown-planner",
+                "technical-spike-planner"
               ]
             }
           ]
@@ -8942,6 +8944,30 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/technical-design-doc-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/technical-design-doc-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill technical-design-doc-writer"
+    },
+    {
+      "name": "technical-spike-planner",
+      "title": "Technical Spike Planner",
+      "description": "Plan and run technical spikes that buy down uncertainty fast and end in a decision: recognising when a spike is needed (unestimable stories, unknown technology, performance or integration risk, architectural choices), framing a falsifiable question with success criteria and a decision it informs, time-boxing (usually 1-5 days), choosing the spike type, designing the smallest experiment that answers the question, measuring honestly, writing the spike report (question, approach, findings with numbers, recommendation, follow-up stories, what was not tested), and disposing of spike code. Includes a spike card template, report template and examples. Reviews spikes for missing questions or time boxes, criteria set after results and spike code shipped to production. Use when planning, running or reviewing a technical spike or proof of concept.",
+      "category": "programming",
+      "subcategory": "software-architecture",
+      "version": "1.0.0",
+      "path": "skills/programming/software-architecture/technical-spike-planner",
+      "files": [
+        "SKILL.md",
+        "references/spike-design.md",
+        "references/spike-report.md"
+      ],
+      "references": [
+        "references/spike-design.md",
+        "references/spike-report.md"
+      ],
+      "scripts": [],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/technical-spike-planner/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/software-architecture/technical-spike-planner/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/technical-spike-planner.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/software-architecture/technical-spike-planner",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill technical-spike-planner"
     },
     {
       "name": "technology-stack-selector",

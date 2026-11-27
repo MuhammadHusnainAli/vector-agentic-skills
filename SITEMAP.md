@@ -2,7 +2,7 @@
 
 # Sitemap
 
-Index of all 298 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
+Index of all 299 skills. Browse them at [agenticskills.vector-ai-lab.com](https://agenticskills.vector-ai-lab.com).
 
 | Category | Sub-category | Skills | Plugin |
 |----------|--------------|--------|--------|
@@ -10,7 +10,7 @@ Index of all 298 skills. Browse them at [agenticskills.vector-ai-lab.com](https:
 | [Programming](skills/programming/README.md) | [Python](skills/programming/python/README.md) | 13 | `python-skills` |
 | [Programming](skills/programming/README.md) | [Rust](skills/programming/rust/README.md) | 7 | `rust-skills` |
 | [Programming](skills/programming/README.md) | [Backend & API Development](skills/programming/backend-apis/README.md) | 47 | `backend-apis-skills` |
-| [Programming](skills/programming/README.md) | [Software Architecture & Design](skills/programming/software-architecture/README.md) | 49 | `software-architecture-skills` |
+| [Programming](skills/programming/README.md) | [Software Architecture & Design](skills/programming/software-architecture/README.md) | 50 | `software-architecture-skills` |
 | [Productivity](skills/productivity/README.md) | [Excel](skills/productivity/excel/README.md) | 3 | `excel-skills` |
 | [AI & Machine Learning](skills/ai-ml/README.md) | [Classical Machine Learning](skills/ai-ml/classical-ml/README.md) | 45 | `classical-ml-skills` |
 | [Manufacturing & Industrial Operations](skills/manufacturing/README.md) | [Quality Management & ISO 9001](skills/manufacturing/quality-management/README.md) | 42 | `quality-management-skills` |
@@ -178,6 +178,7 @@ Make and document architecture decisions that hold up: microservice boundaries, 
 | **software-requirements-spec-writer** | Write software requirements specifications (SRS) when a project needs a formal, reviewable contract (regulated, contracted, safety-related or certified systems): structure following ISO/IEC/IEEE 29148 (purpose, scope, stakeholders, context, constraints, functional and non-functional requirements, interfaces, data, verification), writing individual requirements that are necessary, unambiguous, singular, feasible, verifiable and traceable, EARS patterns for requirement statements, unique IDs and attributes (priority, source, rationale, verification method), traceability from business needs to tests, change control and baselines, and keeping an SRS lean alongside agile backlogs. Includes a template, EARS cheat sheet and quality checklist. Reviews specs for bundled 'shall' statements, vague terms and missing verification methods. | [SKILL.md](skills/programming/software-architecture/software-requirements-spec-writer/SKILL.md), [requirement-quality.md](skills/programming/software-architecture/software-requirements-spec-writer/references/requirement-quality.md), [srs-template.md](skills/programming/software-architecture/software-requirements-spec-writer/references/srs-template.md) |
 | **use-case-diagram-builder** | Build use case models that clarify scope and behaviour: identifying actors (primary, supporting, offstage) and user-goal level use cases, drawing UML use case diagrams with a clear system boundary as code (PlantUML, Mermaid workaround, draw.io), using include, extend and generalisation sparingly and correctly, and writing fully dressed use case specifications in Cockburn's style (stakeholders, guarantees, main scenario, extensions with failure handling) with goal levels (summary, user goal, subfunction). Covers deriving use cases from interviews or EventStorming and turning them into user stories and test cases. Includes templates and a worked example. Reviews models for functional decomposition, CRUD-per-entity diagrams, include/extend overuse and missing extensions. | [SKILL.md](skills/programming/software-architecture/use-case-diagram-builder/SKILL.md), [diagram-and-notation.md](skills/programming/software-architecture/use-case-diagram-builder/references/diagram-and-notation.md), [use-case-specification.md](skills/programming/software-architecture/use-case-diagram-builder/references/use-case-specification.md) |
 | **feature-spec-to-tasks-breakdown-planner** | Turn a feature spec, PRD or design doc into an ordered plan of small engineering tasks that a team (or coding agents) can pick up in parallel: reading the spec for scope, acceptance criteria and open questions, finding the walking skeleton (thinnest end-to-end path), vertical slicing into shippable increments, deriving tasks per slice across layers (schema and migrations, API contract, domain logic, UI, integrations, observability, docs), dependency graph and critical path, parallel tracks and contract-first work to unblock teams, feature flags for incremental delivery, task sizing (half a day to two days), definition of done per task, risk-first ordering with spikes, and range estimates. Includes a breakdown template, task card format and worked example. Reviews plans for layer-by-layer phases, oversized tasks, hidden dependencies and missing rollout or monitoring tasks. | [SKILL.md](skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner/SKILL.md), [breakdown-method.md](skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner/references/breakdown-method.md), [task-templates.md](skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner/references/task-templates.md) |
+| **technical-spike-planner** | Plan and run technical spikes that buy down uncertainty fast and end in a decision: recognising when a spike is needed (unestimable stories, unknown technology, performance or integration risk, architectural choices), framing a falsifiable question with success criteria and a decision it informs, time-boxing (usually 1-5 days), choosing the spike type, designing the smallest experiment that answers the question, measuring honestly, writing the spike report (question, approach, findings with numbers, recommendation, follow-up stories, what was not tested), and disposing of spike code. Includes a spike card template, report template and examples. Reviews spikes for missing questions or time boxes, criteria set after results and spike code shipped to production. | [SKILL.md](skills/programming/software-architecture/technical-spike-planner/SKILL.md), [spike-design.md](skills/programming/software-architecture/technical-spike-planner/references/spike-design.md), [spike-report.md](skills/programming/software-architecture/technical-spike-planner/references/spike-report.md) |
 
 ## Productivity / Excel
 
@@ -521,7 +522,8 @@ skills/
 │       ├── acceptance-criteria-writer/  SKILL.md + references/
 │       ├── software-requirements-spec-writer/  SKILL.md + references/
 │       ├── use-case-diagram-builder/  SKILL.md + references/
-│       └── feature-spec-to-tasks-breakdown-planner/  SKILL.md + references/
+│       ├── feature-spec-to-tasks-breakdown-planner/  SKILL.md + references/
+│       └── technical-spike-planner/  SKILL.md + references/
 ├── productivity/
 │   └── excel/
 │       ├── excel-advanced-formulas/  SKILL.md + references/ + scripts/
