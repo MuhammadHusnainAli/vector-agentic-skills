@@ -27,8 +27,8 @@ export default function InstallPage() {
           <nav className="crumbs" aria-label="Breadcrumb">
             <Link href="/">Home</Link> / <span>Install</span>
           </nav>
-          <h1 >
-            Install <span className="hl">guide</span>
+          <h1>
+            Install guide
           </h1>
           <p className="sub">
             Three ways to get a skill into your agent. Pick one; they all produce the same folder with a SKILL.md
@@ -59,9 +59,9 @@ export default function InstallPage() {
             install for your user.
           </p>
           <CopyCommand command={`npx skills add ${SITE_URL} --skill sql-query-writer`} />
-          <p style={{ marginTop: 16 }}>List everything in the repo, or install all skills at once:</p>
+          <p className="step">List everything in the repo, or install all skills at once:</p>
           <CopyCommand command={`npx skills add ${SITE_URL} --list`} />
-          <div style={{ height: 10 }} />
+          <div className="gap" />
           <CopyCommand command={`npx skills add ${SITE_URL} --all`} />
 
           <h2 id="claude-code">Claude Code plugin</h2>
@@ -72,7 +72,7 @@ export default function InstallPage() {
               .map((s) => `/plugin install ${s.slug}-skills@${MARKETPLACE}`)
               .join("\n")}`}
           />
-          <p style={{ marginTop: 16 }}>
+          <p className="step">
             Installed skills load automatically when your request matches their description. You can also call one
             directly, for example <code>/sql-query-writer</code>.
           </p>
@@ -82,11 +82,11 @@ export default function InstallPage() {
           <CopyCommand
             command={`mkdir -p ~/.claude/skills && curl -fsSL ${SITE_URL}/dl/sql-query-writer.tar.gz | tar -xz -C ~/.claude/skills`}
           />
-          <p style={{ marginTop: 16 }}>A whole sub-category (here SQL), or everything at once:</p>
+          <p className="step">A whole sub-category (here SQL), or everything at once:</p>
           <CopyCommand
             command={`mkdir -p ~/.claude/skills && curl -fsSL ${SITE_URL}/dl/sql-skills.tar.gz | tar -xz -C ~/.claude/skills`}
           />
-          <div style={{ height: 10 }} />
+          <div className="gap" />
           <CopyCommand
             command={`mkdir -p ~/.claude/skills && curl -fsSL ${SITE_URL}/dl/all-skills.tar.gz | tar -xz -C ~/.claude/skills`}
           />

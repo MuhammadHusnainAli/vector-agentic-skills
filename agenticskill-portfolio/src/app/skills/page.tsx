@@ -24,8 +24,8 @@ export default function SkillsPage() {
           <nav className="crumbs" aria-label="Breadcrumb">
             <Link href="/">Home</Link> / <span>Skills</span>
           </nav>
-          <h1 >
-            All <span className="hl">skills</span>
+          <h1>
+            All skills
           </h1>
           <p className="sub">
             {s.skills} skills, {s.references} reference docs and {s.scripts} helper scripts. Search matches names,
@@ -33,7 +33,7 @@ export default function SkillsPage() {
           </p>
         </div>
       </div>
-      <div className="container" style={{ paddingBottom: 96 }}>
+      <div className="container section-tight">
         <SkillExplorer index={searchIndex()} categories={categories} />
       </div>
     </>

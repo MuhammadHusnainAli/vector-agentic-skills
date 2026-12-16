@@ -26,14 +26,14 @@ export default async function CategoryPage({ params }: PageProps<"/categories/[s
   const c = getCategory(slug);
   if (!c) notFound();
   return (
-    <>
+    <div>
       <div className="page-head">
         <div className="container">
           <nav className="crumbs" aria-label="Breadcrumb">
             <Link href="/">Home</Link> / <Link href="/categories/">Categories</Link> / <span>{c.title}</span>
           </nav>
-          <h1 >
-            {c.title} <span className="hl">skills</span>
+          <h1>
+            {c.title} skills
           </h1>
           <p className="sub">
             {c.description}
@@ -48,9 +48,9 @@ export default async function CategoryPage({ params }: PageProps<"/categories/[s
           </div>
         </div>
       </div>
-      <div className="container" style={{ paddingTop: 48, paddingBottom: 96 }}>
+      <div className="container section-tight">
         <SubcategoryCards subcategories={c.subcategories} categoryTitles={{ [c.slug]: c.title }} />
       </div>
-    </>
+    </div>
   );
 }

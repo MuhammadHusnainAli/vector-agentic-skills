@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { installCommands } from "@/lib/constants";
 
 const TABS = [
@@ -12,7 +12,19 @@ const TABS = [
 export function CopyCommand({ command }: { command: string }) {
   return (
     <div className="cmd">
-      <pre>{command}</pre>
+      {/* Each word stays whole: lines break only between arguments, never inside a flag or URL. */}
+      <pre>
+        {command.split("\n").map((line, i) => (
+          <span key={i} className="cmd-line">
+            {line.split(" ").map((word, j) => (
+              <Fragment key={j}>
+                {j > 0 && " "}
+                <span className={word.includes("://") ? "cmd-word cmd-url" : "cmd-word"}>{word}</span>
+              </Fragment>
+            ))}
+          </span>
+        ))}
+      </pre>
       <button type="button" className="copy-btn" data-copy={command}>
         Copy
       </button>

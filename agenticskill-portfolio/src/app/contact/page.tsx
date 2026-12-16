@@ -18,7 +18,7 @@ export default function ContactPage() {
             <Link href="/">Home</Link> / <span>Contact</span>
           </nav>
           <h1>
-            Get in <span className="hl">touch</span>
+            Get in touch
           </h1>
           <p className="sub">
             Request a skill, ask a question, report a problem or talk about a partnership. We usually reply within two
@@ -26,12 +26,13 @@ export default function ContactPage() {
           </p>
         </div>
       </div>
-      <div className="container contact-grid contact-page">
-        <div className="contact-panel">
-          <h2>
-            Vector Agentic Skills
-            <span className="serif">Built by Vector AI Lab.</span>
-          </h2>
+      <div className="container contact-grid section-tight">
+        <div className="contact-copy">
+          <h2>Vector Agentic Skills, built by Vector AI Lab.</h2>
+          <p>
+            Running skills across a company? The <Link href="/enterprise/">rollout planner</Link> builds a plan you can send
+            us in one step.
+          </p>
           <ul className="contact-points">
             <li>
               <span>Email</span>

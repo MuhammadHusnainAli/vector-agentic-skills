@@ -11,7 +11,6 @@ name: Deploy website
 #   CLOUDFLARE_ACCOUNT_ID  your Cloudflare account ID
 # Optional repository variable:
 #   WEB3FORMS_ACCESS_KEY   lets the contact form send email directly (otherwise it opens the visitor's mail app)
-#   ADSENSE_SLOT           AdSense ad unit id for the display slot above the footer (Auto ads work without it)
 #
 # Versioning: major.minor come from the VERSION file (edit it by hand, e.g.
 # 0.1 -> 1.0). The patch number goes up by one on every deploy and is recorded
@@ -103,8 +102,6 @@ jobs:
           SITE_VERSION: ${{ steps.version.outputs.version }}
           # Contact form: Web3Forms access key for agenticskills@vector-ai-lab.com (repo variable, public by design).
           NEXT_PUBLIC_WEB3FORMS_KEY: ${{ vars.WEB3FORMS_ACCESS_KEY }}
-          # AdSense display unit id (repo variable ADSENSE_SLOT). Without it only Auto ads run.
-          NEXT_PUBLIC_ADSENSE_SLOT: ${{ vars.ADSENSE_SLOT }}
           NEXT_TELEMETRY_DISABLED: 1
         run: |
           export BUILD_DATE="$(date -u +%Y-%m-%dT%H:%M:%SZ)"

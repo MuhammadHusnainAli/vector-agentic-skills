@@ -13,6 +13,11 @@ export const ArrowUpRight = (p: P) => (
     <path d="M7 17 17 7M8 7h9v9" />
   </svg>
 );
+export const ChevronDown = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <path d="m6 9 6 6 6-6" />
+  </svg>
+);
 export const Search = (p: P) => (
   <svg viewBox="0 0 24 24" {...base} {...p}>
     <circle cx="11" cy="11" r="7" />
@@ -55,17 +60,55 @@ export const GitHub = (p: P) => (
  * Vector Agentic Skills mark: a "V" whose right stroke becomes a vector arrow,
  * starting from a skill node. `tone="light"` is for green backgrounds.
  */
-export const Logo = ({ tone = "dark", ...p }: P & { tone?: "dark" | "light" }) => {
-  const c = tone === "light" ? ["#c3d3bc", "#ffffff", "#9bb294"] : ["#9bb294", "#2f3d32", "#4f6552"];
-  return (
-    <svg viewBox="0 0 32 32" fill="none" strokeWidth={4.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...p}>
-      <path d="M6.5 8.5 14.5 24" stroke={c[0]} />
-      <path d="M14.5 24 25 7" stroke={c[1]} />
-      <path d="M18.6 6.4h7v7" stroke={c[1]} />
-      <circle cx="6.5" cy="8.5" r="3.6" fill={c[2]} stroke="none" />
-    </svg>
-  );
-};
+/** Brand mark. Colours come from --logo-a, --logo-b and --logo-c in globals.css. */
+export const Logo = (p: P) => (
+  <svg viewBox="0 0 32 32" fill="none" strokeWidth={4.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...p}>
+    <path d="M6.5 8.5 14.5 24" style={{ stroke: "var(--logo-a)" }} />
+    <path d="M14.5 24 25 7" style={{ stroke: "var(--logo-b)" }} />
+    <path d="M18.6 6.4h7v7" style={{ stroke: "var(--logo-b)" }} />
+    <circle cx="6.5" cy="8.5" r="3.6" style={{ fill: "var(--logo-c)" }} />
+  </svg>
+);
+
+export const Check = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </svg>
+);
+export const Swatch = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.7 1.8-1.7h2.1a4.3 4.3 0 0 0 4.3-4.3C21 6.9 17 3.5 12 3.5z" />
+    <circle cx="7.5" cy="11.5" r="1.2" />
+    <circle cx="10.5" cy="7.5" r="1.2" />
+    <circle cx="15.5" cy="8" r="1.2" />
+  </svg>
+);
+export const Server = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <rect x="3.5" y="4" width="17" height="7" rx="1.5" />
+    <rect x="3.5" y="13" width="17" height="7" rx="1.5" />
+    <path d="M7.5 7.5h.01M7.5 16.5h.01" />
+  </svg>
+);
+export const Pen = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <path d="M4 20l4-1 11-11-3-3L5 16z" />
+    <path d="M14 7l3 3" />
+  </svg>
+);
+export const Shield = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <path d="M12 3.5 5 6v5.5c0 4.3 3 7.6 7 9 4-1.4 7-4.7 7-9V6z" />
+    <path d="m9 12 2.2 2.2L15.5 10" />
+  </svg>
+);
+export const Users = (p: P) => (
+  <svg viewBox="0 0 24 24" {...base} {...p}>
+    <circle cx="9" cy="8.5" r="3.5" />
+    <path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5" />
+    <path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.8c2 .7 3.2 2.5 3.5 5.2" />
+  </svg>
+);
 
 export const Database = (p: P) => (
   <svg viewBox="0 0 24 24" {...base} {...p}>

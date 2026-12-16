@@ -28,6 +28,29 @@ export function Effects() {
     return () => io.disconnect();
   }, [pathname]);
 
+  // Sections ease in as they reach the viewport. Content stays visible without JS:
+  // nothing is hidden until this runs, and sections already on screen are revealed at once.
+  useEffect(() => {
+    const items = document.querySelectorAll<HTMLElement>("[data-reveal]");
+    if (!items.length) return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          e.target.classList.add("is-in");
+          io.unobserve(e.target);
+        });
+      },
+      { rootMargin: "0px 0px -12% 0px" },
+    );
+    items.forEach((el) => {
+      if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add("is-in");
+      else io.observe(el);
+    });
+    document.documentElement.dataset.revealReady = "";
+    return () => io.disconnect();
+  }, [pathname]);
+
   useEffect(() => {
     const onClick = async (e: MouseEvent) => {
       const btn = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-copy]");

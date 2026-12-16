@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { SearchEntry } from "@/lib/skills";
-import { Search } from "./icons";
+import { ArrowUpRight, Search } from "./icons";
 import { searchSkills } from "./search";
 
 type Item = { href: string; label: string; detail: string; tag: string; icon: string };
@@ -12,6 +12,7 @@ const PAGES: Item[] = [
   { href: "/skills/", label: "Browse all skills", detail: "Filter and sort the full index", tag: "page", icon: "↗" },
   { href: "/categories/", label: "Categories", detail: "Skills grouped by domain", tag: "page", icon: "↗" },
   { href: "/install/", label: "Install guide", detail: "npx skills, Claude Code plugin, curl, git", tag: "page", icon: "↗" },
+  { href: "/enterprise/", label: "Enterprise rollout planner", detail: "Private registry, custom skills, governance, team rollout", tag: "page", icon: "↗" },
 ];
 
 export function CommandPalette({ index }: { index: SearchEntry[] }) {
@@ -136,7 +137,7 @@ export function CommandPalette({ index }: { index: SearchEntry[] }) {
               onMouseMove={() => setActive(i)}
               onClick={() => go(item)}
             >
-              <span className="ico">{item.icon}</span>
+              <span className="ico">{item.tag === "page" ? <ArrowUpRight width={16} height={16} /> : item.icon}</span>
               <span className="txt">
                 <b>{item.label}</b>
                 <span className="muted">{item.detail}</span>

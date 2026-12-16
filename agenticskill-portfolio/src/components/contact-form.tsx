@@ -4,7 +4,7 @@ import { useState } from "react";
 import { CONTACT_EMAIL, CONTACT_FORM_KEY } from "@/lib/constants";
 import { ArrowRight } from "./icons";
 
-const TOPICS = ["General question", "Request a skill", "Submit a skill", "Report a problem", "Partnership"];
+const TOPICS = ["General question", "Request a skill", "Enterprise rollout", "Submit a skill", "Report a problem", "Partnership"];
 
 type Status = { kind: "idle" | "sending" | "sent" | "error"; title?: string; message?: string };
 
@@ -14,8 +14,10 @@ function mailtoHref(f: { name: string; email: string; topic: string; message: st
   return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-export function ContactForm() {
-  const [form, setForm] = useState({ name: "", email: "", topic: TOPICS[0], message: "" });
+/** `preset` pre-fills the topic and message (the enterprise planner uses it). Remount with a new key to apply a new preset. */
+export function ContactForm({ preset }: { preset?: { topic?: string; message?: string } } = {}) {
+  const initial = { name: "", email: "", topic: preset?.topic ?? TOPICS[0], message: preset?.message ?? "" };
+  const [form, setForm] = useState(initial);
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setForm((f) => ({ ...f, [k]: e.target.value }));
@@ -54,7 +56,7 @@ export function ContactForm() {
         title: "Message sent",
         message: "Thanks! Your message is on its way. We usually reply within two working days.",
       });
-      setForm({ name: "", email: "", topic: TOPICS[0], message: "" });
+      setForm(initial);
     } catch {
       setStatus({ kind: "error", message: "We couldn't send that right now." });
     }
@@ -65,7 +67,7 @@ export function ContactForm() {
       <div className="contact-done" role="status">
         <b>{status.title}</b>
         <p>{status.message}</p>
-        <button type="button" className="btn btn-line btn-sm" onClick={() => setStatus({ kind: "idle" })}>
+        <button type="button" className="btn btn-secondary btn-sm" onClick={() => setStatus({ kind: "idle" })}>
           Send another
         </button>
       </div>
@@ -106,7 +108,7 @@ export function ContactForm() {
           name="message"
           required
           minLength={10}
-          rows={5}
+          rows={preset?.message ? 9 : 5}
           value={form.message}
           onChange={set("message")}
           placeholder="Tell us what you need: a skill idea, a question, or feedback."
@@ -120,7 +122,7 @@ export function ContactForm() {
         </p>
       )}
       <div className="form-foot">
-        <button type="submit" className="btn btn-brand" disabled={status.kind === "sending"}>
+        <button type="submit" className="btn btn-primary" disabled={status.kind === "sending"}>
           {status.kind === "sending" ? "Sending…" : "Send message"} <ArrowRight />
         </button>
         <span>

@@ -2,6 +2,9 @@ import "server-only";
 import path from "node:path";
 import { Marked, type Tokens } from "marked";
 import { createHighlighter, type Highlighter } from "shiki";
+
+// Both palettes are emitted as CSS variables; globals.css picks one per theme (light or dark).
+const SHIKI_THEMES = { themes: { light: "github-light", dark: "github-dark-dimmed" }, defaultColor: false } as const;
 import { REPO_URL } from "./site";
 
 const LANGS = ["sql", "bash", "python", "rust", "toml", "vb", "json", "yaml", "markdown", "typescript"] as const;
@@ -9,7 +12,7 @@ const ALIASES: Record<string, string> = { vba: "vb", sh: "bash", shell: "bash", 
 
 let highlighter: Promise<Highlighter> | null = null;
 function getHighlighter() {
-  highlighter ??= createHighlighter({ themes: ["github-light"], langs: [...LANGS] });
+  highlighter ??= createHighlighter({ themes: ["github-light", "github-dark-dimmed"], langs: [...LANGS] });
   return highlighter;
 }
 
@@ -92,7 +95,7 @@ export async function renderMarkdown(md: string, fromFile: string): Promise<{ ht
         const body = (LANGS as readonly string[]).includes(language)
           ? hl.codeToHtml(text, {
               lang: language,
-              theme: "github-light",
+              ...SHIKI_THEMES,
             })
           : `<pre class="shiki plain"><code>${escapeHtml(text)}</code></pre>`;
         return `<figure class="code"><figcaption><span>${label}</span><button type="button" class="copy" data-copy>Copy</button></figcaption>${body}</figure>`;
@@ -117,5 +120,5 @@ export async function renderSource(code: string, file: string): Promise<string> 
   const lang = ALIASES[ext] ?? ext;
   const hl = await getHighlighter();
   if (!(LANGS as readonly string[]).includes(lang)) return `<pre class="shiki plain"><code>${escapeHtml(code)}</code></pre>`;
-  return hl.codeToHtml(code, { lang, theme: "github-light" });
+  return hl.codeToHtml(code, { lang, ...SHIKI_THEMES });
 }

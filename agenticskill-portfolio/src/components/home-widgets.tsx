@@ -42,7 +42,7 @@ export function HeroSearch({ index }: { index: SearchEntry[] }) {
               go(results[active]?.name);
             }
           }}
-          placeholder="What should your agent get better at?"
+          placeholder="Search 299 skills by task"
           autoComplete="off"
           role="combobox"
           aria-expanded={focused && results.length > 0}

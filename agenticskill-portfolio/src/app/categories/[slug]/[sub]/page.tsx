@@ -30,34 +30,34 @@ export default async function SubcategoryPage({ params }: PageProps<"/categories
   if (!c || !s) notFound();
   const scripts = s.skills.reduce((n, k) => n + k.files.filter((f) => f.kind === "script").length, 0);
   return (
-    <>
+    <div>
       <div className="page-head">
         <div className="container">
           <nav className="crumbs" aria-label="Breadcrumb">
             <Link href="/">Home</Link> / <Link href="/categories/">Categories</Link> /{" "}
             <Link href={`/categories/${c.slug}/`}>{c.title}</Link> / <span>{s.title}</span>
           </nav>
-          <h1 >
-            {s.title} <span className="hl">skills</span>
+          <h1>
+            {s.title} skills
           </h1>
           <p className="sub">
             {s.description}
           </p>
           <div className="meta-row">
             <span className="badge solid">{s.skills.length} skills</span>
-            <span className="badge accent">{scripts} scripts</span>
+            <span className="badge">{scripts} scripts</span>
             <span className="badge">plugin: {s.slug}-skills</span>
           </div>
         </div>
       </div>
-      <div className="container" style={{ paddingTop: 48, paddingBottom: 96 }}>
-        <div className="tabs" style={{ marginBottom: 40 }}>
+      <div className="container section-tight">
+        <div className="tabs bundle">
           <div className="tabpanel">
             <p>Install every {s.title} skill at once in Claude Code:</p>
             <CopyCommand command={`/plugin marketplace add ${REPO}\n/plugin install ${s.slug}-skills@${MARKETPLACE}`} />
-            <p style={{ margin: "16px 0 14px" }}>With npx skills, for any agent:</p>
+            <p className="step">With npx skills, for any agent:</p>
             <CopyCommand command={`npx skills add ${SITE_URL} ${s.skills.map((k) => `--skill ${k.name}`).join(" ")}`} />
-            <p style={{ margin: "16px 0 14px" }}>Or download them all:</p>
+            <p className="step">Or download them all:</p>
             <CopyCommand
               command={`mkdir -p ~/.claude/skills && curl -fsSL ${SITE_URL}/dl/${s.slug}-skills.tar.gz | tar -xz -C ~/.claude/skills`}
             />
@@ -77,7 +77,7 @@ export default async function SubcategoryPage({ params }: PageProps<"/categories
                 {k.files
                   .filter((f) => f.kind === "script")
                   .map((f) => (
-                    <span key={f.file} className="badge accent">
+                    <span key={f.file} className="badge">
                       {f.file.split("/").pop()}
                     </span>
                   ))}
@@ -86,6 +86,6 @@ export default async function SubcategoryPage({ params }: PageProps<"/categories
           ))}
         </div>
       </div>
-    </>
+    </div>
   );
 }

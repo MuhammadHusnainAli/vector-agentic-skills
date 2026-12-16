@@ -1,182 +1,284 @@
 import Link from "next/link";
-import { ContactForm } from "@/components/contact-form";
 import { HeroSearch } from "@/components/home-widgets";
-import { ArrowRight, Book, FileIcon, TerminalIcon } from "@/components/icons";
+import { ArrowRight, CodeIcon, FileIcon, Folder } from "@/components/icons";
 import { InstallTabs } from "@/components/install-tabs";
-import { SubcategoryCards } from "@/components/subcategory-cards";
-import { Terminal } from "@/components/terminal";
-import { AGENTS, CONTACT_EMAIL, REPO_URL } from "@/lib/site";
-import { getCategories, getSkills, getSubcategories, searchIndex, stats } from "@/lib/skills";
+import { AGENTS, formatDate } from "@/lib/site";
+import { getCategories, getSkill, getSkills, searchIndex, stats } from "@/lib/skills";
 
-const ANATOMY = [
-  {
-    icon: FileIcon,
-    title: "SKILL.md",
-    text: "Frontmatter tells your agent when to load the skill. The body gives it a workflow, checklists and the output format to follow.",
-  },
-  {
-    icon: Book,
-    title: "references/",
-    text: "Long-form examples and reference tables, loaded only when the task needs them, so they cost no context otherwise.",
-  },
-  {
-    icon: TerminalIcon,
-    title: "scripts/",
-    text: "Dependency-free helpers that analyse, generate or verify, so answers are checked rather than guessed. Every one is tested in CI.",
-  },
-];
+const FEATURED = "rust-unsafe-block-auditor";
+/** How many files of each kind the anatomy tree shows before "and N more". */
+const TREE_LIMIT = 3;
+
+const STAGES = [
+  ["Adopt", "Public catalogue", "Install any skill today, free and open source. Pin a version per repository."],
+  ["Extend", "Custom skill authoring", "Skills written for your stack, standards and internal tools, with tested scripts."],
+  ["Host", "Private skill registry", "Internal skills beside the public ones, installed with the same commands."],
+  ["Govern", "Governance & audit", "Review before rollout, version pinning, an audit trail and a script inventory."],
+  ["Scale", "Team rollout & support", "Install bundles per team, single sign-on, a support agreement and onboarding."],
+] as const;
+
+function trim(s: string, n: number) {
+  return s.length > n ? `${s.slice(0, n).replace(/[\s,;:]+\S*$/, "")}…` : s;
+}
+
+function firstSentence(s: string) {
+  return `${s.split(/[:.]/)[0]}.`;
+}
 
 export default function Home() {
   const s = stats();
+  const categories = getCategories();
   const skills = getSkills();
-  const categoryTitles = Object.fromEntries(getCategories().map((c) => [c.slug, c.title]));
-  const demo = ["sql-query-writer", "excel-formulas", "sql-optimizer"]
-    .map((n) => skills.find((k) => k.name === n))
-    .filter((k) => k !== undefined)
-    .map((k) => ({
-      name: k.name,
-      category: k.subcategory,
-      count: skills.filter((x) => x.subcategory === k.subcategory).length,
-    }));
+  const subs = categories.flatMap((c) => c.subcategories);
+  const featured = getSkill(FEATURED) ?? skills[0];
+  const refs = featured.files.filter((f) => f.kind === "reference");
+  const scripts = featured.files.filter((f) => f.kind === "script");
+  // First prose paragraph of SKILL.md (paragraphs can wrap over several lines).
+  const intro =
+    featured.body
+      .split(/\n\s*\n/)
+      .map((p) => p.trim())
+      .find((p) => p && !/^(#|-|\*|```|\||>|\d+\.)/.test(p))
+      ?.replace(/\s*\n\s*/g, " ")
+      .replace(/[`*]/g, "")
+      .split(/(?<=\.)\s+/)
+      .slice(0, 2)
+      .join(" ") ?? "";
+
+  // The most recent change in each sub-category.
+  const changes = subs
+    .map((sub) => [...sub.skills].sort((a, b) => b.updated.localeCompare(a.updated) || a.name.localeCompare(b.name))[0])
+    .sort((a, b) => b.updated.localeCompare(a.updated))
+    .slice(0, 6);
+  const subTitle = Object.fromEntries(subs.map((x) => [`${x.category}/${x.slug}`, x.title]));
 
   return (
-    <>
-      <section className="hero">
-        <div className="container hero-inner">
-          <h1 className="hero-title">
-            Expert skills for every agent.
-            <span className="serif">Install in one command.</span>
+    <div className="home">
+      {/* Hero: one line, one action */}
+      <section className="band band-hero">
+        <div className="container hero">
+          <h1>
+            Agent Skills,<br /> ready for production.
           </h1>
-          <p className="hero-sub">
-            Open-source Agent Skills for {AGENTS.slice(0, 4).join(", ")} and every agent that reads SKILL.md. Each
-            one ships with references and tested scripts.
+          <p className="lead">
+            {s.skills} tested skills for {AGENTS.slice(0, 3).join(", ")} and more. One command to install.
           </p>
-          <div>
-            <HeroSearch index={searchIndex()} />
-          </div>
-          <div className="hero-cta">
-            <Link href="/skills/" className="btn btn-cream">
-              Browse all skills <ArrowRight />
-            </Link>
-            <Link href="/install/" className="btn btn-ghost">
-              Install guide
-            </Link>
-          </div>
-          <div className="hero-stats">
+          <HeroSearch index={searchIndex()} />
+          <dl className="hero-stats">
             <div>
-              <b>
-                {s.skills}
-              </b>
-              <span>skills</span>
+              <dd>{s.skills}</dd>
+              <dt>skills</dt>
             </div>
             <div>
-              <b>
-                {s.scripts}
-              </b>
-              <span>tested scripts</span>
+              <dd>{s.scripts}</dd>
+              <dt>tested scripts</dt>
             </div>
             <div>
-              <b>
-                {s.references}
-              </b>
-              <span>reference docs</span>
+              <dd>{s.categories}</dd>
+              <dt>domains</dt>
             </div>
-            <div>
-              <b>
-                {Math.round(s.lines / 1000)}k
-              </b>
-              <span>lines of guidance</span>
-            </div>
-          </div>
+          </dl>
         </div>
       </section>
 
-      <section className="section" id="categories">
+      {/* Domains */}
+      <section id="catalogue" className="band" data-reveal>
         <div className="container">
-          <div className="section-head center">
-            <span className="eyebrow">Categories</span>
-            <h2>
-              Browse by <span className="hl">category</span>
-            </h2>
-            <p>Skills are grouped by domain, then by tool. Open a sub-category to see the skills inside it.</p>
-          </div>
-          <SubcategoryCards subcategories={getSubcategories()} categoryTitles={categoryTitles} showSkills={false} />
-        </div>
-      </section>
-
-      <section className="section alt">
-        <div className="container">
-          <div className="section-head center">
-            <span className="eyebrow">Anatomy</span>
-            <h2>
-              What ships in <span className="hl">every skill</span>
-            </h2>
-            <p>The same three parts, every time. Your agent reads only what the task needs.</p>
-          </div>
-          <div className="feature-grid">
-            {ANATOMY.map(({ icon: Icon, title, text }) => (
-              <div key={title} className="feature">
-                <span className="feature-icon">
-                  <Icon />
-                </span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section" id="install">
-        <div className="container">
-          <div className="section-head center">
-            <span className="eyebrow">Install</span>
-            <h2>
-              One command, <span className="hl">any agent</span>
-            </h2>
-            <p>Use npx skills, the Claude Code plugin marketplace, curl or git. Every skill page has its own commands.</p>
-          </div>
-          <div className="install-grid">
-            <div>
-              <InstallTabs skill="sql-query-writer" subcategory="sql" />
-            </div>
-            <div>
-              <Terminal skills={demo} />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section alt" id="contact">
-        <div className="container contact-grid">
-          <div className="contact-panel">
-            <span className="eyebrow on-green">Contact</span>
-            <h2>
-              Talk to the team.
-              <span className="serif">We read every message.</span>
-            </h2>
+          <div className="band-head">
+            <h2>Find the skill for the job.</h2>
             <p>
-              Ask a question, request a skill for your stack, or tell us how you use the index. We usually reply within
-              two working days.
+              {s.skills} skills in {s.subcategories} sub-categories across {s.categories} domains.
             </p>
-            <ul className="contact-points">
-              <li>
-                <span>Email</span>
-                <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-              </li>
-              <li>
-                <span>Contribute</span>
-                <a href={`${REPO_URL}/blob/main/README.md#contributing`} target="_blank" rel="noopener">
-                  Submit a skill on GitHub
-                </a>
-              </li>
-            </ul>
           </div>
-          <div className="contact-card">
-            <ContactForm />
+          <ul className="domains">
+            {categories.map((c) => (
+              <li key={c.slug} className="domain" data-domain={c.slug}>
+                <Link href={`/categories/#${c.slug}`} className="domain-top">
+                  <span className="domain-count">{c.skills.length}</span>
+                  <span className="domain-unit">skills</span>
+                  <b>{c.title}</b>
+                  <span className="domain-desc">{firstSentence(c.description)}</span>
+                </Link>
+                <ul className="domain-subs">
+                  {c.subcategories.map((sub) => (
+                    <li key={sub.slug}>
+                      <Link href={`/categories/${c.slug}/${sub.slug}/`}>
+                        {sub.title}
+                        <small>{sub.skills.length}</small>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
+          <Link href="/skills/" className="text-link">
+            Search and filter all {s.skills} skills <ArrowRight />
+          </Link>
+        </div>
+      </section>
+
+      {/* Anatomy */}
+      <section id="anatomy" className="band band-tint" data-reveal>
+        <div className="container">
+          <div className="band-head">
+            <h2>Read it before you install it.</h2>
+            <p>
+              Every file is public. This is{" "}
+              <Link href={`/skills/${featured.name}/`} className="code-link">
+                {featured.name}
+              </Link>
+              , exactly as your agent reads it.
+            </p>
+          </div>
+          <div className="anatomy">
+            <div className="anatomy-tree" aria-label={`Files in ${featured.name}`}>
+              <p className="anatomy-root">{featured.name}/</p>
+              <ul>
+                <li className="is-main">
+                  <FileIcon />
+                  <Link href={`/skills/${featured.name}/`}>SKILL.md</Link>
+                  <small>{featured.lines}</small>
+                </li>
+                {(
+                  [
+                    ["references/", refs, FileIcon],
+                    ["scripts/", scripts, CodeIcon],
+                  ] as const
+                ).map(([dir, files, Icon]) => (
+                  <li key={dir} className="is-group">
+                    <span className="is-dir">
+                      <Folder />
+                      {dir}
+                    </span>
+                    <ul>
+                      {files.slice(0, TREE_LIMIT).map((f) => (
+                        <li key={f.file} className="is-sub">
+                          <Icon />
+                          <Link href={`/skills/${featured.name}/${f.slug}/`}>{f.file.split("/").pop()}</Link>
+                          <small>{f.lines}</small>
+                        </li>
+                      ))}
+                      {files.length > TREE_LIMIT && (
+                        <li className="is-sub is-more">
+                          <Link href={`/skills/${featured.name}/`}>and {files.length - TREE_LIMIT} more</Link>
+                        </li>
+                      )}
+                    </ul>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="anatomy-doc">
+              <p className="anatomy-bar">
+                <span>SKILL.md</span>
+                <span>v{featured.version}</span>
+              </p>
+              <pre className="anatomy-front">
+                <code>
+                  <i>name:</i> {featured.name}
+                  {"\n"}
+                  <i>description:</i> {trim(featured.description, 150)}
+                </code>
+              </pre>
+              {intro && <p className="anatomy-intro">{intro}</p>}
+              <dl className="anatomy-facts">
+                <div>
+                  <dt>Loads when</dt>
+                  <dd>A request matches its description</dd>
+                </div>
+                <div>
+                  <dt>Reads</dt>
+                  <dd>{refs.length} references, only when needed</dd>
+                </div>
+                <div>
+                  <dt>Runs</dt>
+                  <dd>{scripts.length} scripts, smoke-tested in CI</dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </div>
       </section>
-    </>
+
+      {/* Install */}
+      <section id="install" className="band band-ink" data-reveal>
+        <div className="container install-band">
+          <div className="band-head">
+            <h2>One command. Any agent.</h2>
+            <p>
+              Three ways in, one result: a folder with a SKILL.md your agent loads on its own. The{" "}
+              <Link href="/install/">install guide</Link> covers every option.
+            </p>
+          </div>
+          <InstallTabs skill="sql-query-writer" subcategory="sql" />
+        </div>
+      </section>
+
+      {/* Enterprise */}
+      <section id="enterprise" className="band" data-reveal>
+        <div className="container">
+          <div className="band-head">
+            <h2>Built for teams that need control.</h2>
+            <p>Your teams read the same catalogue. Enterprise adds what an organisation needs; take only the stages you need.</p>
+          </div>
+          <ol className="stages">
+            {STAGES.map(([stage, offer, text], i) => (
+              <li key={stage} style={{ "--step": i } as React.CSSProperties}>
+                <span className="stage-dot" aria-hidden="true">
+                  {i + 1}
+                </span>
+                <b>{stage}</b>
+                <span className="stage-offer">{offer}</span>
+                <p>{text}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="cta-row">
+            <Link href="/enterprise/" className="btn btn-primary">
+              Plan your rollout <ArrowRight />
+            </Link>
+            <span>We reply within two working days with a scoped plan.</span>
+          </div>
+        </div>
+      </section>
+
+      {/* Recent changes */}
+      <section id="changes" className="band band-tight" data-reveal>
+        <div className="container">
+          <div className="band-head">
+            <h2>What changed recently.</h2>
+            <p>The latest change in each sub-category.</p>
+          </div>
+          <ul className="changes">
+            {changes.map((k) => (
+              <li key={k.name} data-domain={k.category}>
+                <Link href={`/skills/${k.name}/`}>
+                  <span className="change-sub">{subTitle[`${k.category}/${k.subcategory}`]}</span>
+                  <b>{k.name}</b>
+                  <time dateTime={k.updated}>{formatDate(k.updated)}</time>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Closing */}
+      <section className="band band-closing">
+        <div className="container closing" data-reveal>
+          <h2>Start with one skill.</h2>
+          <p>Install it in a minute, read every file, and roll it out when your team is ready.</p>
+          <div className="closing-actions">
+            <Link href="/skills/" className="btn btn-light">
+              Browse {s.skills} skills <ArrowRight />
+            </Link>
+            <Link href="/contact/" className="btn btn-outline-light">
+              Talk to us
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
   );
 }

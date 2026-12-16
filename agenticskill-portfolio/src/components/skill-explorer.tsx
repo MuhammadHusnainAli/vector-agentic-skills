@@ -34,6 +34,8 @@ export function SkillExplorer({
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (p.get("q")) setQuery(p.get("q")!);
     if (p.get("category")) setCategory(p.get("category")!);
+    const sp = p.get("sort");
+    if (sp === "updated" || sp === "name") setSort(sp);
     try {
       const v = localStorage.getItem("explorer-view");
       if (v === "list" || v === "grid") setView(v);
@@ -73,14 +75,14 @@ export function SkillExplorer({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search by name, topic or function — e.g. window, xlookup, slow query"
+            placeholder="Search by name, topic or tool"
             autoComplete="off"
           />
-          <span className="label" style={{ whiteSpace: "nowrap" }}>
+          <span className="label count">
             {results.length}/{index.length}
           </span>
         </label>
-        <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+        <div className="toolbar-controls">
           <div className="seg" role="group" aria-label="Sort">
             {(["relevance", "name", "updated"] as Sort[]).map((s) => (
               <button key={s} aria-pressed={sort === s} onClick={() => setSort(s)}>
@@ -97,7 +99,7 @@ export function SkillExplorer({
             </button>
           </div>
         </div>
-        <div className="filters" role="group" aria-label="Category" style={{ gridColumn: "1 / -1" }}>
+        <div className="filters" role="group" aria-label="Category">
           <button aria-pressed={category === "all"} onClick={() => setCategory("all")}>
             All<small>{index.length}</small>
           </button>
@@ -105,8 +107,12 @@ export function SkillExplorer({
             c.subcategories.map((s) => {
               const key = `${c.slug}/${s.slug}`;
               return (
-                <button key={key} aria-pressed={category === key} onClick={() => setCategory(key)}>
-                  <span style={{ opacity: 0.55 }}>{c.title} /</span> {s.title}
+                <button
+                  key={key}
+                  aria-pressed={category === key}
+                  onClick={() => setCategory(key)}
+                >
+                                    {s.title}
                   <small>{s.count}</small>
                 </button>
               );
@@ -120,8 +126,7 @@ export function SkillExplorer({
           <b>Nothing matches “{query}”</b>
           Try another keyword, or{" "}
           <button
-            className="text-link"
-            style={{ display: "inline", border: 0, background: "none", cursor: "pointer", font: "inherit" }}
+            className="text-link inline"
             onClick={() => {
               setQuery("");
               setCategory("all");
@@ -134,11 +139,13 @@ export function SkillExplorer({
       ) : (
         <div className="cards">
           {results.map((s) => (
-            <Link key={s.name} href={`/skills/${s.name}/`} className="card">
+            <Link
+              key={s.name}
+              href={`/skills/${s.name}/`}
+              className="card"
+            >
               <div className="top">
-                <span className="badge">
-                  {s.categoryTitle} / {s.subcategoryTitle}
-                </span>
+                <span className="line-pill">{s.subcategoryTitle}</span>
                 <ArrowUpRight width={16} height={16} />
               </div>
               <h3>{highlight(s.name, query)}</h3>
@@ -146,7 +153,7 @@ export function SkillExplorer({
               <div className="meta">
                 <span className="badge">SKILL.md</span>
                 {s.files > 0 && <span className="badge">{s.files} refs</span>}
-                {s.scripts > 0 && <span className="badge accent">{s.scripts === 1 ? "script" : `${s.scripts} scripts`}</span>}
+                {s.scripts > 0 && <span className="badge">{s.scripts === 1 ? "script" : `${s.scripts} scripts`}</span>}
               </div>
             </Link>
           ))}

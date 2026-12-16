@@ -35,8 +35,13 @@ export function SkillDoc({
   const refCount = skill.files.filter((f) => f.kind === "reference").length;
   const scriptCount = skill.files.filter((f) => f.kind === "script").length;
 
+  // Lead with the first sentence; the rest of the description sits behind a disclosure.
+  const sentenceEnd = skill.description.search(/[.;](\s|$)/);
+  const lead = sentenceEnd > 0 && sentenceEnd < skill.description.length - 1 ? skill.description.slice(0, sentenceEnd + 1) : skill.description;
+  const rest = skill.description.slice(lead.length).trim();
+
   return (
-    <>
+    <div>
       <div className="page-head">
         <div className="container">
           <nav className="crumbs" aria-label="Breadcrumb">
@@ -60,15 +65,21 @@ export function SkillDoc({
             {file ? (
               <>
                 {file.kind === "script" ? "Helper script" : "Reference"} for{" "}
-                <Link href={href(null)} style={{ textDecoration: "underline" }}>
+                <Link href={href(null)}>
                   {skill.name}
                 </Link>{" "}
                 · {file.lines} lines
               </>
             ) : (
-              skill.description
+              lead
             )}
           </p>
+          {!file && rest && (
+            <details className="more-desc">
+              <summary>Full description</summary>
+              <p>{rest}</p>
+            </details>
+          )}
           <div className="meta-row">
             <Link href={subHref} className="badge solid">
               {category.title} / {sub.title}
@@ -81,7 +92,7 @@ export function SkillDoc({
               </span>
             )}
             {scriptCount > 0 && (
-              <span className="badge accent">
+              <span className="badge">
                 {scriptCount} {scriptCount === 1 ? "script" : "scripts"}
               </span>
             )}
@@ -147,7 +158,7 @@ export function SkillDoc({
           </div>
         </aside>
 
-        <article style={{ minWidth: 0 }}>
+        <article className="doc-main">
           {isSource ? (
             <figure className="code source">
               <figcaption>
@@ -165,7 +176,9 @@ export function SkillDoc({
           <nav className="pager" aria-label="Skill files">
             {prev ? (
               <Link href={href(prev.slug)}>
-                <span className="label">← Previous</span>
+                <span className="label pager-label">
+                  <ArrowRight className="flip" /> Previous
+                </span>
                 <b>{prev.label}</b>
               </Link>
             ) : (
@@ -173,16 +186,18 @@ export function SkillDoc({
             )}
             {next && (
               <Link href={href(next.slug)} className="next">
-                <span className="label">Next →</span>
+                <span className="label pager-label">
+                  Next <ArrowRight />
+                </span>
                 <b>{next.label}</b>
               </Link>
             )}
           </nav>
 
           {related.length > 0 && (
-            <section style={{ marginTop: 64 }}>
+            <section className="related">
               <span className="label">More in {sub.title}</span>
-              <div className="cards" style={{ marginTop: 16 }}>
+              <div className="cards">
                 {related.map((r) => (
                   <Link key={r.name} href={`/skills/${r.name}/`} className="card">
                     <h3>{r.name}</h3>
@@ -194,6 +209,6 @@ export function SkillDoc({
           )}
         </article>
       </div>
-    </>
+    </div>
   );
 }

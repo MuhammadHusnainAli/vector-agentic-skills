@@ -3,18 +3,15 @@ import { ArrowRight } from "@/components/icons";
 
 export default function NotFound() {
   return (
-    <section className="hero hero-compact">
-      <div className="container hero-inner">
-        <span className="hero-badge">Error 404</span>
-        <h1 className="hero-title">
-          This page isn&apos;t in the index.
-          <span className="serif">Let&apos;s find the right skill.</span>
-        </h1>
-        <div className="hero-cta">
-          <Link href="/skills/" className="btn btn-cream">
+    <section className="page-head lost">
+      <div className="container">
+        <h1>No page at this address (404).</h1>
+        <p className="sub">The link may be old, or the skill may have been renamed. Search the catalogue or start from the full list.</p>
+        <div className="btn-row">
+          <Link href="/skills/" className="btn btn-primary">
             Browse skills <ArrowRight />
           </Link>
-          <Link href="/" className="btn btn-ghost">
+          <Link href="/" className="btn btn-secondary">
             Home
           </Link>
         </div>
