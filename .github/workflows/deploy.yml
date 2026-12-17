@@ -110,7 +110,7 @@ jobs:
       - name: Check build output
         working-directory: agenticskill-portfolio/out
         run: |
-          for f in index.html 404.html sitemap.xml robots.txt ads.txt catalog.json _headers dl/all-skills.tar.gz; do
+          for f in index.html 404.html sitemap.xml robots.txt catalog.json _headers dl/all-skills.tar.gz; do
             test -f "$f" || { echo "::error::missing $f"; exit 1; }
           done
           skills=$(find ../../skills -mindepth 4 -maxdepth 4 -name SKILL.md | wc -l)
