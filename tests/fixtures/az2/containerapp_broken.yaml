@@ -1,0 +1,5 @@
+properties:
+  configuration:
+    ingress:
+      external: true
+     targetPort: 8000

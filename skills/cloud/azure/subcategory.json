@@ -1,0 +1,11 @@
+{
+  "title": "Microsoft Azure",
+  "description": "Build, deploy and run workloads on Microsoft Azure: a master skill that picks the right service and tool, the az CLI, azd, PowerShell and portal, Azure Functions development with the Python v2 model and Flex Consumption, Function App deployment from the CLI and from GitHub Actions or Azure Pipelines with OIDC, Container Apps, App Service, Bicep infrastructure as code, managed identity, RBAC and Key Vault, and Azure Monitor with Application Insights and KQL.",
+  "order": 1,
+  "groups": [
+    {"title": "Start here", "skills": ["azure-cloud-master", "azure-cli-tooling-guide"]},
+    {"title": "Azure Functions", "skills": ["azure-functions-app-developer", "azure-functions-cli-deployment", "azure-functions-cicd-pipeline"]},
+    {"title": "Containers and web apps", "skills": ["azure-container-apps-deployer", "azure-app-service-deployer"]},
+    {"title": "Infrastructure, identity and operations", "skills": ["azure-bicep-iac-writer", "azure-identity-rbac-designer", "azure-monitor-observability"]}
+  ]
+}

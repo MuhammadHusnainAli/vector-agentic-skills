@@ -1,0 +1,54 @@
+# Container App template used with: az containerapp create --yaml containerapp_good.yaml
+location: westeurope
+identity:
+  type: UserAssigned
+  userAssignedIdentities:
+    /subscriptions/0000/resourceGroups/rg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-api: {}
+properties:
+  environmentId: /subscriptions/0000/resourceGroups/rg/providers/Microsoft.App/managedEnvironments/cae
+  configuration:
+    activeRevisionsMode: Single
+    ingress:
+      external: true
+      targetPort: 8000
+      transport: auto
+      allowInsecure: false
+    registries:
+      - server: acrorders.azurecr.io
+        identity: /subscriptions/0000/resourceGroups/rg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-api
+    secrets:
+      - name: db-password
+        keyVaultUrl: https://kv-orders.vault.azure.net/secrets/db-password
+        identity: /subscriptions/0000/resourceGroups/rg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/id-api
+  template:
+    containers:
+      - name: api
+        image: acrorders.azurecr.io/orders-api:3f2c1ab
+        command: ["fastapi", "run", "--port", "8000", "--proxy-headers"]
+        resources:
+          cpu: 0.5
+          memory: 1Gi
+        env:
+          - name: DB_PASSWORD
+            secretRef: db-password
+          - name: FASTAPI_PUBLIC_URL
+            value: "https://orders.example.com"   # not a secret
+        probes:
+          - type: Startup
+            httpGet: {path: /health/startup, port: 8000}
+            periodSeconds: 5
+            failureThreshold: 30
+          - type: Readiness
+            httpGet:
+              path: /health/ready
+              port: 8000
+          - type: Liveness
+            httpGet: {path: /health/live, port: 8000}
+    scale:
+      minReplicas: 1
+      maxReplicas: 10
+      rules:
+        - name: http-rule
+          http:
+            metadata:
+              concurrentRequests: "50"

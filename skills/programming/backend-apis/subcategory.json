@@ -1,16 +1,17 @@
 {
   "title": "Backend & API Development",
-  "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
+  "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows, plus file uploads, multi-tenant isolation, health checks and OpenTelemetry tracing.",
   "order": 4,
   "scripts_optional": true,
   "groups": [
-    {"title": "REST API design", "skills": ["rest-api-endpoint-designer", "openapi-spec-writer", "rest-api-versioning-strategist", "api-pagination-designer", "http-status-code-advisor", "api-error-response-designer", "rest-api-naming-reviewer"]},
+    {"title": "REST API design", "skills": ["rest-api-endpoint-designer", "openapi-spec-writer", "rest-api-versioning-strategist", "api-pagination-designer", "http-status-code-advisor", "api-error-response-designer", "rest-api-naming-reviewer", "file-upload-api-designer"]},
     {"title": "GraphQL and gRPC", "skills": ["graphql-schema-designer", "graphql-resolver-writer", "graphql-dataloader-n-plus-one-fixer", "grpc-protobuf-definition-writer", "grpc-service-scaffolder", "protobuf-schema-evolution-checker"]},
-    {"title": "Authentication and authorization", "skills": ["jwt-auth-flow-implementer", "oauth2-oidc-integration-guide", "session-cookie-security-configurator", "rbac-permission-model-designer", "api-key-management-designer", "passkey-webauthn-implementer"]},
+    {"title": "Authentication and authorization", "skills": ["jwt-auth-flow-implementer", "oauth2-oidc-integration-guide", "session-cookie-security-configurator", "rbac-permission-model-designer", "api-key-management-designer", "passkey-webauthn-implementer", "multi-tenant-api-designer"]},
     {"title": "Messaging and async processing", "skills": ["kafka-producer-consumer-writer", "rabbitmq-queue-topology-designer", "background-job-queue-designer", "celery-task-writer", "outbox-pattern-implementer", "idempotency-key-designer", "webhook-receiver-builder"]},
     {"title": "Caching and data access", "skills": ["redis-cache-strategy-designer", "cache-aside-pattern-implementer", "orm-repository-layer-writer", "database-connection-pool-tuner", "read-replica-routing-designer"]},
     {"title": "API integration", "skills": ["third-party-api-client-generator", "api-rate-limit-handler-writer", "retry-backoff-policy-designer", "stripe-payment-integration-guide", "webhook-signature-verifier-writer", "sdk-from-openapi-generator"]},
     {"title": "Realtime and streaming", "skills": ["websocket-server-builder", "server-sent-events-implementer", "socketio-chat-backend-builder", "realtime-presence-system-designer", "long-polling-to-websocket-migrator"]},
-    {"title": "Serverless backends", "skills": ["aws-lambda-function-writer", "serverless-cold-start-optimizer", "azure-functions-trigger-writer", "serverless-framework-config-writer", "step-functions-workflow-designer"]}
+    {"title": "Serverless backends", "skills": ["aws-lambda-function-writer", "serverless-cold-start-optimizer", "azure-functions-trigger-writer", "serverless-framework-config-writer", "step-functions-workflow-designer"]},
+    {"title": "Observability and operations", "skills": ["health-check-endpoint-designer", "opentelemetry-tracing-instrumenter"]}
   ]
 }

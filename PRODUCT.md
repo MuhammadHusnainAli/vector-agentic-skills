@@ -10,7 +10,7 @@ web
 
 Two audiences, served side by side (confirmed 2026-12-16):
 
-- **Individual developers and practitioners** using Claude Code, Codex, Cursor, Gemini CLI, OpenCode or GitHub Copilot. They search for a skill for the job in front of them (SQL, Python, Rust, backend APIs, architecture, Excel, classical ML, UI design, language teaching), read what it does, and install it in one command.
+- **Individual developers and practitioners** using Claude Code, Codex, Cursor, Gemini CLI, OpenCode or GitHub Copilot. They search for a skill for the job in front of them (SQL, Python, Rust, backend APIs, FastAPI, architecture, Azure cloud, Excel, classical ML, UI design, language teaching), read what it does, and install it in one command.
 - **Enterprise evaluators**: engineering leads, platform teams and heads of AI enablement deciding whether to roll agent skills out across an organisation. They need to see the catalogue's depth and quality, and a clear path to talk to the team about private and governed use.
 
 ## Product Purpose

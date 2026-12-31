@@ -1,0 +1,5 @@
+{
+  "title": "Cloud",
+  "description": "Skills for building, deploying and running workloads on public cloud platforms: choosing services, local development, CLI and CI/CD deployments, infrastructure as code, identity, networking and observability.",
+  "order": 2
+}

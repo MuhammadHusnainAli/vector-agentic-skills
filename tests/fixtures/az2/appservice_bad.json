@@ -1,0 +1,18 @@
+{
+  "sku": "P1v3",
+  "site": {"name": "orders-api", "httpsOnly": false},
+  "config": {
+    "linuxFxVersion": "PYTHON|3.10",
+    "appCommandLine": "uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload",
+    "minTlsVersion": "1.0",
+    "ftpsState": "AllAllowed",
+    "alwaysOn": false,
+    "healthCheckPath": null,
+    "remoteDebuggingEnabled": true
+  },
+  "appSettings": [
+    {"name": "DATABASE_PASSWORD", "value": "hunter2", "slotSetting": false},
+    {"name": "STRIPE_API_KEY", "value": "sk_live_123", "slotSetting": false},
+    {"name": "WEBSITE_RUN_FROM_PACKAGE", "value": "0", "slotSetting": false}
+  ]
+}

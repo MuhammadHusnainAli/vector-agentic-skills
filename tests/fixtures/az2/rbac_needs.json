@@ -1,0 +1,6 @@
+[
+  {"service": "storage-blob", "access": "read", "scope": "/subscriptions/0000/resourceGroups/rg/providers/Microsoft.Storage/storageAccounts/st/blobServices/default/containers/invoices", "principalId": "aaaa"},
+  {"service": "servicebus", "access": "receive"},
+  {"service": "cosmos", "access": "write", "principalId": "bbbb"},
+  {"service": "functions-host-storage", "access": "manage"}
+]

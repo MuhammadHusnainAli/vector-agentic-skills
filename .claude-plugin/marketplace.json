@@ -68,7 +68,7 @@
     },
     {
       "name": "backend-apis-skills",
-      "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
+      "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows, plus file uploads, multi-tenant isolation, health checks and OpenTelemetry tracing.",
       "category": "programming",
       "source": "./",
       "strict": false,
@@ -80,6 +80,7 @@
         "./skills/programming/backend-apis/http-status-code-advisor",
         "./skills/programming/backend-apis/api-error-response-designer",
         "./skills/programming/backend-apis/rest-api-naming-reviewer",
+        "./skills/programming/backend-apis/file-upload-api-designer",
         "./skills/programming/backend-apis/graphql-schema-designer",
         "./skills/programming/backend-apis/graphql-resolver-writer",
         "./skills/programming/backend-apis/graphql-dataloader-n-plus-one-fixer",
@@ -92,6 +93,7 @@
         "./skills/programming/backend-apis/rbac-permission-model-designer",
         "./skills/programming/backend-apis/api-key-management-designer",
         "./skills/programming/backend-apis/passkey-webauthn-implementer",
+        "./skills/programming/backend-apis/multi-tenant-api-designer",
         "./skills/programming/backend-apis/kafka-producer-consumer-writer",
         "./skills/programming/backend-apis/rabbitmq-queue-topology-designer",
         "./skills/programming/backend-apis/background-job-queue-designer",
@@ -119,7 +121,29 @@
         "./skills/programming/backend-apis/serverless-cold-start-optimizer",
         "./skills/programming/backend-apis/azure-functions-trigger-writer",
         "./skills/programming/backend-apis/serverless-framework-config-writer",
-        "./skills/programming/backend-apis/step-functions-workflow-designer"
+        "./skills/programming/backend-apis/step-functions-workflow-designer",
+        "./skills/programming/backend-apis/health-check-endpoint-designer",
+        "./skills/programming/backend-apis/opentelemetry-tracing-instrumenter"
+      ]
+    },
+    {
+      "name": "fastapi-skills",
+      "description": "Build, design, modernise and ship FastAPI services on the current release (0.170, Pydantic 2.14, Starlette 1.x): project layout with the FastAPI CLI, API design with parameter models and typed responses, upgrading legacy code, dependency injection with lifespan scopes and concurrency limits, security, SQLModel and SQLAlchemy data access, MCP servers with app.mcp() and FastMCP or the official MCP SDK, SSE and JSON Lines streaming and WebSockets, testing, performance tuning, deployment and native OpenTelemetry.",
+      "category": "programming",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/programming/fastapi/fastapi-project-scaffolder",
+        "./skills/programming/fastapi/fastapi-api-designer",
+        "./skills/programming/fastapi/fastapi-dependency-injection-designer",
+        "./skills/programming/fastapi/fastapi-database-integrator",
+        "./skills/programming/fastapi/fastapi-code-enhancer",
+        "./skills/programming/fastapi/fastapi-security-hardener",
+        "./skills/programming/fastapi/fastapi-performance-tuner",
+        "./skills/programming/fastapi/fastapi-testing-strategist",
+        "./skills/programming/fastapi/fastapi-mcp-server-builder",
+        "./skills/programming/fastapi/fastapi-streaming-realtime-builder",
+        "./skills/programming/fastapi/fastapi-deployment-observability"
       ]
     },
     {
@@ -179,6 +203,25 @@
         "./skills/programming/software-architecture/use-case-diagram-builder",
         "./skills/programming/software-architecture/feature-spec-to-tasks-breakdown-planner",
         "./skills/programming/software-architecture/technical-spike-planner"
+      ]
+    },
+    {
+      "name": "azure-skills",
+      "description": "Build, deploy and run workloads on Microsoft Azure: a master skill that picks the right service and tool, the az CLI, azd, PowerShell and portal, Azure Functions development with the Python v2 model and Flex Consumption, Function App deployment from the CLI and from GitHub Actions or Azure Pipelines with OIDC, Container Apps, App Service, Bicep infrastructure as code, managed identity, RBAC and Key Vault, and Azure Monitor with Application Insights and KQL.",
+      "category": "cloud",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/cloud/azure/azure-cloud-master",
+        "./skills/cloud/azure/azure-cli-tooling-guide",
+        "./skills/cloud/azure/azure-functions-app-developer",
+        "./skills/cloud/azure/azure-functions-cli-deployment",
+        "./skills/cloud/azure/azure-functions-cicd-pipeline",
+        "./skills/cloud/azure/azure-container-apps-deployer",
+        "./skills/cloud/azure/azure-app-service-deployer",
+        "./skills/cloud/azure/azure-bicep-iac-writer",
+        "./skills/cloud/azure/azure-identity-rbac-designer",
+        "./skills/cloud/azure/azure-monitor-observability"
       ]
     },
     {

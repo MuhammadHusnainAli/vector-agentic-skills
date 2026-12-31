@@ -1,0 +1,1 @@
+{"workload": "event", "runtime": "python", "scale_to_zero": true, "needs_vnet": true, "max_duration_min": 20}

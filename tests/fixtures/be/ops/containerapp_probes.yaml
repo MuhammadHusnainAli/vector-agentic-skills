@@ -1,0 +1,20 @@
+location: westeurope
+name: orders-api
+type: Microsoft.App/containerApps
+properties:
+  managedEnvironmentId: /subscriptions/xxx/resourceGroups/rg/providers/Microsoft.App/managedEnvironments/env
+  configuration:
+    ingress:
+      external: true
+      targetPort: 8000
+  template:
+    containers:
+      - name: api
+        image: acme.azurecr.io/orders:1.4.2
+        probes:
+          - type: Liveness
+            httpGet:
+              path: /health/dependencies
+              port: 8000
+            periodSeconds: 10
+            timeoutSeconds: 10

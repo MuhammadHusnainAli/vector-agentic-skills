@@ -1,0 +1,39 @@
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317
+  prometheus:
+    config:
+      scrape_configs: []
+
+processors:
+  batch:
+  memory_limiter:
+    check_interval: 1s
+    limit_percentage: 80
+  attributes/strip:
+    actions:
+      - key: user.email
+        action: hash
+
+exporters:
+  otlp/tempo:
+    endpoint: tempo.observability.example.com:4317
+    tls:
+      insecure: true
+  debug:
+    verbosity: detailed
+  logging: {}
+
+service:
+  extensions: [health_check]
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch, memory_limiter, attributes/strip]
+      exporters: [otlp/tempo, debug]
+    logs:
+      receivers: [otlp, filelog]
+      processors: []
+      exporters: [logging]

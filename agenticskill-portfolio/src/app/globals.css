@@ -224,6 +224,7 @@ a.badge:hover { background: var(--tint-2); }
 [data-domain="manufacturing"] { --d-bg: #fbf0e1; --d-fg: #86500f; }
 [data-domain="languages"]     { --d-bg: #e3f3f3; --d-fg: #15656a; }
 [data-domain="design"]        { --d-bg: #fbeaf1; --d-fg: #9e2b5a; }
+[data-domain="cloud"]         { --d-bg: #e5f1fa; --d-fg: #0b5a8e; }
 
 .band { padding: 120px 0; }
 .band-tight { padding-top: 0; }

@@ -170,3 +170,56 @@ t 'asl_lint: unbounded map' 1 'AS009 [warning] Fanout: Map without MaxConcurrenc
 t 'asl_lint: choice without default' 1 'AS010 [warning] Route: Choice has no Default' "$AL" "$FX/be/sfn_bad.json"
 t 'asl_lint: totals' 1 '3 errors, 7 warnings, 1 info' "$AL" "$FX/be/sfn_bad.json"
 t 'asl_lint: non-object exits 2' 2 'definition must be an object' "$AL" "$FX/be/sfn_not_object.json"
+
+# ---- File uploads, multi-tenancy, health checks, OpenTelemetry
+UP="$BE/file-upload-api-designer/scripts/upload_part_plan.py"
+t 'upload_part_plan: s3 default plan' 0 'Parts               1,536 of max 10,000 (last 8 MiB)' "$UP" --size 12GiB --provider s3
+t 'upload_part_plan: azure block plan' 0 'Blocks              32,768 of max 50,000 (last 64 MiB)' "$UP" --size 2TiB --provider azure-blob --bandwidth-mbps 1000 --parallel 8
+t 'upload_part_plan: too many parts' 1 'UPL003 [high] 19,200 parts needed but s3 allows 10,000; use parts of at least 61.44 MiB' "$UP" --size 600GiB --provider s3 --part-size 32MiB
+t 'upload_part_plan: object over s3 maximum' 1 'UPL001 [high] 60 TiB exceeds the s3 maximum object size 48.83 TiB' "$UP" --size 60TiB --provider s3
+t 'upload_part_plan: part below minimum' 1 'UPL002 [high] part size 1 MiB below the s3 minimum 5 MiB' "$UP" --size 20MiB --provider s3 --part-size 1MiB
+t 'upload_part_plan: gcs chunk alignment' 1 'UPL005 [medium] GCS resumable chunks must be multiples of 256 KiB' "$UP" --size 1GiB --provider gcs --part-size 10000KiB
+t 'upload_part_plan: small file single put' 0 'UPL006 [low] 50 MiB fits a single PUT/Put Blob' "$UP" --size 50MiB --provider s3
+t 'upload_part_plan: json output' 0 '"part_size": "8 MiB"' "$UP" --size 12GiB --provider s3 --json
+t 'upload_part_plan: bad size exits 2' 2 "invalid size '12XB'" "$UP" --size 12XB --provider s3
+TA="$BE/multi-tenant-api-designer/scripts/tenant_query_audit.py"
+TB="$FX/be/ops/tenant_bad"
+t 'tenant_query_audit: missing tenant predicate' 1 'MTA001 [high] tests/fixtures/be/ops/tenant_bad/repo.py:5: query on orders has no tenant_id predicate' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: delete without where' 1 'MTA002 [high] tests/fixtures/be/ops/tenant_bad/repo.py:13: DELETE on invoices with no WHERE clause' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: insert without tenant column' 1 'MTA003 [medium] tests/fixtures/be/ops/tenant_bad/repo.py:17: INSERT into orders without tenant_id' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: f-string tenant id' 1 'MTA004 [high] tests/fixtures/be/ops/tenant_bad/repo.py:9: tenant value interpolated into SQL text (tenant_id)' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: template literal tenant id' 1 'MTA004 [high] tests/fixtures/be/ops/tenant_bad/orders.ts:2: tenant value interpolated into SQL text (tenantId)' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: rls backstop downgrades' 1 'MTA001 [low] tests/fixtures/be/ops/tenant_bad/repo.py:21: query on customers has no tenant_id predicate; relies on row-level security' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: no rls' 1 'MTA005 [medium] tests/fixtures/be/ops/tenant_bad/schema.sql:1: tenant table orders has no ENABLE ROW LEVEL SECURITY' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: rls without policy' 1 'MTA006 [medium] tests/fixtures/be/ops/tenant_bad/schema.sql:15: RLS enabled on customers but no CREATE POLICY' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: table without tenant column' 1 'MTA008 [high] tests/fixtures/be/ops/tenant_bad/schema.sql:9: CREATE TABLE invoices has no tenant_id column' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: unique without tenant' 1 'MTA009 [low] tests/fixtures/be/ops/tenant_bad/schema.sql:1: UNIQUE (number) on orders does not include tenant_id' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: totals' 1 '14 finding(s): 6 high, 4 medium, 4 low' "$TA" "$TB" --config "$FX/be/ops/tenant_tables.txt"
+t 'tenant_query_audit: clean code' 0 '0 finding(s): 0 high, 0 medium, 0 low' "$TA" "$FX/be/ops/tenant_good" --tenant-tables orders
+t 'tenant_query_audit: no tables exits 2' 2 'give --tenant-tables or --config' "$TA" "$FX/be/ops/tenant_good"
+t 'tenant_query_audit: missing path exits 2' 2 'no such file or directory' "$TA" "$FX/be/ops/nope" --tenant-tables orders
+PL="$BE/health-check-endpoint-designer/scripts/probe_config_lint.py"
+t 'probe_config_lint: no readiness probe' 1 'HCK001 [high] tests/fixtures/be/ops/k8s_probes_bad.yaml:21: container api: no readiness probe' "$PL" "$FX/be/ops/k8s_probes_bad.yaml"
+t 'probe_config_lint: dependency in liveness' 1 'HCK002 [high] tests/fixtures/be/ops/k8s_probes_bad.yaml:25: container api: liveness probe /health/db looks like a dependency check' "$PL" "$FX/be/ops/k8s_probes_bad.yaml"
+t 'probe_config_lint: shared endpoint' 1 'HCK003 [medium] tests/fixtures/be/ops/k8s_probes_bad.yaml:40: container worker: liveness and readiness both use /healthz' "$PL" "$FX/be/ops/k8s_probes_bad.yaml"
+t 'probe_config_lint: timeout over period' 1 'HCK004 [medium] tests/fixtures/be/ops/k8s_probes_bad.yaml:25: container api: liveness timeoutSeconds 5 >= periodSeconds 3' "$PL" "$FX/be/ops/k8s_probes_bad.yaml"
+t 'probe_config_lint: hair-trigger liveness' 1 'HCK005 [medium] tests/fixtures/be/ops/k8s_probes_bad.yaml:25: container api: liveness restarts after 6s (2 x 3s)' "$PL" "$FX/be/ops/k8s_probes_bad.yaml"
+t 'probe_config_lint: long delay without startup probe' 1 'HCK006 [medium] tests/fixtures/be/ops/k8s_probes_bad.yaml:25: container api: liveness initialDelaySeconds 60 without a startupProbe' "$PL" "$FX/be/ops/k8s_probes_bad.yaml"
+t 'probe_config_lint: no preStop' 1 'HCK008 [low] tests/fixtures/be/ops/k8s_probes_bad.yaml:21: container api: no preStop hook' "$PL" "$FX/be/ops/k8s_probes_bad.yaml"
+t 'probe_config_lint: container apps probes' 1 'HCK002 [high] tests/fixtures/be/ops/containerapp_probes.yaml:15: container api: liveness probe /health/dependencies' "$PL" "$FX/be/ops/containerapp_probes.yaml"
+t 'probe_config_lint: clean deployment' 0 '0 finding(s): 0 high, 0 medium, 0 low' "$PL" "$FX/be/ops/k8s_probes_good.yaml"
+t 'probe_config_lint: unparsable yaml exits 2' 2 "cannot parse 'bad line without colon'" "$PL" "$FX/be/ops/probes_broken.yaml"
+OC="$BE/opentelemetry-tracing-instrumenter/scripts/otel_collector_lint.py"
+t 'otel_collector_lint: undefined receiver' 1 'OTL001 [high] tests/fixtures/be/ops/otel_bad.yaml:36: pipeline logs references undefined receiver filelog' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: undefined extension' 1 'OTL001 [high] tests/fixtures/be/ops/otel_bad.yaml:29: service.extensions references undefined extension health_check' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: no batching' 1 'OTL002 [medium] tests/fixtures/be/ops/otel_bad.yaml:36: pipeline logs has no batch processor' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: memory_limiter order' 1 'OTL003 [medium] tests/fixtures/be/ops/otel_bad.yaml:32: pipeline traces: memory_limiter is not the first processor' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: unused receiver' 1 'OTL004 [low] tests/fixtures/be/ops/otel_bad.yaml:6: receiver prometheus is defined but not used' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: removed logging exporter' 1 'OTL005 [medium] tests/fixtures/be/ops/otel_bad.yaml:36: pipeline logs uses the removed logging exporter' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: insecure tls' 1 'OTL006 [medium] tests/fixtures/be/ops/otel_bad.yaml:21: exporter otlp/tempo sends to tempo.observability.example.com:4317 with tls insecure: true' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: no sampling' 1 'OTL007 [low] tests/fixtures/be/ops/otel_bad.yaml:32: pipeline traces keeps every trace' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: unredacted pii' 1 'OTL008 [medium] tests/fixtures/be/ops/otel_bad.yaml:32: pipeline traces does not delete/hash/redact http.request.header.authorization, http.request.header.cookie' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: totals' 1 '12 finding(s): 2 high, 8 medium, 2 low' "$OC" "$FX/be/ops/otel_bad.yaml"
+t 'otel_collector_lint: allow debug' 1 '11 finding(s): 2 high, 7 medium, 2 low' "$OC" "$FX/be/ops/otel_bad.yaml" --allow-debug
+t 'otel_collector_lint: clean config' 0 '0 finding(s): 0 high, 0 medium, 0 low' "$OC" "$FX/be/ops/otel_good.yaml"
+t 'otel_collector_lint: non-mapping exits 2' 2 'expected a YAML mapping at the top level' "$OC" "$FX/be/ops/otel_not_map.yaml"

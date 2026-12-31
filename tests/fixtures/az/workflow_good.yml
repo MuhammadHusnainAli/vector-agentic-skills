@@ -1,0 +1,66 @@
+name: Deploy Azure Functions
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-func-orders-prod
+  cancel-in-progress: false
+
+env:
+  AZURE_FUNCTIONAPP_NAME: func-orders-prod
+  AZURE_FUNCTIONAPP_PACKAGE_PATH: .
+  PYTHON_VERSION: '3.13'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+      - name: Test
+        run: python -m pytest -q
+      - name: Package
+        working-directory: ${{ env.AZURE_FUNCTIONAPP_PACKAGE_PATH }}
+        run: zip -r "$GITHUB_WORKSPACE/release.zip" . -x '.git/*' '.venv/*' 'tests/*' 'local.settings.json' '__pycache__/*'
+      - uses: actions/upload-artifact@v7
+        with:
+          name: function-app
+          path: release.zip
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: function-app
+      - name: Azure login (OIDC)
+        uses: azure/login@v3
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Deploy
+        uses: Azure/functions-action@v1
+        with:
+          app-name: ${{ env.AZURE_FUNCTIONAPP_NAME }}
+          package: release.zip
+          remote-build: true
+      - name: Smoke test
+        run: curl -fsS --retry 5 --retry-delay 10 "https://func-orders-prod.azurewebsites.net/api/health"

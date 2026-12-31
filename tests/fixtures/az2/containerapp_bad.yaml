@@ -1,0 +1,33 @@
+properties:
+  configuration:
+    activeRevisionsMode: Multiple
+    ingress:
+      external: true
+      targetPort: 80
+      allowInsecure: true
+    registries:
+      - server: acrorders.azurecr.io
+        username: acrorders
+        passwordSecretRef: acr-password
+    secrets:
+      - name: acr-password
+        value: placeholder
+  template:
+    containers:
+      - name: api
+        image: acrorders.azurecr.io/orders-api:latest
+        env:
+          - name: DATABASE_PASSWORD
+            value: hunter2
+          - name: STORAGE_CONN
+            value: "DefaultEndpointsProtocol=https;AccountName=st;AccountKey=abc=="
+          - name: KEY_VAULT_URL
+            value: https://kv.vault.azure.net
+      - name: sidecar
+        image: nginx
+        resources:
+          cpu: 0.25
+          memory: 0.5Gi
+    scale:
+      minReplicas: 0
+      maxReplicas: 1

@@ -1,0 +1,43 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: orders
+spec:
+  ports:
+    - port: 80
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders-api
+spec:
+  replicas: 3
+  template:
+    metadata:
+      labels:
+        app: orders
+    spec:
+      containers:
+        - name: api
+          image: ghcr.io/acme/orders:1.4.2
+          ports:
+            - containerPort: 8000
+          livenessProbe:
+            httpGet:
+              path: /health/db
+              port: 8000
+            initialDelaySeconds: 60
+            periodSeconds: 3
+            timeoutSeconds: 5
+            failureThreshold: 2
+        - name: worker
+          image: ghcr.io/acme/orders-worker:1.4.2
+          ports: [9000]
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 9000
+          livenessProbe:
+            httpGet:
+              path: /healthz   # same endpoint as readiness
+              port: 9000

@@ -1,0 +1,4 @@
+[project]
+name = "legacy"
+requires-python = ">=3.9"
+dependencies = ["fastapi-slim>=0.100", "python-jose", "passlib[bcrypt]"]

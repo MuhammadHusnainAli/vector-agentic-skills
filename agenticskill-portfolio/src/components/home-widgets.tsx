@@ -42,7 +42,7 @@ export function HeroSearch({ index }: { index: SearchEntry[] }) {
               go(results[active]?.name);
             }
           }}
-          placeholder="Search 299 skills by task"
+          placeholder={`Search ${index.length} skills by task`}
           autoComplete="off"
           role="combobox"
           aria-expanded={focused && results.length > 0}

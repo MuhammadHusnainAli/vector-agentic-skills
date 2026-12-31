@@ -1,0 +1,10 @@
+[
+  {"principalId": "11111111-aaaa-4bbb-8ccc-000000000001", "principalName": "id-orders-api", "principalType": "ServicePrincipal",
+   "roleDefinitionName": "Azure Service Bus Data Receiver",
+   "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-orders-prod/providers/Microsoft.ServiceBus/namespaces/sb-orders/queues/orders"},
+  {"principalId": "11111111-aaaa-4bbb-8ccc-000000000002", "principalName": "id-gh-orders", "principalType": "ServicePrincipal",
+   "roleDefinitionName": "Contributor",
+   "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-orders-prod"},
+  {"principalId": "11111111-aaaa-4bbb-8ccc-000000000003", "principalName": "sg-platform-admins", "principalType": "Group",
+   "roleDefinitionName": "Owner", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000"}
+]

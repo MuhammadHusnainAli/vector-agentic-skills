@@ -55,7 +55,9 @@ LT=skills/languages/language-teaching
 UI=skills/design/ui-design
 BE=skills/programming/backend-apis
 AR=skills/programming/software-architecture
-export FX SQL XL PY RS ML QM LT UI BE AR
+FA=skills/programming/fastapi
+AZ=skills/cloud/azure
+export FX SQL XL PY RS ML QM LT UI BE AR FA AZ
 
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT

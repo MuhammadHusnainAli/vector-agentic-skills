@@ -1,0 +1,14 @@
+[
+  {"principalId": "22222222-aaaa-4bbb-8ccc-000000000001", "principalName": "sp-legacy-deploy", "principalType": "ServicePrincipal",
+   "roleDefinitionName": "Owner", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000"},
+  {"principalId": "22222222-aaaa-4bbb-8ccc-000000000002", "principalName": "sp-iac", "principalType": "ServicePrincipal",
+   "roleDefinitionName": "User Access Administrator", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-orders-prod"},
+  {"principalId": "22222222-aaaa-4bbb-8ccc-000000000003", "principalName": "func-orders", "principalType": "ServicePrincipal",
+   "roleDefinitionName": "Contributor", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000"},
+  {"principalId": "22222222-aaaa-4bbb-8ccc-000000000004", "principalName": "dev@contoso.com", "principalType": "User",
+   "roleDefinitionName": "Contributor", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/"},
+  {"principalId": "22222222-aaaa-4bbb-8ccc-000000000005", "principalName": "", "principalType": "Unknown",
+   "roleDefinitionName": "Reader", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-old"},
+  {"principalId": "22222222-aaaa-4bbb-8ccc-000000000006", "principalName": "id-orders-api", "principalType": "ServicePrincipal",
+   "roleDefinitionName": "Storage Blob Data Contributor", "scope": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-orders-prod"}
+]

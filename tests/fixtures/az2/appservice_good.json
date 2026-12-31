@@ -1,0 +1,19 @@
+{
+  "sku": "P0v3",
+  "site": {"name": "orders-api", "httpsOnly": true, "kind": "app,linux"},
+  "config": {
+    "linuxFxVersion": "PYTHON|3.13",
+    "appCommandLine": "gunicorn -w 2 -k uvicorn.workers.UvicornWorker -b 0.0.0.0:8000 app.main:app",
+    "minTlsVersion": "1.2",
+    "ftpsState": "Disabled",
+    "alwaysOn": true,
+    "healthCheckPath": "/health/ready",
+    "remoteDebuggingEnabled": false
+  },
+  "appSettings": [
+    {"name": "SCM_DO_BUILD_DURING_DEPLOYMENT", "value": "true", "slotSetting": false},
+    {"name": "DB_PASSWORD", "value": "@Microsoft.KeyVault(SecretUri=https://kv.vault.azure.net/secrets/db-password)", "slotSetting": false},
+    {"name": "APPLICATIONINSIGHTS_CONNECTION_STRING", "value": "InstrumentationKey=00000000-0000-0000-0000-000000000000;IngestionEndpoint=https://westeurope-5.in.applicationinsights.azure.com/", "slotSetting": false},
+    {"name": "KEY_VAULT_URL", "value": "https://kv.vault.azure.net", "slotSetting": false}
+  ]
+}

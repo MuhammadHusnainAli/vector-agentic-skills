@@ -1,0 +1,11 @@
+{
+  "title": "FastAPI",
+  "description": "Build, design, modernise and ship FastAPI services on the current release (0.170, Pydantic 2.14, Starlette 1.x): project layout with the FastAPI CLI, API design with parameter models and typed responses, upgrading legacy code, dependency injection with lifespan scopes and concurrency limits, security, SQLModel and SQLAlchemy data access, MCP servers with app.mcp() and FastMCP or the official MCP SDK, SSE and JSON Lines streaming and WebSockets, testing, performance tuning, deployment and native OpenTelemetry.",
+  "order": 5,
+  "groups": [
+    {"title": "Build and design", "skills": ["fastapi-project-scaffolder", "fastapi-api-designer", "fastapi-dependency-injection-designer", "fastapi-database-integrator"]},
+    {"title": "Improve existing code", "skills": ["fastapi-code-enhancer", "fastapi-security-hardener", "fastapi-performance-tuner", "fastapi-testing-strategist"]},
+    {"title": "AI, streaming and realtime", "skills": ["fastapi-mcp-server-builder", "fastapi-streaming-realtime-builder"]},
+    {"title": "Ship and operate", "skills": ["fastapi-deployment-observability"]}
+  ]
+}

@@ -2,13 +2,13 @@
   "name": "vector-agentic-skills",
   "repository": "https://github.com/MuhammadHusnainAli/vector-agentic-skills",
   "site": "https://agenticskills.vector-ai-lab.com",
-  "skill_count": 299,
+  "skill_count": 324,
   "categories": [
     {
       "name": "programming",
       "title": "Programming",
       "description": "Skills for writing, reviewing, debugging and optimising code and queries, grouped by language and tool.",
-      "skill_count": 128,
+      "skill_count": 143,
       "subcategories": [
         {
           "name": "sql",
@@ -71,9 +71,9 @@
         {
           "name": "backend-apis",
           "title": "Backend & API Development",
-          "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows.",
+          "description": "Design and build backends that hold up at very high scale: REST endpoints and OpenAPI specs with capacity planning to a million requests per second, versioning, pagination, errors, GraphQL and gRPC schemas and evolution, JWT, OAuth2/OIDC, cookies, RBAC, API keys and passkeys, Kafka, RabbitMQ, job queues, Celery, outbox and idempotency, Redis caching and connection pools, resilient third-party integrations, webhooks and Stripe, WebSockets and SSE, and serverless functions and workflows, plus file uploads, multi-tenant isolation, health checks and OpenTelemetry tracing.",
           "plugin": "backend-apis-skills",
-          "skill_count": 47,
+          "skill_count": 51,
           "skills": [
             "rest-api-endpoint-designer",
             "openapi-spec-writer",
@@ -82,6 +82,7 @@
             "http-status-code-advisor",
             "api-error-response-designer",
             "rest-api-naming-reviewer",
+            "file-upload-api-designer",
             "graphql-schema-designer",
             "graphql-resolver-writer",
             "graphql-dataloader-n-plus-one-fixer",
@@ -94,6 +95,7 @@
             "rbac-permission-model-designer",
             "api-key-management-designer",
             "passkey-webauthn-implementer",
+            "multi-tenant-api-designer",
             "kafka-producer-consumer-writer",
             "rabbitmq-queue-topology-designer",
             "background-job-queue-designer",
@@ -121,7 +123,9 @@
             "serverless-cold-start-optimizer",
             "azure-functions-trigger-writer",
             "serverless-framework-config-writer",
-            "step-functions-workflow-designer"
+            "step-functions-workflow-designer",
+            "health-check-endpoint-designer",
+            "opentelemetry-tracing-instrumenter"
           ],
           "groups": [
             {
@@ -133,7 +137,8 @@
                 "api-pagination-designer",
                 "http-status-code-advisor",
                 "api-error-response-designer",
-                "rest-api-naming-reviewer"
+                "rest-api-naming-reviewer",
+                "file-upload-api-designer"
               ]
             },
             {
@@ -155,7 +160,8 @@
                 "session-cookie-security-configurator",
                 "rbac-permission-model-designer",
                 "api-key-management-designer",
-                "passkey-webauthn-implementer"
+                "passkey-webauthn-implementer",
+                "multi-tenant-api-designer"
               ]
             },
             {
@@ -209,6 +215,66 @@
                 "azure-functions-trigger-writer",
                 "serverless-framework-config-writer",
                 "step-functions-workflow-designer"
+              ]
+            },
+            {
+              "title": "Observability and operations",
+              "skills": [
+                "health-check-endpoint-designer",
+                "opentelemetry-tracing-instrumenter"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fastapi",
+          "title": "FastAPI",
+          "description": "Build, design, modernise and ship FastAPI services on the current release (0.170, Pydantic 2.14, Starlette 1.x): project layout with the FastAPI CLI, API design with parameter models and typed responses, upgrading legacy code, dependency injection with lifespan scopes and concurrency limits, security, SQLModel and SQLAlchemy data access, MCP servers with app.mcp() and FastMCP or the official MCP SDK, SSE and JSON Lines streaming and WebSockets, testing, performance tuning, deployment and native OpenTelemetry.",
+          "plugin": "fastapi-skills",
+          "skill_count": 11,
+          "skills": [
+            "fastapi-project-scaffolder",
+            "fastapi-api-designer",
+            "fastapi-dependency-injection-designer",
+            "fastapi-database-integrator",
+            "fastapi-code-enhancer",
+            "fastapi-security-hardener",
+            "fastapi-performance-tuner",
+            "fastapi-testing-strategist",
+            "fastapi-mcp-server-builder",
+            "fastapi-streaming-realtime-builder",
+            "fastapi-deployment-observability"
+          ],
+          "groups": [
+            {
+              "title": "Build and design",
+              "skills": [
+                "fastapi-project-scaffolder",
+                "fastapi-api-designer",
+                "fastapi-dependency-injection-designer",
+                "fastapi-database-integrator"
+              ]
+            },
+            {
+              "title": "Improve existing code",
+              "skills": [
+                "fastapi-code-enhancer",
+                "fastapi-security-hardener",
+                "fastapi-performance-tuner",
+                "fastapi-testing-strategist"
+              ]
+            },
+            {
+              "title": "AI, streaming and realtime",
+              "skills": [
+                "fastapi-mcp-server-builder",
+                "fastapi-streaming-realtime-builder"
+              ]
+            },
+            {
+              "title": "Ship and operate",
+              "skills": [
+                "fastapi-deployment-observability"
               ]
             }
           ]
@@ -360,6 +426,65 @@
                 "use-case-diagram-builder",
                 "feature-spec-to-tasks-breakdown-planner",
                 "technical-spike-planner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cloud",
+      "title": "Cloud",
+      "description": "Skills for building, deploying and running workloads on public cloud platforms: choosing services, local development, CLI and CI/CD deployments, infrastructure as code, identity, networking and observability.",
+      "skill_count": 10,
+      "subcategories": [
+        {
+          "name": "azure",
+          "title": "Microsoft Azure",
+          "description": "Build, deploy and run workloads on Microsoft Azure: a master skill that picks the right service and tool, the az CLI, azd, PowerShell and portal, Azure Functions development with the Python v2 model and Flex Consumption, Function App deployment from the CLI and from GitHub Actions or Azure Pipelines with OIDC, Container Apps, App Service, Bicep infrastructure as code, managed identity, RBAC and Key Vault, and Azure Monitor with Application Insights and KQL.",
+          "plugin": "azure-skills",
+          "skill_count": 10,
+          "skills": [
+            "azure-cloud-master",
+            "azure-cli-tooling-guide",
+            "azure-functions-app-developer",
+            "azure-functions-cli-deployment",
+            "azure-functions-cicd-pipeline",
+            "azure-container-apps-deployer",
+            "azure-app-service-deployer",
+            "azure-bicep-iac-writer",
+            "azure-identity-rbac-designer",
+            "azure-monitor-observability"
+          ],
+          "groups": [
+            {
+              "title": "Start here",
+              "skills": [
+                "azure-cloud-master",
+                "azure-cli-tooling-guide"
+              ]
+            },
+            {
+              "title": "Azure Functions",
+              "skills": [
+                "azure-functions-app-developer",
+                "azure-functions-cli-deployment",
+                "azure-functions-cicd-pipeline"
+              ]
+            },
+            {
+              "title": "Containers and web apps",
+              "skills": [
+                "azure-container-apps-deployer",
+                "azure-app-service-deployer"
+              ]
+            },
+            {
+              "title": "Infrastructure, identity and operations",
+              "skills": [
+                "azure-bicep-iac-writer",
+                "azure-identity-rbac-designer",
+                "azure-monitor-observability"
               ]
             }
           ]
@@ -2402,6 +2527,288 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/xgboost-lightgbm-tuner.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/ai-ml/classical-ml/xgboost-lightgbm-tuner",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill xgboost-lightgbm-tuner"
+    },
+    {
+      "name": "azure-app-service-deployer",
+      "title": "Azure App Service Deployer",
+      "description": "Deploy Python web apps, FastAPI first, to Azure App Service on Linux and run them safely: plans and SKUs (B1, S1, P0v3/P1v3, P0v4/P1v4), runtime stacks, the startup command (gunicorn with uvicorn workers, or auto-detection on Python 3.14), Oryx builds with SCM_DO_BUILD_DURING_DEPLOYMENT, and every deployment route: az webapp up, ZIP deploy with az webapp deploy, GitHub Actions with azure/webapps-deploy@v3 over OIDC, Azure Pipelines AzureWebApp@1, and custom containers from ACR pulled with managed identity. Covers deployment slots and swaps with slot settings, Health check, Always On, scale-out and autoscale, app settings with Key Vault references, managed identity, VNet integration, logging and Application Insights, custom domains and TLS, and disabling basic-auth publishing. Checks an exported site config for HTTPS-only off, old TLS, FTP, missing health check, a missing or --reload startup command, and plain-text secrets. Use when deploying or hardening a Python app on App Service.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-app-service-deployer",
+      "files": [
+        "SKILL.md",
+        "references/deploy-and-slots.md",
+        "references/operations-and-troubleshooting.md",
+        "scripts/appservice_config_check.py"
+      ],
+      "references": [
+        "references/deploy-and-slots.md",
+        "references/operations-and-troubleshooting.md"
+      ],
+      "scripts": [
+        "scripts/appservice_config_check.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-app-service-deployer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-app-service-deployer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-app-service-deployer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-app-service-deployer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-app-service-deployer"
+    },
+    {
+      "name": "azure-bicep-iac-writer",
+      "title": "Azure Bicep IaC Writer",
+      "description": "Write and review Bicep infrastructure as code for Azure application stacks: project layout, Azure Verified Modules from br/public:avm, parameters with @secure(), @allowed and @description, user-defined types, existing resources, loops and conditions, outputs that never leak secrets, Function Apps on Flex Consumption (functionAppConfig with deployment storage, scaleAndConcurrency and runtime), Container Apps, App Service, Key Vault, Storage and Application Insights with identity-based connections, role assignments with deterministic guid() names, what-if previews, deployment stacks with deny settings, bicepconfig.json linter rules, azd's infra/ folder, CI deployment and Terraform equivalents. Lints Bicep for secret parameters without @secure(), listKeys in outputs, hardcoded locations and subscription IDs, TLS 1.0/1.1, public blob access, account-key connection strings, stale API versions and role assignment names without guid(). Use when writing, reviewing or deploying Bicep.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-bicep-iac-writer",
+      "files": [
+        "SKILL.md",
+        "references/deploy-and-ci.md",
+        "references/templates.md",
+        "scripts/bicep_lint.py"
+      ],
+      "references": [
+        "references/deploy-and-ci.md",
+        "references/templates.md"
+      ],
+      "scripts": [
+        "scripts/bicep_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-bicep-iac-writer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-bicep-iac-writer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-bicep-iac-writer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-bicep-iac-writer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-bicep-iac-writer"
+    },
+    {
+      "name": "azure-cli-tooling-guide",
+      "title": "Azure CLI and Tooling Guide",
+      "description": "Install, authenticate and script the Azure command-line tools correctly: Azure CLI (az) with every login method (browser, device code, service principal with certificate, managed identity, OIDC federated token in CI), subscriptions and defaults, --output and JMESPath --query, extensions, az bicep, az rest and idempotent scripts; bash vs PowerShell quoting on Windows; Azure PowerShell (Az module) equivalents; Azure Developer CLI (azd init/up/provision/deploy/down, environments, azure.yaml, pipeline config); and Azure Functions Core Tools (func) install and commands. Lints .sh and .ps1 scripts for inline secrets, password logins, missing strict mode, unpinned subscriptions, unquoted variables, jq where --query fits and legacy flags like --consumption-plan-location. Use when writing or reviewing az/azd/func/PowerShell commands or scripts, setting up a workstation or CI runner for Azure, or when Azure CLI commands fail because of login, subscription, quoting or output parsing.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-cli-tooling-guide",
+      "files": [
+        "SKILL.md",
+        "references/az-cli-reference.md",
+        "references/azd-func-and-powershell.md",
+        "references/script-templates.md",
+        "scripts/az_script_lint.py"
+      ],
+      "references": [
+        "references/az-cli-reference.md",
+        "references/azd-func-and-powershell.md",
+        "references/script-templates.md"
+      ],
+      "scripts": [
+        "scripts/az_script_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-cli-tooling-guide/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-cli-tooling-guide/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-cli-tooling-guide.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-cli-tooling-guide",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-cli-tooling-guide"
+    },
+    {
+      "name": "azure-cloud-master",
+      "title": "Azure Cloud Master",
+      "description": "Master entry point for any Microsoft Azure task: picks the right way to work (portal, az CLI, Azure PowerShell, azd, Bicep/ARM, Terraform, SDKs with DefaultAzureCredential, REST, VS Code, Cloud Shell, GitHub Actions or Azure Pipelines), the right compute (Functions Flex Consumption, Premium, Dedicated, Container Apps, App Service, AKS, VMs, Static Web Apps), data store (Azure SQL, PostgreSQL Flexible Server, Cosmos DB, Storage, Redis) and messaging service (Service Bus, Event Grid, Event Hubs, Storage Queues), and applies the baseline every workload needs: resource hierarchy, naming and tagging, managed identity and RBAC, Key Vault, private networking, monitoring, cost control, Well-Architected and landing-zone guidance. Routes to the specialised Azure, FastAPI and backend skills and ships a service picker script. Use when starting an Azure project, choosing an Azure service or tool, reviewing an Azure architecture, or when the request mentions Azure without naming a specific service.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-cloud-master",
+      "files": [
+        "SKILL.md",
+        "references/baseline-and-governance.md",
+        "references/service-selection.md",
+        "references/tools-and-ways-of-working.md",
+        "scripts/azure_service_picker.py"
+      ],
+      "references": [
+        "references/baseline-and-governance.md",
+        "references/service-selection.md",
+        "references/tools-and-ways-of-working.md"
+      ],
+      "scripts": [
+        "scripts/azure_service_picker.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-cloud-master/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-cloud-master/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-cloud-master.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-cloud-master",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-cloud-master"
+    },
+    {
+      "name": "azure-container-apps-deployer",
+      "title": "Azure Container Apps Deployer",
+      "description": "Deploy containerized APIs such as FastAPI services and remote MCP servers to Azure Container Apps the way they hold up in production: environments and workload profiles (Consumption, Dedicated, Flexible), Azure Container Registry pulls with managed identity instead of the admin user, the five deployment routes (az containerapp up, az containerapp create/update, YAML with --yaml, Bicep, azd), ingress (external or internal, target port, transport, session affinity for stateful MCP), revisions (single, multiple, labels, traffic splitting, blue-green), scale rules (HTTP concurrency, KEDA queues, min replicas 0 or 1), secrets with Key Vault references, health probes, jobs, VNet, custom domains, logs, and CI/CD with azure/container-apps-deploy-action or AzureContainerApps@1 over OIDC. Lints Container App YAML for missing probes, plain-text secrets, admin registry credentials, :latest tags and port mismatches. Use when deploying, scaling, securing or debugging an app on Azure Container Apps.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-container-apps-deployer",
+      "files": [
+        "SKILL.md",
+        "references/cicd-and-operations.md",
+        "references/deploy-commands.md",
+        "scripts/containerapp_yaml_lint.py"
+      ],
+      "references": [
+        "references/cicd-and-operations.md",
+        "references/deploy-commands.md"
+      ],
+      "scripts": [
+        "scripts/containerapp_yaml_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-container-apps-deployer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-container-apps-deployer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-container-apps-deployer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-container-apps-deployer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-container-apps-deployer"
+    },
+    {
+      "name": "azure-functions-app-developer",
+      "title": "Azure Functions App Developer",
+      "description": "Develop Python Azure Function Apps end to end with the v2 programming model: prerequisites (Python 3.11-3.14, Core Tools 4.x, Azurite, VS Code extension), func init/new/start, function_app.py decorators and blueprints, HTTP, timer, queue, Service Bus, Event Hubs, Event Grid blob and Cosmos DB triggers with input/output bindings, host.json with extension bundle [4.0.0, 5.0.0), local.settings.json hygiene, identity-based connections (__fullyQualifiedNamespace, __accountName, __serviceUri), Key Vault references, FastAPI via AsgiFunctionApp, Durable Functions, unit tests with build().get_user_function(), and choosing Flex Consumption, Premium, Dedicated or Container Apps hosting. Lints function_app.py and blueprints (anonymous routes, unregistered blueprints, duplicates, blocking calls in async code, secret literals, run_on_startup timers, mixed v1/v2) and checks host.json/local.settings.json. Use when creating, structuring, debugging or reviewing a Python Azure Functions project before deployment.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-functions-app-developer",
+      "files": [
+        "SKILL.md",
+        "references/configuration-and-identity.md",
+        "references/local-dev-and-testing.md",
+        "references/triggers-and-bindings.md",
+        "scripts/function_app_lint.py",
+        "scripts/host_json_check.py"
+      ],
+      "references": [
+        "references/configuration-and-identity.md",
+        "references/local-dev-and-testing.md",
+        "references/triggers-and-bindings.md"
+      ],
+      "scripts": [
+        "scripts/function_app_lint.py",
+        "scripts/host_json_check.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-functions-app-developer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-functions-app-developer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-functions-app-developer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-functions-app-developer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-functions-app-developer"
+    },
+    {
+      "name": "azure-functions-cicd-pipeline",
+      "title": "Azure Functions CI/CD Pipeline",
+      "description": "Build CI/CD pipelines that test, package and deploy Python Azure Function Apps: GitHub Actions with azure/login@v3 OIDC (federated credential on a user-assigned managed identity or app registration, id-token: write) and Azure/functions-action@v1 (remote-build for Flex Consumption, scm-do-build/oryx and slot-name for Premium/Dedicated), Azure Pipelines with AzureFunctionApp@2 (isFlexConsumption), workload identity federation service connections, deployment jobs bound to environments with approvals, build-once promote-many across dev/test/prod, smoke tests, slot swaps, rollback, and infrastructure deployment with Bicep or azd pipeline config. Generates complete workflow YAML and lints existing pipelines for publish profiles, missing OIDC permissions, outdated actions, Flex-incompatible settings, legacy tasks, missing tests and environments, echoed secrets and Python version drift. Use when automating Function App deployments from GitHub or Azure DevOps, or reviewing a pipeline that deploys one.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-functions-cicd-pipeline",
+      "files": [
+        "SKILL.md",
+        "references/azure-pipelines.md",
+        "references/github-actions.md",
+        "references/identity-and-environments.md",
+        "scripts/functions_workflow_lint.py",
+        "scripts/gen_functions_workflow.py"
+      ],
+      "references": [
+        "references/azure-pipelines.md",
+        "references/github-actions.md",
+        "references/identity-and-environments.md"
+      ],
+      "scripts": [
+        "scripts/functions_workflow_lint.py",
+        "scripts/gen_functions_workflow.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-functions-cicd-pipeline/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-functions-cicd-pipeline/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-functions-cicd-pipeline.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-functions-cicd-pipeline",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-functions-cicd-pipeline"
+    },
+    {
+      "name": "azure-functions-cli-deployment",
+      "title": "Azure Functions CLI Deployment",
+      "description": "Provision and deploy Python Azure Function Apps from the command line: Flex Consumption with az functionapp create --flexconsumption-location, instance memory, always-ready instances, identity-based deployment storage and AzureWebJobsStorage, RBAC role assignments, Application Insights with Entra auth, then code deployment with func azure functionapp publish (remote build), az functionapp deployment source config-zip, or azd up/deploy; PowerShell equivalents, Premium/Dedicated deployment slots with swap, Functions on Azure Container Apps (func azurecontainerapps deploy), verification, rollback, and troubleshooting of failed deployments. Generates an idempotent bash or PowerShell provision-and-deploy script and validates resource names. Use when deploying a Function App manually or from scripts, creating its Azure resources with the CLI, or fixing a deployment that failed or shows no functions.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-functions-cli-deployment",
+      "files": [
+        "SKILL.md",
+        "references/provision-and-deploy.md",
+        "references/slots-containers-rollback.md",
+        "scripts/gen_functions_deploy.py"
+      ],
+      "references": [
+        "references/provision-and-deploy.md",
+        "references/slots-containers-rollback.md"
+      ],
+      "scripts": [
+        "scripts/gen_functions_deploy.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-functions-cli-deployment/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-functions-cli-deployment/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-functions-cli-deployment.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-functions-cli-deployment",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-functions-cli-deployment"
+    },
+    {
+      "name": "azure-identity-rbac-designer",
+      "title": "Azure Identity and RBAC Designer",
+      "description": "Design identity-first access on Azure so applications and pipelines run without secrets: Microsoft Entra ID concepts, system- and user-assigned managed identities and when each fits, DefaultAzureCredential and ManagedIdentityCredential in Python, workload identity federation for GitHub Actions, Azure DevOps and AKS, the RBAC model (scopes, inheritance, deny assignments), least-privilege built-in data-plane roles for Storage, Service Bus, Event Hubs, Key Vault, Cosmos DB, ACR, App Configuration, Azure OpenAI and Monitor, Key Vault in RBAC mode with references and rotation, PIM, ABAC conditions, Entra authentication for Azure SQL and PostgreSQL, and switching off shared keys and SAS. Prints the least-privilege role and exact az role assignment command for a need, and audits role-assignment exports for Owner, Contributor and User Access Administrator on service principals or at subscription scope. Use when designing or reviewing access for Azure workloads.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-identity-rbac-designer",
+      "files": [
+        "SKILL.md",
+        "references/federation-and-governance.md",
+        "references/roles-reference.md",
+        "scripts/role_finder.py"
+      ],
+      "references": [
+        "references/federation-and-governance.md",
+        "references/roles-reference.md"
+      ],
+      "scripts": [
+        "scripts/role_finder.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-identity-rbac-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-identity-rbac-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-identity-rbac-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-identity-rbac-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-identity-rbac-designer"
+    },
+    {
+      "name": "azure-monitor-observability",
+      "title": "Azure Monitor Observability",
+      "description": "Monitor Azure workloads end to end with Azure Monitor: workspace-based Application Insights and Log Analytics, the Azure Monitor OpenTelemetry Distro for Python (configure_azure_monitor, APPLICATIONINSIGHTS_CONNECTION_STRING, Entra ID authenticated ingestion), FastAPI's native OpenTelemetry without double instrumentation, Azure Functions telemetry (host.json sampling, OpenTelemetry mode), Container Apps and App Service logs, KQL for requests, dependencies, exceptions and traces in both classic and workspace table names, alerts with action groups, workbooks, availability tests, distributed tracing across services, SLO burn-rate alerts, and cost controls (sampling, daily caps, retention, Basic logs). Ships a KQL generator for error rate, latency percentiles, top exceptions, slow dependencies, failures by operation, Functions cold starts, availability and end-to-end transaction lookups. Use when adding monitoring to an Azure app, writing KQL, setting up alerts or dashboards, or cutting Application Insights cost.",
+      "category": "cloud",
+      "subcategory": "azure",
+      "version": "1.0.0",
+      "path": "skills/cloud/azure/azure-monitor-observability",
+      "files": [
+        "SKILL.md",
+        "references/kql-and-alerts.md",
+        "references/setup-by-platform.md",
+        "scripts/kql_builder.py"
+      ],
+      "references": [
+        "references/kql-and-alerts.md",
+        "references/setup-by-platform.md"
+      ],
+      "scripts": [
+        "scripts/kql_builder.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/azure-monitor-observability/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/cloud/azure/azure-monitor-observability/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/azure-monitor-observability.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/cloud/azure/azure-monitor-observability",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill azure-monitor-observability"
     },
     {
       "name": "accessibility-annotation-writer",
@@ -6114,6 +6521,33 @@
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill database-connection-pool-tuner"
     },
     {
+      "name": "file-upload-api-designer",
+      "title": "File Upload API Designer",
+      "description": "Design file upload APIs that scale and stay safe: direct-to-storage uploads with S3 presigned PUT/POST, Azure Blob user-delegation SAS and GCS signed URLs instead of streaming bytes through the app, upload sessions (create, upload parts, complete) with idempotency, S3 multipart (5 MiB-5 GiB parts, 10,000 parts, 48.8 TiB objects), Azure block blobs (4000 MiB blocks, 50,000 blocks) and GCS resumable uploads or tus, checksums (Content-MD5, x-amz-checksum-sha256, CRC64), size and type limits at the proxy, app (FastAPI max_body_size and form_limits) and signature, content sniffing, malware scanning with a quarantine bucket, event-driven image and document processing, download URLs and CDN, lifecycle cleanup of abandoned multipart uploads, and filename and path-traversal safety. Ships upload_part_plan.py, which picks a valid part or block size, counts parts and estimates upload time per provider. Use when adding uploads, large-file or resumable uploads, presigned URLs or SAS tokens, or reviewing an upload endpoint.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/file-upload-api-designer",
+      "files": [
+        "SKILL.md",
+        "references/upload-flows.md",
+        "references/verification-and-processing.md",
+        "scripts/upload_part_plan.py"
+      ],
+      "references": [
+        "references/upload-flows.md",
+        "references/verification-and-processing.md"
+      ],
+      "scripts": [
+        "scripts/upload_part_plan.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/file-upload-api-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/file-upload-api-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/file-upload-api-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/file-upload-api-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill file-upload-api-designer"
+    },
+    {
       "name": "graphql-dataloader-n-plus-one-fixer",
       "title": "GraphQL DataLoader N+1 Fixer",
       "description": "Find and fix N+1 query problems in GraphQL (and ORM-backed REST) APIs with DataLoader-style batching: how N+1 arises from per-field resolvers, detecting it (query counts per operation, tracing spans, SQL logs, tests that assert query counts), writing batch functions that return results in key order with nulls for misses, one-to-many and many-to-many loaders, loaders with arguments (pagination per parent, filters) via composite keys, per-request caching versus shared caches, priming loaders, max batch size, batching across services (batch endpoints, gRPC batch RPCs, federation entity resolution), and language-specific implementations (dataloader for JavaScript, strawberry and aiodataloader for Python, dataloadgen for Go, java-dataloader, GreenDonut for .NET). Reviews code for per-item queries in resolvers, loaders created globally, batch functions returning misaligned results and unbounded batches. Use when GraphQL queries are slow, database query counts explode on lists, or when adding relationship fields.",
@@ -6242,6 +6676,33 @@
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill grpc-service-scaffolder"
     },
     {
+      "name": "health-check-endpoint-designer",
+      "title": "Health Check Endpoint Designer",
+      "description": "Design health check endpoints and probe settings that keep traffic on healthy instances without turning a dependency outage into a restart storm: liveness vs readiness vs startup semantics (never dependencies in liveness), /livez and /readyz conventions, the IETF health check format (application/health+json, pass/warn/fail), dependency checks with timeouts, caching and degraded mode, graceful shutdown (fail readiness, preStop delay, drain, SIGTERM), and probe settings for Kubernetes, Azure Container Apps, App Service, AWS ALB and ECS, with FastAPI, Express, Go and Spring Boot examples. Ships probe_config_lint.py, which reviews Kubernetes and Container Apps YAML for missing readiness probes, dependency checks in liveness, shared endpoints, overlapping timeouts, hair-trigger restarts and missing startup probes. Use when adding health endpoints, configuring probes, debugging restart loops or 502s during deploys, or reviewing shutdown.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/health-check-endpoint-designer",
+      "files": [
+        "SKILL.md",
+        "references/endpoint-implementations.md",
+        "references/platform-probes.md",
+        "scripts/probe_config_lint.py"
+      ],
+      "references": [
+        "references/endpoint-implementations.md",
+        "references/platform-probes.md"
+      ],
+      "scripts": [
+        "scripts/probe_config_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/health-check-endpoint-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/health-check-endpoint-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/health-check-endpoint-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/health-check-endpoint-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill health-check-endpoint-designer"
+    },
+    {
       "name": "http-status-code-advisor",
       "title": "HTTP Status Code Advisor",
       "description": "Pick the correct HTTP status code for every API outcome according to RFC 9110 and related RFCs, and use status codes as the contract that clients, retries, caches, load balancers and SLOs depend on: 200/201/202/204 for success, 304 and conditional requests, redirects, 400 vs 422 for invalid input, 401 vs 403 vs 404 (and hiding existence), 405, 406, 409 vs 412 for conflicts, 410 for sunset resources, 413, 415, 428, 429 with Retry-After, 500 vs 502 vs 503 vs 504, which codes clients may retry, which are cacheable, and how codes feed error budgets and alerting. Reviews APIs for 200-with-error-body, 500 for client mistakes, 404 vs 403 leaks, wrong retry signals and codes that break caching. Use when designing responses, reviewing an API's error handling or debugging client retry behaviour.",
@@ -6368,6 +6829,33 @@
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill long-polling-to-websocket-migrator"
     },
     {
+      "name": "multi-tenant-api-designer",
+      "title": "Multi-Tenant API Designer",
+      "description": "Design multi-tenant SaaS backends where one tenant never sees another's data: pool (shared schema with tenant_id), bridge (schema per tenant) and silo (database or deployment per tenant) models, tenant resolution from a signed token claim, isolation in depth with PostgreSQL row-level security (SET LOCAL app.tenant_id, FORCE ROW LEVEL SECURITY), ORM global filters and repository guards, tenant-scoped keys and constraints, noisy-neighbour controls (per-tenant limits, quotas, fair queues), per-tenant keys and data residency, migrations across tenants, onboarding, offboarding and verified deletion, tenant-namespaced caches, jobs and events, per-tenant observability, and cross-tenant leak tests. Ships tenant_query_audit.py, which finds SQL on tenant tables without a tenant predicate, tenant IDs interpolated into SQL and tables missing RLS policies. Use when building SaaS or B2B APIs, adding organisations or workspaces, or reviewing tenant isolation.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/multi-tenant-api-designer",
+      "files": [
+        "SKILL.md",
+        "references/isolation-patterns.md",
+        "references/tenant-operations.md",
+        "scripts/tenant_query_audit.py"
+      ],
+      "references": [
+        "references/isolation-patterns.md",
+        "references/tenant-operations.md"
+      ],
+      "scripts": [
+        "scripts/tenant_query_audit.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/multi-tenant-api-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/multi-tenant-api-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/multi-tenant-api-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/multi-tenant-api-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill multi-tenant-api-designer"
+    },
+    {
       "name": "oauth2-oidc-integration-guide",
       "title": "OAuth2 / OIDC Integration Guide",
       "description": "Integrate OAuth 2.x and OpenID Connect correctly, following the OAuth 2.0 Security Best Current Practice (RFC 9700) and OAuth 2.1: choosing the flow per client (authorization code with PKCE for web, mobile and SPAs via a backend-for-frontend, client credentials for services, device authorization for TVs and CLIs, token exchange for delegation), why implicit and password grants are out, state, nonce and exact redirect URI matching, ID token vs access token, discovery and JWKS, scopes and consent design, refresh token rotation, logout (RP-initiated, back-channel), Pushed Authorization Requests, DPoP and mTLS sender-constrained tokens, multi-tenant and B2B setups, and provider specifics (Auth0, Okta, Entra ID, Cognito, Keycloak, Google). Reviews integrations for missing PKCE or state, leaked tokens, wildcard redirects and unvalidated audiences. Use when adding login, SSO, API authorization or machine-to-machine auth with an identity provider.",
@@ -6419,6 +6907,33 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/openapi-spec-writer.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/openapi-spec-writer",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill openapi-spec-writer"
+    },
+    {
+      "name": "opentelemetry-tracing-instrumenter",
+      "title": "OpenTelemetry Tracing Instrumenter",
+      "description": "Instrument backends with OpenTelemetry so a slow or failing request can be followed across services: traces, metrics and logs with resource attributes and stable semantic conventions (http.request.method, http.route, http.response.status_code, db.system.name), SDK and auto-instrumentation for Python (including FastAPI's native OpenTelemetry), Node.js, Go and Java, W3C traceparent and baggage propagation, context through queues and batches with span links, head and tail sampling, the Collector pipeline (memory_limiter, batch, redaction, tail_sampling) as agent or gateway, export to Azure Monitor, Tempo, Jaeger or vendors, log-trace correlation, and cardinality, PII and cost rules. Ships otel_collector_lint.py, which reviews Collector configs for undefined or unused components, missing batching and memory limits, debug exporters, insecure TLS, missing sampling and unredacted sensitive attributes. Use when adding tracing, debugging broken traces, setting up a Collector or cutting telemetry cost.",
+      "category": "programming",
+      "subcategory": "backend-apis",
+      "version": "1.0.0",
+      "path": "skills/programming/backend-apis/opentelemetry-tracing-instrumenter",
+      "files": [
+        "SKILL.md",
+        "references/collector-and-sampling.md",
+        "references/sdk-setup.md",
+        "scripts/otel_collector_lint.py"
+      ],
+      "references": [
+        "references/collector-and-sampling.md",
+        "references/sdk-setup.md"
+      ],
+      "scripts": [
+        "scripts/otel_collector_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/opentelemetry-tracing-instrumenter/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/backend-apis/opentelemetry-tracing-instrumenter/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/opentelemetry-tracing-instrumenter.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/opentelemetry-tracing-instrumenter",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill opentelemetry-tracing-instrumenter"
     },
     {
       "name": "orm-repository-layer-writer",
@@ -7053,6 +7568,313 @@
       "download_url": "https://agenticskills.vector-ai-lab.com/dl/websocket-server-builder.tar.gz",
       "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/backend-apis/websocket-server-builder",
       "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill websocket-server-builder"
+    },
+    {
+      "name": "fastapi-api-designer",
+      "title": "FastAPI API Designer",
+      "description": "Design and review FastAPI endpoints on FastAPI 0.170+: one APIRouter per resource with prefix and tags, one function per HTTP operation, typed return annotations and response_model for filtering, Annotated parameters, Query/Header/Cookie/Form parameter models (optional groups, extra='forbid' effects), correct status codes, a consistent error model, pagination, versioning by router prefix, stable operation_id or generate_unique_id_function for clean generated SDKs, OpenAPI metadata and examples, automatic HEAD for GET routes, and request body limits with max_body_size and form_limits. Ships an AST route auditor that flags missing response types, multi-method handlers, verbs in paths, dict bodies, bodies on GET, unpaginated lists, old-style defaults, regex=, missing 201s, untagged routers and SDK-unfriendly operation IDs. Use when designing new FastAPI routes, reviewing an existing FastAPI API, preparing an API for SDK generation, or fixing OpenAPI output.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-api-designer",
+      "files": [
+        "SKILL.md",
+        "references/openapi-and-sdks.md",
+        "references/route-patterns.md",
+        "scripts/route_audit.py"
+      ],
+      "references": [
+        "references/openapi-and-sdks.md",
+        "references/route-patterns.md"
+      ],
+      "scripts": [
+        "scripts/route_audit.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-api-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-api-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-api-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-api-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-api-designer"
+    },
+    {
+      "name": "fastapi-code-enhancer",
+      "title": "FastAPI Code Enhancer",
+      "description": "Modernise existing FastAPI code to the current release (FastAPI 0.170, Pydantic 2.14, Python 3.11+) without breaking clients: markers into Annotated, regex= to pattern=, extra Query keywords to json_schema_extra, Pydantic v1 to v2 and pydantic-settings, on_event and app.state to lifespan dependencies, python-jose to PyJWT, passlib to pwdlib, httpx to httpx2, deprecated ORJSONResponse and hand-built JSONResponse to typed returns, hand-framed SSE/NDJSON to EventSourceResponse and yield, uvicorn commands to fastapi run with [tool.fastapi], root_path to --root-path, SPA mounts to app.frontend(), instrumentors to native OpenTelemetry, blocking calls out of async def, while preserving changed behaviour (strict content type, null vs omitted, forms). Ships a scanner that prints exact rewrites and an OpenAPI before/after comparator. Use when upgrading FastAPI, cleaning up legacy or tutorial-era FastAPI code, or refactoring a FastAPI service safely.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-code-enhancer",
+      "files": [
+        "SKILL.md",
+        "references/safe-upgrade-procedure.md",
+        "references/upgrade-recipes.md",
+        "scripts/fastapi_modernize.py",
+        "scripts/openapi_compare.py"
+      ],
+      "references": [
+        "references/safe-upgrade-procedure.md",
+        "references/upgrade-recipes.md"
+      ],
+      "scripts": [
+        "scripts/fastapi_modernize.py",
+        "scripts/openapi_compare.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-code-enhancer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-code-enhancer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-code-enhancer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-code-enhancer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-code-enhancer"
+    },
+    {
+      "name": "fastapi-database-integrator",
+      "title": "FastAPI Database Integrator",
+      "description": "Connect FastAPI 0.170+ to SQL databases correctly: SQLModel (FastAPI's recommended layer) or SQLAlchemy 2.0, sync or async engines (psycopg 3, asyncpg, aiosqlite); the engine as a scope='lifespan' dependency disposed at shutdown; one session per request via a yield dependency with rollback and streaming-aware scope; commits, unit of work and repositories; Alembic instead of create_all; selectinload against N+1; expire_on_commit=False for async; pool sizing across instances, workers, pool_size, max_overflow and max_connections with Depends(max_concurrency=...) matched to the pool; PgBouncer, replicas and transactional tests. Ships a connection-budget calculator and an auditor for module-level sessions and engines, sync sessions in async routes, driver mismatches, sessions in background tasks and legacy query(). Use when adding a database to FastAPI, fixing pool exhaustion or too many connections, choosing sync vs async, or reviewing FastAPI data access.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-database-integrator",
+      "files": [
+        "SKILL.md",
+        "references/migrations-and-testing.md",
+        "references/sqlmodel-and-sqlalchemy.md",
+        "scripts/pool_budget.py",
+        "scripts/session_audit.py"
+      ],
+      "references": [
+        "references/migrations-and-testing.md",
+        "references/sqlmodel-and-sqlalchemy.md"
+      ],
+      "scripts": [
+        "scripts/pool_budget.py",
+        "scripts/session_audit.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-database-integrator/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-database-integrator/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-database-integrator.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-database-integrator",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-database-integrator"
+    },
+    {
+      "name": "fastapi-dependency-injection-designer",
+      "title": "FastAPI Dependency Injection Designer",
+      "description": "Design FastAPI dependency injection on FastAPI 0.170+: reusable Annotated aliases (SessionDep, CurrentUserDep), yield dependencies and their scopes (request, function, lifespan), lifespan dependencies that replace app.state and the deprecated on_event hooks, @contextmanager and @asynccontextmanager dependencies, Depends(max_concurrency=...) to protect connection pools (one alias = one shared limit), class dependencies via factory functions, Security() with OAuth2 scopes, router- and app-level dependencies, dependency_overrides for tests, and background-task and streaming lifetimes. Ships a static analyzer that prints each route's dependency tree and flags lifespan-to-request edges, swallowed exceptions in yield dependencies, blocking calls in async dependencies, split concurrency limits, request-scoped resources handed to background tasks, app.state and on_event. Use when structuring FastAPI dependencies, sharing clients or pools across requests, debugging dependency cleanup, or reviewing Depends usage.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-dependency-injection-designer",
+      "files": [
+        "SKILL.md",
+        "references/patterns-and-testing.md",
+        "references/scopes-and-lifespan.md",
+        "scripts/dep_graph.py"
+      ],
+      "references": [
+        "references/patterns-and-testing.md",
+        "references/scopes-and-lifespan.md"
+      ],
+      "scripts": [
+        "scripts/dep_graph.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-dependency-injection-designer/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-dependency-injection-designer/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-dependency-injection-designer.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-dependency-injection-designer",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-dependency-injection-designer"
+    },
+    {
+      "name": "fastapi-deployment-observability",
+      "title": "FastAPI Deployment and Observability",
+      "description": "Ship and operate FastAPI services on FastAPI 0.170+: production server with fastapi run (workers, --proxy-headers, --forwarded-allow-ips, --root-path; binds 0.0.0.0), [tool.fastapi] entrypoint, multi-stage Docker images with uv and a non-root user, health, readiness and startup probes, graceful shutdown, configuration and secrets with pydantic-settings, structured logging with request IDs, native OpenTelemetry traces, metrics and logs (0.142+; exporter auto-config is opt-in via FASTAPI_OTEL_AUTO_CONFIGURE since 0.143), Azure Monitor, FastAPI Cloud (fastapi deploy), and Azure Container Apps, App Service or Functions targets, plus FASTAPI_PUBLIC_URL for app.mcp(). Ships a Dockerfile linter for root containers, fastapi dev or --reload in images, baked-in secrets, unpinned bases, shell-form CMD, cache-busting COPY order, pip caches, missing proxy headers and port mismatches. Use when containerizing, deploying, configuring probes or adding logging, tracing and metrics to a FastAPI app.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-deployment-observability",
+      "files": [
+        "SKILL.md",
+        "references/containers-and-runtime.md",
+        "references/observability.md",
+        "scripts/dockerfile_lint.py"
+      ],
+      "references": [
+        "references/containers-and-runtime.md",
+        "references/observability.md"
+      ],
+      "scripts": [
+        "scripts/dockerfile_lint.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-deployment-observability/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-deployment-observability/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-deployment-observability.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-deployment-observability",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-deployment-observability"
+    },
+    {
+      "name": "fastapi-mcp-server-builder",
+      "title": "FastAPI MCP Server Builder",
+      "description": "Build, secure, test and deploy Model Context Protocol (MCP) servers inside FastAPI apps on current releases (FastAPI 0.170, FastMCP 4.x, official MCP SDK v2). Picks between FastAPI's native app.mcp() (stateless Streamable HTTP at /mcp), mounting a standalone FastMCP server with http_app() and combined lifespans, and mounting the official SDK's MCPServer with streamable_http_app() and session_manager.run(). Covers authentication (JWTVerifier, introspection, Microsoft Entra AzureProvider, TokenVerifier plus AuthSettings with RFC 9728 metadata), the fact that FastAPI dependencies never protect MCP tools, sharing dependencies with FastMCP's Depends, Host and Origin allowlists (421/403), FastMCP.from_fastapi with route maps, tool design that LLMs use well, resources, prompts, ToolError, in-process tests, proxies and multi-worker deployment. Use when adding an MCP server to a FastAPI service, exposing API endpoints as MCP tools, securing or debugging a FastAPI MCP endpoint, or reviewing FastAPI MCP code.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-mcp-server-builder",
+      "files": [
+        "SKILL.md",
+        "references/auth-and-security.md",
+        "references/routes-and-transports.md",
+        "references/tool-design-and-testing.md",
+        "scripts/mcp_audit.py",
+        "scripts/scaffold_mcp.py"
+      ],
+      "references": [
+        "references/auth-and-security.md",
+        "references/routes-and-transports.md",
+        "references/tool-design-and-testing.md"
+      ],
+      "scripts": [
+        "scripts/mcp_audit.py",
+        "scripts/scaffold_mcp.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-mcp-server-builder/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-mcp-server-builder/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-mcp-server-builder.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-mcp-server-builder",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-mcp-server-builder"
+    },
+    {
+      "name": "fastapi-performance-tuner",
+      "title": "FastAPI Performance Tuner",
+      "description": "Make FastAPI services fast and predictable under load on FastAPI 0.170+: choose def vs async def correctly, find blocking calls on the event loop, size the AnyIO threadpool (40 tokens by default) and worker processes with Little's law, offload CPU work with Asyncer or process pools, return Pydantic models directly so serialization runs in Rust (ORJSONResponse is deprecated), skip jsonable_encoder, cap pooled resources with Depends(max_concurrency=), share HTTP clients and engines as lifespan dependencies, cache, compress, stream large responses, and profile with py-spy or pyinstrument and load-test with k6 or Locust. Ships a worker/threadpool/instance sizing calculator and an AST scanner for time.sleep, requests, sync DB drivers, file I/O, subprocess and password hashing inside async code. Use when a FastAPI app is slow, times out under load, has high p99 latency or event-loop stalls, or when sizing workers and instances before launch.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-performance-tuner",
+      "files": [
+        "SKILL.md",
+        "references/concurrency-and-serialization.md",
+        "references/profiling-and-load-testing.md",
+        "scripts/blocking_scan.py",
+        "scripts/worker_plan.py"
+      ],
+      "references": [
+        "references/concurrency-and-serialization.md",
+        "references/profiling-and-load-testing.md"
+      ],
+      "scripts": [
+        "scripts/blocking_scan.py",
+        "scripts/worker_plan.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-performance-tuner/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-performance-tuner/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-performance-tuner.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-performance-tuner",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-performance-tuner"
+    },
+    {
+      "name": "fastapi-project-scaffolder",
+      "title": "FastAPI Project Scaffolder",
+      "description": "Start or restructure a FastAPI service on the current stack (FastAPI 0.170+, Pydantic 2.14, Python 3.11+): src/app layout with api/routers, schemas, services, repositories and core/config.py, pydantic-settings configuration with .env files, resources as lifespan dependencies instead of app.state, a module-level app, pyproject.toml with the [tool.fastapi] entrypoint for `fastapi dev` and `fastapi run`, uv dependency groups, Ruff with the FAST rules, ty, pytest with dependency overrides, an optional SQLModel data layer and an optional MCP server via app.mcp(), and a uv-based Dockerfile. Ships a generator that writes a tested project skeleton and never overwrites existing files. Use when creating a new FastAPI project, choosing a folder structure, setting up settings, tooling or Docker for FastAPI, or reorganising a single-file FastAPI app that has grown.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-project-scaffolder",
+      "files": [
+        "SKILL.md",
+        "references/layout-and-layers.md",
+        "references/tooling-and-config.md",
+        "scripts/scaffold_project.py"
+      ],
+      "references": [
+        "references/layout-and-layers.md",
+        "references/tooling-and-config.md"
+      ],
+      "scripts": [
+        "scripts/scaffold_project.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-project-scaffolder/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-project-scaffolder/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-project-scaffolder.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-project-scaffolder",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-project-scaffolder"
+    },
+    {
+      "name": "fastapi-security-hardener",
+      "title": "FastAPI Security Hardener",
+      "description": "Secure FastAPI services on FastAPI 0.170+: OAuth2 bearer tokens validated with PyJWT (algorithms, issuer, audience, JWKS for Entra ID/Auth0/Keycloak), Argon2 password hashing with pwdlib, Security() scopes and role checks as Annotated dependencies, API keys compared in constant time, CORS with exact origins, TrustedHostMiddleware, request body and form limits, rate limiting, security headers, secrets from pydantic-settings or Key Vault, safe error responses, SQL injection and SSRF defences, WebSocket auth and protecting app.mcp() MCP tools, which FastAPI dependencies don't cover. Ships an AST auditor that flags JWT decoding without algorithms, python-jose, CORS * with credentials, hardcoded secrets, weak password hashing, timing-unsafe comparisons, dynamic SQL, verify=False, leaked exception text, missing body limits and unauthenticated MCP servers. Use when adding authentication or authorization to FastAPI, reviewing a FastAPI app for security, or hardening it before production.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-security-hardener",
+      "files": [
+        "SKILL.md",
+        "references/auth-patterns.md",
+        "references/hardening-checklist.md",
+        "scripts/security_audit.py"
+      ],
+      "references": [
+        "references/auth-patterns.md",
+        "references/hardening-checklist.md"
+      ],
+      "scripts": [
+        "scripts/security_audit.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-security-hardener/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-security-hardener/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-security-hardener.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-security-hardener",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-security-hardener"
+    },
+    {
+      "name": "fastapi-streaming-realtime-builder",
+      "title": "FastAPI Streaming and Realtime Builder",
+      "description": "Build streaming and realtime endpoints in FastAPI 0.170+: Server-Sent Events with fastapi.sse.EventSourceResponse and ServerSentEvent (keep-alive pings, Last-Event-ID resume, raw_data sentinels), JSON Lines by yielding typed Pydantic items, byte streams with StreamingResponse, LLM token streaming, WebSockets with security dependencies, close codes, heartbeats, backpressure and Redis fan-out across workers, and BackgroundTasks versus real job queues. Handles client disconnects, proxy buffering and timeouts, and the dependency scope a stream needs to keep its database session. Reviews code for hand-built 'data:' frames, blocking calls inside async generators, infinite loops that never notice a disconnect, sessions released before the stream reads from them and WebSocket loops without WebSocketDisconnect handling. Use when streaming responses, progress or AI tokens from FastAPI, adding SSE or WebSockets, or debugging streams that hang, buffer or leak.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-streaming-realtime-builder",
+      "files": [
+        "SKILL.md",
+        "references/sse-and-jsonl.md",
+        "references/websockets-and-background.md",
+        "scripts/stream_audit.py"
+      ],
+      "references": [
+        "references/sse-and-jsonl.md",
+        "references/websockets-and-background.md"
+      ],
+      "scripts": [
+        "scripts/stream_audit.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-streaming-realtime-builder/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-streaming-realtime-builder/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-streaming-realtime-builder.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-streaming-realtime-builder",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-streaming-realtime-builder"
+    },
+    {
+      "name": "fastapi-testing-strategist",
+      "title": "FastAPI Testing Strategist",
+      "description": "Plan and write the test suite for a FastAPI 0.170+ service: sync tests with TestClient, async tests with httpx2 AsyncClient + ASGITransport under the anyio pytest plugin, dependency_overrides for auth, databases and outbound HTTP (httpx2 MockTransport), lifespan dependencies (overrides set before entering `with TestClient(app)`, LifespanManager for async clients), database fixtures that roll back per test, factories, OpenAPI contract snapshots and breaking-change diffs, Schemathesis property-based tests, SSE, JSON Lines and WebSocket tests, MCP tool tests, and CI coverage gates. Finds routes that no test calls. Use when adding tests to a FastAPI app, fixing flaky or slow FastAPI tests, testing auth, streaming, lifespan or MCP endpoints, or setting test and coverage gates in CI.",
+      "category": "programming",
+      "subcategory": "fastapi",
+      "version": "1.0.0",
+      "path": "skills/programming/fastapi/fastapi-testing-strategist",
+      "files": [
+        "SKILL.md",
+        "references/contract-streaming-and-ci.md",
+        "references/fixtures-and-overrides.md",
+        "scripts/route_test_gap.py"
+      ],
+      "references": [
+        "references/contract-streaming-and-ci.md",
+        "references/fixtures-and-overrides.md"
+      ],
+      "scripts": [
+        "scripts/route_test_gap.py"
+      ],
+      "url": "https://agenticskills.vector-ai-lab.com/skills/fastapi-testing-strategist/",
+      "raw_url": "https://agenticskills.vector-ai-lab.com/raw/skills/programming/fastapi/fastapi-testing-strategist/SKILL.md",
+      "download_url": "https://agenticskills.vector-ai-lab.com/dl/fastapi-testing-strategist.tar.gz",
+      "source_url": "https://github.com/MuhammadHusnainAli/vector-agentic-skills/tree/main/skills/programming/fastapi/fastapi-testing-strategist",
+      "install": "npx skills add https://agenticskills.vector-ai-lab.com --skill fastapi-testing-strategist"
     },
     {
       "name": "python-async-deadlock-debugger",

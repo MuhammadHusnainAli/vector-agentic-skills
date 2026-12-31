@@ -1,0 +1,4 @@
+kind: Deployment
+spec:
+  template: [unclosed
+  bad line without colon
